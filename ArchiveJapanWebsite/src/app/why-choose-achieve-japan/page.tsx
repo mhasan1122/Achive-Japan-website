@@ -134,7 +134,7 @@ export default function WhyChooseAchieveJapanPage() {
       <section className="relative pt-32 pb-20 overflow-hidden bg-[#1a1a2e]">
         {/* Background image slideshow */}
         <div className="absolute inset-0">
-          <AnimatePresence mode="wait">
+          <AnimatePresence initial={false}>
             <motion.div
               key={bgIndex}
               initial={{ opacity: 0, scale: 1.1 }}
