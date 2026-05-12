@@ -1,7 +1,7 @@
 /** Images for Study / Work pathway pages (public/). */
 export const JAPAN_PATHWAY_IMAGES = {
   study: {
-    card: "/tourist-looking-fuji-mountain-cherry-blossom-spring-fujinomiya-japan.jpg",
+    card: "/Keio_University.webp",
     detail: [
       "/happy-student-with-graduation-hat-diploma-grey.jpg",
       "/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg",

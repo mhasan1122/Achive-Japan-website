@@ -86,16 +86,19 @@ export default function Hero() {
           />
         </AnimatePresence>
 
+        {/* Lighter dark overlay for better text contrast */}
+        <div className="absolute inset-0 z-[1] bg-black/15" aria-hidden />
+
         <div
-          className="pointer-events-none absolute inset-0 z-[1]"
+          className="pointer-events-none absolute inset-0 z-[2]"
           style={{
             background:
-              "linear-gradient(90deg, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.28) 22%, rgba(0,0,0,0.14) 48%, rgba(0,0,0,0.05) 68%, transparent 88%)",
+              "linear-gradient(90deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 40%, transparent 100%)",
           }}
           aria-hidden
         />
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[1] h-64 bg-gradient-to-t from-white/60 via-white/25 to-transparent mix-blend-screen" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-64 bg-gradient-to-t from-white/60 via-white/25 to-transparent mix-blend-screen" />
       </div>
 
       {petals.map((petal, i) => (

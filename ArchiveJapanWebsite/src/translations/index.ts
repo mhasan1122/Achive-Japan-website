@@ -31,7 +31,7 @@ export const translations: any = {
         line2a: "Because Your Future",
         line2b: "Deserves More",
         a11y_link: "Open Study and Work pathways in Japan",
-        hint_cta: "Tap to explore Study & Work"
+        hint_cta: "learn more"
       },
       why_japan_page: {
         badge: "Your path to Japan",
@@ -419,6 +419,105 @@ export const translations: any = {
         title: "Take Your First Step Toward Japan",
         desc: "Start your Japan journey with proper guidance today. Visit Achieve Japan in Banasree, Dhaka.",
         button: "Contact Us Now"
+      }
+    },
+    study_guide: {
+      title: "Study in Japan from Bangladesh: A Clear and Practical Guide for Beginners (Japan Student Visa)",
+      intro: {
+        p1: "Achieve Japan is a Japanese language institute and an SSW training and visa processing center. It is one of the sister concerns of Kawaii Group. If you plan to study in Japan, you may feel confused, and many questions may arise. You need proper guidance to start your journey on a student visa. You may feel unsure about where or how to begin, but we make each step clear and transparent for you. Achieve Japan is a place where you receive all services under one roof. We provide simple and reliable study guidance.",
+        p2: "Japan offers a balanced lifestyle where you can study, work, and build your future with confidence. It is not only about education; it is about long-term growth and stability."
+      },
+      visa_types: {
+        title: "Japan offers two types of student visas for international students. You can choose the option that matches your goals and preparation.",
+        v1: "Language school student visa for learning Japanese and building a foundation",
+        v2: "University student visa for degree programs and academic advancement",
+        flexible: "We focus on the language school pathway because it is more flexible and accessible. You can start with basic Japanese and improve step by step."
+      },
+      why_choose: {
+        title: "Why You Should Choose Japan from Bangladesh",
+        subtitle: "You want a country where your effort creates real results. Japan provides a structured and disciplined environment that supports your personal and professional growth.",
+        reasons_title: "Here are the key reasons why Japan is a strong choice:",
+        reasons: [
+          "You can work part-time and manage your daily living expenses",
+          "You gain real work experience in a professional setting",
+          "You learn Japanese, which increases your global career value",
+          "You can move to full-time employment after completing your study",
+          "You live in a safe, stable, and organized society"
+        ],
+        footer: "Our goal is to explain every detail clearly so that you can make a confident decision."
+      },
+      starting_point: {
+        title: "Why Language School Is the Best Starting Point",
+        subtitle: "You may not have strong Japanese skills right now, and that is completely fine. A language school gives you a smooth and practical entry into Japan. You can build your skills without unnecessary pressure.",
+        pathway_desc: "This pathway helps you grow at a steady and comfortable pace.",
+        points: [
+          "You start from beginner level and improve step by step",
+          "A two-year intensive Japanese language program",
+          "Intensive language programs typically cost about ¥630,000–1,000,000 per year (based on school)",
+          "You learn practical communication used in daily life",
+          "You understand Japanese culture through real experiences",
+          "You prepare for higher study or job opportunities"
+        ],
+        footer: "You can move forward with confidence only after building a strong foundation."
+      },
+      facilities: {
+        title: "Facilities You Will Receive in Japan",
+        subtitle: "Japan offers supportive facilities that help international students live and study comfortably. You can focus on your goals without facing major difficulties.",
+        benefits_title: "You will receive benefits such as:",
+        list: [
+          "Permission to work up to 28 hours per week",
+          "Support for accommodation before arrival",
+          "Health insurance to reduce medical expenses",
+          "Access to libraries and modern classrooms",
+          "Student discounts on transportation in many cities"
+        ],
+        footer: "These facilities help you adjust quickly and live with confidence."
+      },
+      eligibility: {
+        title: "What Makes You Eligible for a Student Visa in Japan",
+        subtitle: "You need to meet some basic requirements for a Japanese student visa before starting your journey. These requirements ensure that you can study and live in Japan without major challenges. We help you understand and prepare all the requirements properly so that you can stand as a strong candidate.",
+        conditions_title: "To become eligible, you should meet the following conditions:",
+        list: [
+          "You must complete at least 12 years of formal education",
+          "You should have a clear intention and determination to study the Japanese language in Japan",
+          "You need to show financial ability to support your study and living costs",
+          "You must provide a valid academic record and the required documents",
+          "You should have basic Japanese knowledge (usually N5 level or equivalent)",
+          "You must have a genuine plan for study and your future career"
+        ],
+        footer: "You can learn Japanese at our language institute to meet one of the key requirements. We review your profile carefully and guide you to meet all necessary criteria. This process increases your chances of visa approval and helps you move forward with confidence. If you want to go to Japan, start learning Japanese today."
+      },
+      future: {
+        title: "How This Supports Your Future",
+        subtitle: "When you study in Japan, you gain more than language skills. You develop qualities that employers value in today’s global job market.",
+        benefits_title: "You can expect long-term benefits like:",
+        list: [
+          "International exposure that strengthens your professional profile",
+          "Improved discipline and time management skills",
+          "Better chances for employment in Japan",
+          "Opportunities for global career growth"
+        ],
+        footer: "We always connect your study plan with your future career goals."
+      },
+      process: {
+        title: "Step-by-Step Process for Japan Language School Visa",
+        subtitle: "We keep the process clear and organized so you understand every stage. You will always know what to do next.",
+        steps: [
+          { title: "Step 1: Consultation", desc: "We discuss your goals, background, and plan" },
+          { title: "Step 2: Japanese Language Learning", desc: "We teach Japanese in our language institute" },
+          { title: "Step 3: Document Preparation", desc: "We prepare all the required documents for you correctly" },
+          { title: "Step 4: School Application", desc: "We help you choose and apply to a suitable language school" },
+          { title: "Step 5: COE Application", desc: "The school applies for your Certificate of Eligibility" },
+          { title: "Step 6: Visa Application", desc: "You submit your visa application to the Japanese Embassy" },
+          { title: "Step 7: Pre-Departure Preparation", desc: "We prepare you for travel and student life in Japan" },
+          { title: "Step 8: Arrival in Japan", desc: "You begin your new journey with proper guidance" }
+        ]
+      },
+      footer_cta: {
+        title: "Start Your Journey with Achieve Japan",
+        subtitle: "At Achieve Japan, we provide honest guidance and practical support at every stage. You will not feel lost during the process. We stay with you from your first step and continue to support you even after you arrive in Japan.",
+        contact: "Contact Achieve Japan today!",
+        button: "Book your first consultation!"
       }
     }
   },
@@ -842,6 +941,105 @@ export const translations: any = {
         title: "জাপানের দিকে আপনার প্রথম পদক্ষেপ নিন",
         desc: "আজই সঠিক নির্দেশনায় আপনার যাত্রা শুরু করুন। বনশ্রী, ঢাকায় অ্যাচিভ জাপানে ভিজিট করুন।",
         button: "এখনই যোগাযোগ করুন"
+      }
+    },
+    study_guide: {
+      title: "বাংলাদেশ থেকে জাপানে পড়াশোনা: নতুনদের জন্য একটি স্পষ্ট এবং বাস্তব গাইড (জাপান স্টুডেন্ট ভিসা)",
+      intro: {
+        p1: "অ্যাচিভ জাপান একটি জাপানি ভাষা ইনস্টিটিউট এবং একটি এসএসডব্লিউ প্রশিক্ষণ ও ভিসা প্রসেসিং কেন্দ্র। এটি কাওয়াই গ্রুপের একটি সহযোগী প্রতিষ্ঠান। আপনি যদি জাপানে পড়াশোনার পরিকল্পনা করেন, তবে আপনি কিছুটা বিভ্রান্ত বোধ করতে পারেন এবং অনেক প্রশ্ন মনে জাগতে পারে। স্টুডেন্ট ভিসায় আপনার যাত্রা শুরু করার জন্য আপনার সঠিক নির্দেশনার প্রয়োজন। আপনি হয়তো বুঝতে পারছেন না কোথায় বা কীভাবে শুরু করবেন, তবে আমরা আপনার জন্য প্রতিটি পদক্ষেপ স্পষ্ট এবং স্বচ্ছ করে তুলি। অ্যাচিভ জাপান এমন একটি জায়গা যেখানে আপনি এক ছাদের নিচে সব সেবা পাবেন। আমরা সহজ এবং নির্ভরযোগ্য স্টাডি গাইডেন্স প্রদান করি।",
+        p2: "জাপান একটি ভারসাম্যপূর্ণ জীবনধারা অফার করে যেখানে আপনি পড়াশোনা করতে পারেন, কাজ করতে পারেন এবং আত্মবিশ্বাসের সাথে আপনার ভবিষ্যৎ গড়তে পারেন। এটি শুধুমাত্র শিক্ষার বিষয় নয়; এটি দীর্ঘমেয়াদী বৃদ্ধি এবং স্থিতিশীলতার বিষয়।"
+      },
+      visa_types: {
+        title: "জাপান আন্তর্জাতিক শিক্ষার্থীদের জন্য দুই ধরণের স্টুডেন্ট ভিসা অফার করে। আপনি আপনার লক্ষ্য এবং প্রস্তুতির সাথে মেলে এমন বিকল্পটি বেছে নিতে পারেন।",
+        v1: "জাপানি ভাষা শেখার এবং একটি ভিত্তি গড়ার জন্য ল্যাঙ্গুয়েজ স্কুল স্টুডেন্ট ভিসা",
+        v2: "ডিগ্রী প্রোগ্রাম এবং একাডেমিক উন্নতির জন্য ইউনিভার্সিটি স্টুডেন্ট ভিসা",
+        flexible: "আমরা ল্যাঙ্গুয়েজ স্কুল পথের দিকে মনোনিবেশ করি কারণ এটি আরও নমনীয় এবং সহজলভ্য। আপনি প্রাথমিক জাপানি দিয়ে শুরু করতে পারেন এবং ধাপে ধাপে উন্নতি করতে পারেন।"
+      },
+      why_choose: {
+        title: "কেন আপনার বাংলাদেশ থেকে জাপান বেছে নেওয়া উচিত",
+        subtitle: "আপনি এমন একটি দেশ চান যেখানে আপনার প্রচেষ্টা প্রকৃত ফলাফল তৈরি করে। জাপান একটি কাঠামোবদ্ধ এবং শৃঙ্খলাবদ্ধ পরিবেশ প্রদান করে যা আপনার ব্যক্তিগত এবং পেশাগত বৃদ্ধিতে সহায়তা করে।",
+        reasons_title: "জাপান কেন একটি শক্তিশালী পছন্দ তার প্রধান কারণগুলো এখানে দেওয়া হলো:",
+        reasons: [
+          "আপনি খণ্ডকালীন কাজ করতে পারেন এবং আপনার দৈনন্দিন জীবনযাত্রার খরচ পরিচালনা করতে পারেন",
+          "আপনি একটি পেশাদার পরিবেশে প্রকৃত কাজের অভিজ্ঞতা অর্জন করেন",
+          "আপনি জাপানি ভাষা শেখেন, যা আপনার বৈশ্বিক ক্যারিয়ারের মান বাড়ায়",
+          "আপনি পড়াশোনা শেষ করার পরে পূর্ণকালীন কর্মসংস্থানে যেতে পারেন",
+          "আপনি একটি নিরাপদ, স্থিতিশীল এবং সংগঠিত সমাজে বাস করেন"
+        ],
+        footer: "আমাদের লক্ষ্য হলো প্রতিটি বিবরণ স্পষ্টভাবে ব্যাখ্যা করা যাতে আপনি একটি আত্মবিশ্বাসী সিদ্ধান্ত নিতে পারেন।"
+      },
+      starting_point: {
+        title: "কেন ল্যাঙ্গুয়েজ স্কুল সেরা শুরুর পয়েন্ট",
+        subtitle: "আপনার হয়তো এখন শক্তিশালী জাপানি দক্ষতা নেই, এবং এটি সম্পূর্ণ ঠিক আছে। একটি ল্যাঙ্গুয়েজ স্কুল আপনাকে জাপানে একটি সহজ এবং বাস্তব এন্ট্রি দেয়। আপনি অপ্রয়োজনীয় চাপ ছাড়াই আপনার দক্ষতা বাড়াতে পারেন।",
+        pathway_desc: "এই পথটি আপনাকে একটি স্থির এবং আরামদায়ক গতিতে বৃদ্ধি পেতে সাহায্য করে।",
+        points: [
+          "আপনি প্রাথমিক স্তর থেকে শুরু করেন এবং ধাপে ধাপে উন্নতি করেন",
+          "একটি দুই বছরের নিবিড় জাপানি ভাষা প্রোগ্রাম",
+          "নিবিড় ভাষা প্রোগ্রামের খরচ সাধারণত বছরে প্রায় ¥৬৩০,০০০–১,০০০,০০০ (স্কুলের উপর ভিত্তি করে)",
+          "আপনি দৈনন্দিন জীবনে ব্যবহৃত বাস্তব যোগাযোগ শেখেন",
+          "আপনি বাস্তব অভিজ্ঞতার মাধ্যমে জাপানি সংস্কৃতি বুঝতে পারেন",
+          "আপনি উচ্চশিক্ষা বা চাকরির সুযোগের জন্য নিজেকে প্রস্তুত করেন"
+        ],
+        footer: "একটি শক্তিশালী ভিত্তি গড়ার পরেই আপনি আত্মবিশ্বাসের সাথে এগিয়ে যেতে পারেন।"
+      },
+      facilities: {
+        title: "জাপানে আপনি যে সুযোগ-সুবিধাগুলো পাবেন",
+        subtitle: "জাপান সহায়ক সুযোগ-সুবিধা প্রদান করে যা আন্তর্জাতিক শিক্ষার্থীদের স্বাচ্ছন্দ্যে থাকতে এবং পড়াশোনা করতে সাহায্য করে। আপনি বড় কোনো অসুবিধা ছাড়াই আপনার লক্ষ্যে মনোনিবেশ করতে পারেন।",
+        benefits_title: "আপনি নিম্নোক্ত সুবিধাগুলো পাবেন:",
+        list: [
+          "প্রতি সপ্তাহে ২৮ ঘণ্টা পর্যন্ত কাজ করার অনুমতি",
+          "পৌঁছানোর আগে আবাসনের জন্য সহায়তা",
+          "চিকিৎসা খরচ কমাতে স্বাস্থ্য বীমা",
+          "লাইব্রেরি এবং আধুনিক ক্লাসরুমের সুবিধা",
+          "অনেক শহরে যাতায়াতে শিক্ষার্থীদের জন্য ডিসকাউন্ট"
+        ],
+        footer: "এই সুবিধাগুলো আপনাকে দ্রুত মানিয়ে নিতে এবং আত্মবিশ্বাসের সাথে বাস করতে সাহায্য করে।"
+      },
+      eligibility: {
+        title: "জাপানে স্টুডেন্ট ভিসার জন্য আপনার যোগ্যতা কী হওয়া উচিত",
+        subtitle: "আপনার যাত্রা শুরু করার আগে একটি জাপানি স্টুডেন্ট ভিসার জন্য আপনাকে কিছু মৌলিক শর্ত পূরণ করতে হবে। এই শর্তগুলো নিশ্চিত করে যে আপনি বড় কোনো চ্যালেঞ্জ ছাড়াই জাপানে পড়াশোনা এবং বসবাস করতে পারবেন। আমরা আপনাকে সমস্ত প্রয়োজনীয়তা সঠিকভাবে বুঝতে এবং প্রস্তুত করতে সহায়তা করি যাতে আপনি একজন শক্তিশালী প্রার্থী হিসেবে দাঁড়াতে পারেন।",
+        conditions_title: "যোগ্য হওয়ার জন্য আপনার নিম্নোক্ত শর্তগুলো পূরণ করা উচিত:",
+        list: [
+          "আপনাকে অন্তত ১২ বছরের আনুষ্ঠানিক শিক্ষা সম্পন্ন করতে হবে",
+          "জাপানে জাপানি ভাষা শেখার জন্য আপনার স্পষ্ট ইচ্ছা এবং সংকল্প থাকতে হবে",
+          "আপনার পড়াশোনা এবং জীবনযাত্রার খরচ বহনের আর্থিক ক্ষমতা থাকতে হবে",
+          "আপনাকে বৈধ একাডেমিক রেকর্ড এবং প্রয়োজনীয় কাগজপত্র প্রদান করতে হবে",
+          "আপনার প্রাথমিক জাপানি জ্ঞান থাকতে হবে (সাধারণত N5 লেভেল বা সমতুল্য)",
+          "পড়াশোনা এবং আপনার ভবিষ্যৎ ক্যারিয়ারের জন্য আপনার একটি প্রকৃত পরিকল্পনা থাকতে হবে"
+        ],
+        footer: "অন্যতম প্রধান শর্ত পূরণ করতে আপনি আমাদের ল্যাঙ্গুয়েজ ইনস্টিটিউটে জাপানি শিখতে পারেন। আমরা আপনার প্রোফাইল সাবধানে পর্যালোচনা করি এবং সমস্ত প্রয়োজনীয় মানদণ্ড পূরণ করতে আপনাকে গাইড করি। এই প্রক্রিয়াটি আপনার ভিসা অনুমোদনের সম্ভাবনা বাড়ায় এবং আপনাকে আত্মবিশ্বাসের সাথে এগিয়ে যেতে সাহায্য করে। আপনি যদি জাপানে যেতে চান, আজই জাপানি ভাষা শেখা শুরু করুন।"
+      },
+      future: {
+        title: "এটি কীভাবে আপনার ভবিষ্যৎকে সহায়তা করে",
+        subtitle: "আপনি যখন জাপানে পড়াশোনা করেন, আপনি শুধুমাত্র ভাষা দক্ষতার চেয়েও বেশি কিছু অর্জন করেন। আপনি এমন গুণাবলী অর্জন করেন যা নিয়োগকর্তারা আজকের বৈশ্বিক চাকরির বাজারে মূল্যায়ন করেন।",
+        benefits_title: "আপনি দীর্ঘমেয়াদী সুবিধা আশা করতে পারেন যেমন:",
+        list: [
+          "আন্তর্জাতিক এক্সপোজার যা আপনার পেশাদার প্রোফাইলকে শক্তিশালী করে",
+          "উন্নত শৃঙ্খলা এবং সময় ব্যবস্থাপনা দক্ষতা",
+          "জাপানে কর্মসংস্থানের ভালো সুযোগ",
+          "বৈশ্বিক ক্যারিয়ার বৃদ্ধির সুযোগ"
+        ],
+        footer: "আমরা সর্বদা আপনার স্টাডি প্ল্যানকে আপনার ভবিষ্যৎ ক্যারিয়ার লক্ষ্যের সাথে সংযুক্ত করি।"
+      },
+      process: {
+        title: "জাপান ল্যাঙ্গুয়েজ স্কুল ভিসার জন্য ধাপে ধাপে প্রক্রিয়া",
+        subtitle: "আমরা প্রক্রিয়াটি স্পষ্ট এবং সংগঠিত রাখি যাতে আপনি প্রতিটি ধাপ বুঝতে পারেন। আপনি সর্বদা জানবেন এর পরে কী করতে হবে।",
+        steps: [
+          { title: "ধাপ ১: পরামর্শ", desc: "আমরা আপনার লক্ষ্য, পটভূমি এবং পরিকল্পনা নিয়ে আলোচনা করি" },
+          { title: "ধাপ ২: জাপানি ভাষা শিক্ষা", desc: "আমরা আমাদের ল্যাঙ্গুয়েজ ইনস্টিটিউটে জাপানি ভাষা শেখাই" },
+          { title: "ধাপ ৩: নথি প্রস্তুতি", desc: "আমরা আপনার জন্য সমস্ত প্রয়োজনীয় নথি সঠিকভাবে প্রস্তুত করি" },
+          { title: "ধাপ ৪: স্কুল আবেদন", desc: "আমরা আপনাকে একটি উপযুক্ত ল্যাঙ্গুয়েজ স্কুল বেছে নিতে এবং আবেদন করতে সহায়তা করি" },
+          { title: "ধাপ ৫: সিওই আবেদন", desc: "স্কুল আপনার সার্টিফিকেট অফ এলিজিবিলিটির জন্য আবেদন করে" },
+          { title: "ধাপ ৬: ভিসা আবেদন", desc: "আপনি জাপানি দূতাবাসে আপনার ভিসার আবেদন জমা দেন" },
+          { title: "ধাপ ৭: যাত্রা-পূর্ব প্রস্তুতি", desc: "আমরা আপনাকে জাপানে ভ্রমণ এবং ছাত্র জীবনের জন্য প্রস্তুত করি" },
+          { title: "ধাপ ৮: জাপানে পৌঁছানো", desc: "আপনি সঠিক নির্দেশনার মাধ্যমে আপনার নতুন যাত্রা শুরু করেন" }
+        ]
+      },
+      footer_cta: {
+        title: "অ্যাচিভ জাপানের সাথে আপনার যাত্রা শুরু করুন",
+        subtitle: "অ্যাচিভ জাপানে আমরা প্রতিটি ধাপে সৎ নির্দেশনা এবং বাস্তব সহায়তা প্রদান করি। আপনি প্রক্রিয়ার সময় হারিয়ে যাওয়া বোধ করবেন না। আমরা আপনার প্রথম পদক্ষেপ থেকে আপনার সাথে থাকি এবং আপনি জাপানে পৌঁছানোর পরেও আপনাকে সহায়তা প্রদান অব্যাহত রাখি।",
+        contact: "আজই অ্যাচিভ জাপানের সাথে যোগাযোগ করুন!",
+        button: "আপনার প্রথম পরামর্শ বুক করুন!"
       }
     }
   },

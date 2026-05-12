@@ -1,8 +1,9 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import NextImage from "next/image";
 import Link from "next/link";
+import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -110,23 +111,48 @@ const LOCATION_POINTS = [
   "Nearby scenic relaxation spots: Hatirjheel & Aftabnagar",
 ];
 
+const HERO_BGS = [
+  "/kawaii/IMG_0075.JPG",
+  "/kawaii/IMG_0124.JPG",
+];
+
 export default function WhyChooseAchieveJapanPage() {
+  const [bgIndex, setBgIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setBgIndex((prev) => (prev + 1) % HERO_BGS.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
   return (
     <main className="flex-1 min-h-screen bg-white">
       <Navbar />
 
       {/* ── HERO ──────────────────────────────────────────────────────── */}
       <section className="relative pt-32 pb-20 overflow-hidden bg-[#1a1a2e]">
-        {/* Background image */}
+        {/* Background image slideshow */}
         <div className="absolute inset-0">
-          <NextImage
-            src="/egrowthmou.a1b954c2868172886849.jpg"
-            alt="Achieve Japan campus"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-black/20" />
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={bgIndex}
+              initial={{ opacity: 0, scale: 1.1 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 1.5, ease: "easeInOut" }}
+              className="absolute inset-0"
+            >
+              <NextImage
+                src={HERO_BGS[bgIndex]}
+                alt="Achieve Japan campus"
+                fill
+                className="object-cover"
+                priority
+              />
+            </motion.div>
+          </AnimatePresence>
+          <div className="absolute inset-0 bg-black/40" />
         </div>
 
         <motion.div
@@ -152,7 +178,7 @@ export default function WhyChooseAchieveJapanPage() {
 
           <motion.p
             variants={fadeUp}
-            className="text-xl sm:text-2xl text-white/75 max-w-3xl mx-auto leading-relaxed"
+            className="text-xl sm:text-2xl text-white max-w-3xl mx-auto leading-relaxed"
           >
             A Trusted Japanese Language Institute & SSW Training Center — guiding thousands of
             Bangladeshi students toward a secure and successful future in Japan for 37 years.
