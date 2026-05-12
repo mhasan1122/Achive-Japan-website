@@ -112,8 +112,8 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <span className="inline-flex items-center gap-2 px-5 py-2 bg-white/10 backdrop-blur-xl border border-white/20 text-white text-xs font-bold tracking-[0.2em] uppercase shadow-2xl">
-              <span className="w-2.5 h-2.5 bg-green-400 animate-pulse shadow-[0_0_10px_rgba(74,222,128,0.5)]" />
+            <span className="inline-flex items-center gap-2 px-5 py-2 bg-white/10 backdrop-blur-xl border border-white/20 text-white text-xs font-bold tracking-[0.2em] uppercase">
+              <span className="w-2.5 h-2.5 bg-green-400 animate-pulse" />
               {t("hero.badge")}
             </span>
           </motion.div>
@@ -124,7 +124,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="mt-8"
           >
-            <h1 className="max-w-4xl font-[Outfit] tracking-normal drop-shadow-2xl">
+            <h1 className="max-w-4xl font-[Outfit] tracking-normal">
               <Link
                 href="/why-japan"
                 aria-label={t("hero.why_japan.a11y_link")}
@@ -141,7 +141,7 @@ export default function Hero() {
                       {t("hero.why_japan.line2b")}
                     </span>
                     <span
-                      className="inline-block ml-4 sm:ml-6 align-middle text-6xl sm:text-7xl lg:text-8xl animate-float drop-shadow-lg"
+                      className="inline-block ml-4 sm:ml-6 align-middle text-6xl sm:text-7xl lg:text-8xl animate-float"
                       aria-hidden
                     >
                       🇯🇵
@@ -162,7 +162,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-8 text-xl sm:text-2xl text-white/90 max-w-2xl leading-relaxed drop-shadow-lg"
+            className="mt-8 text-xl sm:text-2xl text-white/90 max-w-2xl leading-relaxed"
           >
             {t("hero.subtext")}
           </motion.p>
@@ -175,7 +175,7 @@ export default function Hero() {
           >
             <motion.a
               href="#contact"
-              className="group relative inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-primary to-primary-dark text-white font-bold shadow-[0_20px_50px_rgba(239,68,68,0.3)] overflow-hidden transition-all duration-300"
+              className="group relative inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-primary to-primary-dark text-white font-bold overflow-hidden transition-all duration-300"
               whileHover={{ scale: 1.05, y: -4 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -196,12 +196,12 @@ export default function Hero() {
                 </svg>
               </span>
               <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary to-primary-dark opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="absolute inset-0 shadow-[inset_0_0_20px_rgba(255,255,255,0.2)]" />
+              <div className="absolute inset-0" />
             </motion.a>
 
             <motion.a
               href="#contact"
-              className="group inline-flex items-center justify-center px-10 py-5 bg-white/5 backdrop-blur-xl border border-white/20 text-white font-bold hover:bg-white/10 transition-all duration-300 shadow-xl"
+              className="group inline-flex items-center justify-center px-10 py-5 bg-white/5 backdrop-blur-xl border border-white/20 text-white font-bold hover:bg-white/10 transition-all duration-300"
               whileHover={{ scale: 1.05, y: -4 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -254,7 +254,7 @@ export default function Hero() {
       >
         <div className="w-7 h-12 rounded-full border-2 border-white/40 flex justify-center pt-2 backdrop-blur-sm">
           <motion.div
-            className="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_10px_rgba(239,68,68,0.8)]"
+            className="w-1.5 h-1.5 rounded-full bg-primary"
             animate={{ opacity: [0.4, 1, 0.4] }}
             transition={{ duration: 1.5, repeat: Infinity }}
           />

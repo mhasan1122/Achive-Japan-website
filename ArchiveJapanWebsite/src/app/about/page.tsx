@@ -16,21 +16,21 @@ function AboutHero() {
     <section className="relative pt-32 pb-20 overflow-hidden bg-secondary">
       <div className="absolute inset-0 z-0">
         <Image
-          src="/beautiful-landmark-fuji-mountain-chureito-pagoda-sunset-japan.jpg"
-          alt="Mount Fuji and Chureito Pagoda at sunset, Japan"
+          src="/kawaii/IMG_7619-HDR.jpg"
+          alt="Achieve Japan - 37 Years of Excellence"
           fill
           sizes="100vw"
-          className="object-cover object-center opacity-55"
+          className="object-cover object-center"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-secondary/65 via-secondary/90 to-white" />
+        <div className="absolute inset-0 bg-black/30" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="inline-block px-4 py-1.5 rounded-full bg-primary/20 text-primary-light text-sm font-bold tracking-widest uppercase mb-6"
+          className="inline-block px-6 py-2 rounded-full bg-primary text-white text-sm font-black tracking-[0.2em] uppercase mb-8"
         >
           {t("about_page.hero.badge")}
         </motion.span>
@@ -38,7 +38,7 @@ function AboutHero() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
-          className="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-tight mb-8"
+          className="text-6xl md:text-8xl lg:text-9xl font-black text-white tracking-tighter leading-[0.9] mb-10"
         >
           {t("about_page.hero.title")}
         </motion.h1>
@@ -46,7 +46,7 @@ function AboutHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+          className="text-2xl md:text-3xl text-white/90 max-w-4xl mx-auto leading-relaxed font-medium"
         >
           {t("about_page.hero.subtitle")}
         </motion.p>
@@ -57,6 +57,19 @@ function AboutHero() {
 
 function CompanyIntro() {
   const { t } = useLanguage();
+  const introImages = [
+    "/kawaii/PXL_20240731_074231223.MP~2.jpg",
+    "/kawaii/IMG_0161.JPG"
+  ];
+  const [imgIndex, setImgIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setImgIndex((prev) => (prev + 1) % introImages.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [introImages.length]);
+
   return (
     <section className="py-24 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -67,18 +80,28 @@ function CompanyIntro() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="relative rounded-none overflow-hidden shadow-2xl">
-              <Image
-                src="/hero-university.png"
-                alt="Achieve Japan Campus"
-                width={800}
-                height={600}
-                className="w-full h-auto"
-              />
-              <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
+            <div className="relative rounded-none overflow-hidden shadow-2xl aspect-[4/3]">
+              <AnimatePresence>
+                <motion.div
+                  key={imgIndex}
+                  initial={{ opacity: 0, scale: 1.05 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 1, ease: "easeInOut" }}
+                  className="absolute inset-0"
+                >
+                  <Image
+                    src={introImages[imgIndex]}
+                    alt="Achieve Japan Campus"
+                    fill
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
+                </motion.div>
+              </AnimatePresence>
             </div>
             {/* Experience Badge */}
-            <div className="absolute -bottom-10 -right-10 bg-white p-8 rounded-none shadow-2xl border border-gray-100 hidden md:block">
+            <div className="absolute -bottom-10 -right-10 bg-white p-8 rounded-none shadow-2xl border border-gray-100 hidden md:block z-20">
               <div className="text-5xl font-black text-primary mb-1">37</div>
               <div className="text-gray-500 font-bold uppercase tracking-widest text-sm">Years of Trust</div>
             </div>

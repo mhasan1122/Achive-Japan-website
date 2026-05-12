@@ -245,7 +245,7 @@ export default function WhyChooseAchieveJapanPage() {
             >
               <div className="relative aspect-[4/3] rounded-sm overflow-hidden shadow-2xl">
                 <NextImage
-                  src="/learning-education-ideas-insight-intelligence-study-concept.jpg"
+                  src="/kawaii/APR01881.JPG"
                   alt="Students learning Japanese at Achieve Japan"
                   fill
                   className="object-cover"

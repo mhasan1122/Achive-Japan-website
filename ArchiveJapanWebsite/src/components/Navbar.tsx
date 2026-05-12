@@ -127,7 +127,7 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 font-['Oswald',sans-serif] transition-all duration-500 ${
           navSolid
-            ? "bg-white/95 backdrop-blur-xl shadow-lg shadow-black/5"
+            ? "bg-white/95 backdrop-blur-xl border-b border-gray-100"
             : "bg-black/10 backdrop-blur-sm border-b border-white/10"
         }`}
       >
@@ -186,7 +186,7 @@ export default function Navbar() {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: 10 }}
-                            className="absolute left-0 mt-2 w-52 overflow-hidden bg-white py-2 shadow-2xl border border-gray-100"
+                            className="absolute left-0 mt-2 w-52 overflow-hidden bg-white py-2 border border-gray-100"
                           >
                             {link.submenu.map((sub) => (
                               <Link
@@ -264,7 +264,7 @@ export default function Navbar() {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 10, scale: 0.95 }}
                       transition={{ duration: 0.2 }}
-                      className="absolute right-0 z-[60] mt-2 w-52 overflow-hidden bg-white py-1 shadow-2xl"
+                      className="absolute right-0 z-[60] mt-2 w-52 overflow-hidden bg-white py-1 border border-gray-100"
                     >
                       {languages.map((lang) => (
                         <button
@@ -306,7 +306,7 @@ export default function Navbar() {
 
               <motion.a
                 href={sectionHref("#contact")}
-                className="ml-1 shrink-0 bg-gradient-to-r from-primary to-primary-dark px-4 py-2.5 text-base font-semibold uppercase tracking-wide text-white shadow-lg shadow-primary/30 transition-all duration-300 hover:shadow-xl hover:shadow-primary/40 xl:ml-2 xl:px-5 2xl:px-6"
+                className="ml-1 shrink-0 bg-gradient-to-r from-primary to-primary-dark px-4 py-2.5 text-base font-semibold uppercase tracking-wide text-white transition-all duration-300 xl:ml-2 xl:px-5 2xl:px-6"
                 whileHover={{ scale: 1.05, y: -1 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -531,7 +531,7 @@ export default function Navbar() {
                     transition={{ delay: 0.4 + i * 0.1 }}
                     className={`flex items-center gap-4 px-4 py-4 text-base transition-all ${
                       locale === lang.code
-                        ? "bg-primary text-white shadow-lg shadow-primary/20"
+                        ? "bg-primary text-white"
                         : "bg-gray-50 text-gray-700 active:scale-95"
                     }`}
                   >
@@ -566,7 +566,7 @@ export default function Navbar() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.8 }}
-                className="mt-8 w-full bg-gradient-to-r from-primary to-primary-dark py-5 text-center text-base font-bold text-white shadow-xl shadow-primary/30"
+                className="mt-8 w-full bg-gradient-to-r from-primary to-primary-dark py-5 text-center text-base font-bold text-white"
               >
                 {t("navbar.cta")}
               </motion.a>

@@ -124,7 +124,7 @@ export default function WhyChooseUs() {
               <div className="flex flex-wrap gap-4">
                 <motion.a
                   href="#contact"
-                  className="group inline-flex items-center gap-2 px-8 py-4 bg-[#E60023] text-white font-bold text-sm uppercase tracking-wider hover:bg-[#B8001C] transition-all duration-300 hover:shadow-lg hover:shadow-[#E60023]/25 hover:-translate-y-0.5"
+                  className="group inline-flex items-center gap-2 px-8 py-4 bg-[#E60023] text-white font-bold text-sm uppercase tracking-wider hover:bg-[#B8001C] transition-all duration-300 hover:-translate-y-0.5"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.97 }}
                 >
@@ -159,7 +159,7 @@ export default function WhyChooseUs() {
                   viewport={{ once: true }}
                   custom={i * 0.1}
                   whileHover={{ y: -6 }}
-                  className="group bg-white p-6 border border-gray-100 hover:border-[#E60023]/25 hover:shadow-xl transition-all duration-300"
+                  className="group bg-white p-6 border border-gray-100 hover:border-[#E60023]/25 transition-all duration-300"
                 >
                   <div className="w-12 h-12 bg-[#E60023]/8 flex items-center justify-center text-2xl mb-4 group-hover:bg-[#E60023]/15 transition-colors duration-300">
                     {pillar.icon}
