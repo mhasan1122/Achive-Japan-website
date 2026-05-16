@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CTABanner from "@/components/CTABanner";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import Teachers from "@/components/Teachers";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 import { useState, useEffect } from "react";
@@ -376,6 +377,7 @@ export default function AboutPage() {
       <ServicesGrid />
       <SSWSpecialization />
       <PhilosophySection />
+      <Teachers />
       <CTABanner />
       <Footer />
       <WhatsAppButton />

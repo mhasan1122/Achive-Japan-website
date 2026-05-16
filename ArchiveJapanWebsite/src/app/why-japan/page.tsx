@@ -12,10 +12,10 @@ import { JAPAN_PATHWAY_IMAGES } from "@/lib/japanPathways";
 
 /** Full-bleed backgrounds for the “Your path to Japan” section (crossfade). */
 const WHY_JAPAN_HERO_BACKGROUNDS = [
-  "/urban-skyline-modern-buildings.jpg",
-  "/yokohama-skyline-city.jpg",
-  "/heritage-red-bridge-japan.jpg",
-  "/golden-pavilion-kinkakuji-temple-kyoto-japan.jpg",
+  "/japan/urban-skyline-modern-buildings.jpg",
+  "/japan/yokohama-skyline-city.jpg",
+  "/japan/heritage-red-bridge-japan.jpg",
+  "/japan/golden-pavilion-kinkakuji-temple-kyoto-japan.jpg",
 ] as const;
 
 const BG_INTERVAL_MS = 6000;

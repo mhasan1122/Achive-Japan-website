@@ -60,7 +60,7 @@ export default function Footer() {
               className="mb-6"
             >
               <Image
-                src="/logo.png"
+                src="/brand/logo.png"
                 alt="Achieve Japan — Study, Work, Smile"
                 width={512}
                 height={180}

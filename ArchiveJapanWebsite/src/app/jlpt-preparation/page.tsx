@@ -8,9 +8,9 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 const HERO_IMAGES = [
-  "/man-practicing-japanese-handwriting-with-brush.jpg",
-  "/man-practicing-japanese-handwriting-with-brush-ink.jpg",
-  "/unrecognizable-businesswoman-working-office-writing-business-plans-her-notebook.jpg",
+  "/education/man-practicing-japanese-handwriting-with-brush.jpg",
+  "/education/man-practicing-japanese-handwriting-with-brush-ink.jpg",
+  "/education/unrecognizable-businesswoman-working-office-writing-business-plans-her-notebook.jpg",
 ];
 
 // ─── Animation Variants ────────────────────────────────────────────────────────

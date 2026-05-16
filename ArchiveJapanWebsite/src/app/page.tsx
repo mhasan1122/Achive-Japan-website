@@ -4,6 +4,7 @@ import Stats from "@/components/Stats";
 import Programs from "@/components/Programs";
 import HowItWorks from "@/components/HowItWorks";
 import WhyChooseUs from "@/components/WhyChooseUs";
+import Teachers from "@/components/Teachers";
 import Testimonials from "@/components/Testimonials";
 import CTABanner from "@/components/CTABanner";
 import Contact from "@/components/Contact";
@@ -19,6 +20,7 @@ export default function Home() {
       <Programs />
       <HowItWorks />
       <WhyChooseUs />
+      <Teachers />
       <Testimonials />
       <CTABanner />
       <Contact />

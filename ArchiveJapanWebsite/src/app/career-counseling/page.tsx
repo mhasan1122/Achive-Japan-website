@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 
-const HERO_IMAGES = ["/marketing-group-discussing-research-result.jpg", "/person-working-office.jpg"];
+const HERO_IMAGES = ["/careers/marketing-group-discussing-research-result.jpg", "/careers/person-working-office.jpg"];
 
 // ─── Animation Variants ────────────────────────────────────────────────────────
 const fadeUp = {

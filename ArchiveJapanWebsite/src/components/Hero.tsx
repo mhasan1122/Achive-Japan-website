@@ -7,11 +7,11 @@ import { useLanguage } from "@/context/LanguageContext";
 
 /** Public-folder paths; segments are encoded when used in URLs (spaces in filenames). */
 const HERO_IMAGES = [
-  "/fuji-mountain-cherry-blossoms-spring-japan.jpg",
-  "/Rectangle 34626572.png",
-  "/beautiful-landmark-fuji-mountain-chureito-pagoda-sunset-japan.jpg",
-  "/mountain-fuji-maple-autumn 1 (1) copy.png",
-  "/Rectangle 34626573.png",
+  "/heroes/fuji-mountain-cherry-blossoms-spring-japan.jpg",
+  "/heroes/Rectangle 34626572.png",
+  "/heroes/beautiful-landmark-fuji-mountain-chureito-pagoda-sunset-japan.jpg",
+  "/heroes/mountain-fuji-maple-autumn 1 (1) copy.png",
+  "/heroes/Rectangle 34626573.png",
 ];
 
 function encodePublicImagePath(path: string): string {

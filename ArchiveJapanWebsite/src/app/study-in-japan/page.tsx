@@ -44,7 +44,7 @@ export default function StudyInJapanPage() {
       <section className="relative pt-32 pb-20 overflow-hidden bg-secondary">
         <div className="absolute inset-0 z-0">
           <NextImage
-            src="/Keio_University.webp"
+            src="/education/Keio_University.webp"
             alt="Keio University Campus"
             fill
             className="object-cover opacity-50"
@@ -122,7 +122,7 @@ export default function StudyInJapanPage() {
             </div>
             <motion.div variants={fadeUp} className="relative aspect-square rounded-3xl overflow-hidden border border-gray-100">
               <NextImage
-                src="/Keio_University.webp"
+                src="/education/Keio_University.webp"
                 alt="Keio University - Japanese Higher Education"
                 fill
                 className="object-cover"
@@ -196,7 +196,7 @@ export default function StudyInJapanPage() {
               className="relative aspect-[4/5] rounded-[3rem] overflow-hidden border border-gray-100"
             >
               <NextImage
-                src="/day-city-view.jpg"
+                src="/japan/day-city-view.jpg"
                 alt="City avenue and study abroad destination"
                 fill
                 className="object-cover"
@@ -363,7 +363,7 @@ export default function StudyInJapanPage() {
           className="absolute inset-0 bg-cover bg-center opacity-10"
           style={{
             backgroundImage:
-              "url('/Keio_University.webp')",
+              "url('/education/Keio_University.webp')",
           }}
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6">

@@ -140,7 +140,7 @@ export default function Navbar() {
               whileTap={{ scale: 0.98 }}
             >
               <Image
-                src="/logo.png"
+                src="/brand/logo.png"
                 alt="Achieve Japan — Study, Work, Smile"
                 width={640}
                 height={200}

@@ -326,9 +326,48 @@ export const translations: any = {
         rights_full: "All rights reserved."
       },
       rights: "All rights reserved.",
-      privacy: "Privacy Policy",
       terms: "Terms of Service"
     },
+    teachers: {
+      badge: "Our Instructors",
+      headline: "Learn from Certified",
+      headline_highlight: "Experts",
+      description: "Our team of native Japanese and certified local instructors brings decades of experience to help you master Japanese quickly and effectively.",
+      see_more: "See Profile",
+      close: "Close",
+      specialty: "Specialty",
+      experience: "Experience",
+      profiles: [
+        {
+          id: "t1",
+          name: "Sato sensei",
+          role: "Senior Native Instructor",
+          specialty: "Business Japanese & JLPT N1",
+          experience: "20+ Years",
+          bio: "With over two decades of teaching experience in Tokyo and Dhaka, Sato sensei specializes in preparing students for high-level professional environments in Japan.",
+          image: "/teachers/teacher1.jpg"
+        },
+        {
+          id: "t2",
+          name: "Tanaka sensei",
+          role: "Native Language Expert",
+          specialty: "Conversation & Culture",
+          experience: "12+ Years",
+          bio: "Tanaka sensei focuses on practical communication and cultural nuances, ensuring students are ready for daily life and social interactions in Japan.",
+          image: "/teachers/teacher2.jpg"
+        },
+        {
+          id: "t3",
+          name: "Rahman sensei",
+          role: "Lead Local Instructor",
+          specialty: "JLPT N5-N3 & SSW Prep",
+          experience: "10+ Years",
+          bio: "A JLPT N1 certified expert, Rahman sensei bridges the gap between Bengali and Japanese learning styles, making complex grammar easy to understand.",
+          image: "/teachers/teacher3.jpg"
+        }
+      ]
+    },
+
     about_page: {
       hero: {
         badge: "Your Trusted Japanese Language & Career Consultant",
@@ -804,6 +843,46 @@ export const translations: any = {
         closed: "বন্ধ"
       }
     },
+    teachers: {
+      badge: "আমাদের শিক্ষকগণ",
+      headline: "সেরা বিশেষজ্ঞদের কাছ থেকে",
+      headline_highlight: "শিখুন",
+      description: "আমাদের নেটিভ জাপানি এবং সার্টিফাইড লোকাল ইনস্ট্রাক্টরদের টিম আপনাকে দ্রুত এবং কার্যকরভাবে জাপানি ভাষা শিখতে সাহায্য করার জন্য কয়েক দশকের অভিজ্ঞতা নিয়ে কাজ করছে।",
+      see_more: "প্রোফাইল দেখুন",
+      close: "বন্ধ করুন",
+      specialty: "বিশেষত্ব",
+      experience: "অভিজ্ঞতা",
+      profiles: [
+        {
+          id: "t1",
+          name: "সাতো সেনসেই",
+          role: "সিনিয়র নেティブ ইনস্ট্রাক্টর",
+          specialty: "বিজনেস জাপানিজ এবং JLPT N1",
+          experience: "২০+ বছর",
+          bio: "টোকিও এবং ঢাকায় দুই দশকেরও বেশি শিক্ষকতার অভিজ্ঞতা সম্পন্ন সাতো সেনসেই জাপানের উচ্চ-স্তরের পেশাদার পরিবেশের জন্য শিক্ষার্থীদের প্রস্তুত করতে বিশেষজ্ঞ।",
+          image: "/teachers/teacher1.jpg"
+        },
+        {
+          id: "t2",
+          name: "তানাকা সেনসেই",
+          role: "নেটিভ ল্যাঙ্গুয়েজ এক্সপার্ট",
+          specialty: "কথোপকথন এবং সংস্কৃতি",
+          experience: "১২+ বছর",
+          bio: "তানাকা সেনসেই ব্যবহারিক যোগাযোগ এবং সাংস্কৃতিক সূক্ষ্মতার উপর গুরুত্ব দেন, যা শিক্ষার্থীদের জাপানে দৈনন্দিন জীবন এবং সামাজিক মিথস্ক্রিয়ার জন্য প্রস্তুত করে তোলে।",
+          image: "/teachers/teacher2.jpg"
+        },
+        {
+          id: "t3",
+          name: "রহমান সেনসেই",
+          role: "লিড লোকাল ইনস্ট্রাক্টর",
+          specialty: "JLPT N5-N3 এবং SSW প্রস্তুতি",
+          experience: "১০+ বছর",
+          bio: "একজন JLPT N1 সার্টিফাইড বিশেষজ্ঞ হিসেবে, রহমান সেনসেই বাংলা এবং জাপানি শেখার পদ্ধতির মধ্যে সেতুবন্ধন তৈরি করেন, যা জটিল ব্যাকরণকেও সহজবোধ্য করে তোলে।",
+          image: "/teachers/teacher3.jpg"
+        }
+      ]
+    },
+
     cta_banner: {
       title_line_1: "জাপানে যাওয়ার জন্য",
       title_line_2: "প্রস্তুত তো?",
@@ -1463,6 +1542,45 @@ export const translations: any = {
           desc: "適切な指導と共に、今日から日本への旅を始めてください。ダッカのバナスリにある弊社へお越しください。",
           button: "今すぐお問い合わせ"
         }
+      },
+      teachers: {
+        badge: "講師紹介",
+        headline: "認定エキスパートから",
+        headline_highlight: "学ぶ",
+        description: "当校の日本人ネイティブ講師と認定地元の講師陣は、数十年の経験を活かし、皆さんが迅速かつ効果的に日本語をマスターできるようサポートします。",
+        see_more: "プロフィールを見る",
+        close: "閉じる",
+        specialty: "専門",
+        experience: "経験",
+        profiles: [
+          {
+            id: "t1",
+            name: "佐藤先生",
+            role: "シニアネイティブ講師",
+            specialty: "ビジネス日本語 & JLPT N1",
+            experience: "20年以上",
+            bio: "東京とダッカで20年以上の指導経験を持つ佐藤先生は、日本の高度なプロフェッショナル環境に向けた学生の準備を専門としています。",
+            image: "/teachers/teacher1.jpg"
+          },
+          {
+            id: "t2",
+            name: "田中先生",
+            role: "ネイティブ言語エキスパート",
+            specialty: "会話 & 文化",
+            experience: "12年以上",
+            bio: "田中先生は、実践的なコミュニケーションと文化的なニュアンスに焦点を当て、学生が日本での日常生活や社会生活に即応できるよう指導します。",
+            image: "/teachers/teacher2.jpg"
+          },
+          {
+            id: "t3",
+            name: "ラーマン先生",
+            role: "リードローカル講師",
+            specialty: "JLPT N5-N3 & SSW対策",
+            experience: "10年以上",
+            bio: "JLPT N1認定のエキスパートであるラーマン先生は、ベンガル語と日本語の学習スタイルの架け橋となり、複雑な文法を分かりやすく解説します。",
+            image: "/teachers/teacher3.jpg"
+          }
+        ]
       }
     }
   }

@@ -111,6 +111,20 @@ const LOCATION_POINTS = [
   "Nearby scenic relaxation spots: Hatirjheel & Aftabnagar",
 ];
 
+const LOCATION_IMAGES = [
+  { src: "/location/IMG_7625-HDR.jpg", alt: "Achieve Japan institute in Banasree, Rampura" },
+  { src: "/location/01_Maruf.2e16d0ba.fill-400x400_m6aR9oC.jpg", alt: "Campus and learning environment" },
+  { src: "/location/5def7855f3981746599691.jpg", alt: "Surroundings near Narai River" },
+  { src: "/location/about BRACU1.jpg", alt: "Convenient access near BRAC University" },
+] as const;
+
+function encodePublicImagePath(path: string): string {
+  return path
+    .split("/")
+    .map((part) => (part ? encodeURIComponent(part) : ""))
+    .join("/");
+}
+
 const HERO_BGS = [
   "/kawaii/IMG_0075.JPG",
   "/kawaii/IMG_0124.JPG",
@@ -314,7 +328,9 @@ export default function WhyChooseAchieveJapanPage() {
       {/* ── LOCATION ──────────────────────────────────────────────── */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <motion.div
+            className="grid lg:grid-cols-2 gap-16 items-center"
+          >
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -323,38 +339,26 @@ export default function WhyChooseAchieveJapanPage() {
               className="order-2 lg:order-1"
             >
               <div className="grid grid-cols-2 gap-4">
-                <div className="relative aspect-square overflow-hidden shadow-lg">
-                  <NextImage
-                    src="/tourist-looking-fuji-mountain-cherry-blossom-spring-fujinomiya-japan.jpg"
-                    alt="Beautiful Japan scenery"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="relative aspect-square overflow-hidden shadow-lg mt-8">
-                  <NextImage
-                    src="/fuji-mountain-cherry-blossoms-spring-japan.jpg"
-                    alt="Fuji mountain cherry blossoms"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="relative aspect-square overflow-hidden shadow-lg -mt-8">
-                  <NextImage
-                    src="/yokohama-skyline-city.jpg"
-                    alt="Japan city skyline"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="relative aspect-square overflow-hidden shadow-lg">
-                  <NextImage
-                    src="/urban-skyline-modern-buildings.jpg"
-                    alt="Modern Japan"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
+                {LOCATION_IMAGES.map((img, i) => (
+                  <motion.div
+                    key={img.src}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: i * 0.08 }}
+                    className={`relative aspect-square overflow-hidden shadow-lg ${
+                      i === 1 ? "mt-8" : i === 2 ? "-mt-8" : ""
+                    }`}
+                  >
+                    <NextImage
+                      src={encodePublicImagePath(img.src)}
+                      alt={img.alt}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 1024px) 50vw, 25vw"
+                    />
+                  </motion.div>
+                ))}
               </div>
             </motion.div>
 
@@ -389,7 +393,7 @@ export default function WhyChooseAchieveJapanPage() {
                 ))}
               </ul>
             </motion.div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
@@ -470,12 +474,12 @@ export default function WhyChooseAchieveJapanPage() {
             viewport={{ once: true }}
           >
             {[
-              { src: "/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg", alt: "Japanese calligraphy class", tall: true },
-              { src: "/learning-programming-language.jpg", alt: "Digital classroom learning", tall: false },
-              { src: "/marketing-group-discussing-research-result.jpg", alt: "Group study session", tall: false },
-              { src: "/asian-businessmen-businesswomen-meeting-brainstorming-ideas-about-creative-web-design-planning-application-developing-template-layout-mobile-phone-project-working-together-small-office.jpg", alt: "Professional training", tall: false },
-              { src: "/smiling-business-people-holding-meeting-office.jpg", alt: "Career counseling", tall: false },
-              { src: "/portrait-business-people-worker-team-outside.jpg", alt: "Our team and students", tall: true },
+              { src: "/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg", alt: "Japanese calligraphy class", tall: true },
+              { src: "/education/learning-programming-language.jpg", alt: "Digital classroom learning", tall: false },
+              { src: "/careers/marketing-group-discussing-research-result.jpg", alt: "Group study session", tall: false },
+              { src: "/careers/asian-businessmen-businesswomen-meeting-brainstorming-ideas-about-creative-web-design-planning-application-developing-template-layout-mobile-phone-project-working-together-small-office.jpg", alt: "Professional training", tall: false },
+              { src: "/careers/smiling-business-people-holding-meeting-office.jpg", alt: "Career counseling", tall: false },
+              { src: "/careers/portrait-business-people-worker-team-outside.jpg", alt: "Our team and students", tall: true },
             ].map((img, i) => (
               <motion.div
                 key={i}
