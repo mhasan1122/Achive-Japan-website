@@ -46,6 +46,7 @@ export default function Navbar() {
       ]
     },
     { name: "Career Counseling", href: "/career-counseling" },
+    { name: t("navbar.partners"), href: "/partners" },
     { name: t("navbar.about"), href: "/about" },
   ];
 
@@ -73,6 +74,7 @@ export default function Navbar() {
     if (href === "/ssw-program") return pathname === "/ssw-program";
     if (href === "/jlpt-preparation") return pathname === "/jlpt-preparation";
     if (href === "/jlpt-n5") return pathname === "/jlpt-n5";
+    if (href === "/partners") return pathname === "/partners";
     return false;
   };
 
