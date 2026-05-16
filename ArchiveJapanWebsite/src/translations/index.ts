@@ -337,33 +337,96 @@ export const translations: any = {
       close: "Close",
       specialty: "Specialty",
       experience: "Experience",
+      biography: "Biography",
       profiles: [
         {
           id: "t1",
-          name: "Sato sensei",
-          role: "Senior Native Instructor",
-          specialty: "Business Japanese & JLPT N1",
-          experience: "20+ Years",
-          bio: "With over two decades of teaching experience in Tokyo and Dhaka, Sato sensei specializes in preparing students for high-level professional environments in Japan.",
-          image: "/teachers/teacher1.jpg"
+          name: "Kurata Sensei",
+          role: "Senior Native Japanese Instructor",
+          specialty: "JFT, SSW (Nursing, Architecture, Food Service) & Practical Communication",
+          experience: "Teaching in Japan & overseas; JFT/SSW program leadership",
+          bio: "A passionate native instructor who connects practical Japanese with real communication—helping students pass JFT and SSW exams and thrive in Japan.",
+          image: "/teachers/Kurata Sensei.png",
+          sections: [
+            {
+              title: "Job Summary",
+              body: "Alongside chiropractic work, Kurata Sensei has always loved travel and languages. He studied Japanese and foreign languages at university and has taught with high motivation in Japan and overseas ever since becoming a Japanese language teacher—a career he truly loves."
+            },
+            {
+              title: "Teaching Philosophy",
+              body: "Even when students encounter Japanese through cars, anime, or games, few meet real Japanese people or use the language in daily life. In class, the focus is on usable Japanese and communication: enjoying study with a native teacher, speaking and responding naturally, and understanding how language shapes behavior."
+            },
+            {
+              title: "Teaching Approach",
+              body: "Drawing on his own language-learning experience, he understands students' anxiety when progress feels slow. Lessons stay enjoyable through kamishibai storytelling, Japanese news on a projector, culture topics such as wabi-sabi, J-Pop and anime, early shadowing for everyday conversation and plain form, part-of-speech practice, and vocabulary building with antonyms and synonyms."
+            },
+            {
+              title: "Connecting Japan & the World",
+              body: "In the internet age, Japan feels closer to the world in people, goods, and information. Students come for careers, subculture, travel, further study, or study abroad. Kurata Sensei helps learners gain practical Japanese and become talent who can contribute at work—supporting Japan's needs in inbound tourism, demographics, and global exchange."
+            },
+            {
+              title: "Achievements & Self-Promotion",
+              body: "For about a year he helped launch and run a new school for a Sri Lankan sending organization—handling student management, on-site training, and materials. He teaches three hours of JFT and four hours of SSW (nursing, architecture, food service) daily. After completing the Irodori textbook in three months, most non-kanji-background students passed JFT and SSW on the first try, with support through interviews. He has written Japanese textbooks, developed a Japanese learning app, and runs the AlUEO JAPANESE YouTube channel—always respecting each student's culture and individuality."
+            }
+          ]
         },
         {
           id: "t2",
-          name: "Tanaka sensei",
-          role: "Native Language Expert",
-          specialty: "Conversation & Culture",
-          experience: "12+ Years",
-          bio: "Tanaka sensei focuses on practical communication and cultural nuances, ensuring students are ready for daily life and social interactions in Japan.",
-          image: "/teachers/teacher2.jpg"
+          name: "Kengo Miyoshi",
+          role: "Japanese Language Instructor",
+          specialty: "Lesson preparation, pronunciation, conversation & role-play",
+          experience: "San-Yu Language Institute internship (2024); Human Academy teacher training (completed)",
+          bio: "Completed comprehensive Japanese language teacher training and gained hands-on classroom experience through a two-week internship at San-Yu Language Institute in Taiwan.",
+          image: "/teachers/Miyoshi sensei.jpeg",
+          sections: [
+            {
+              title: "Professional Summary",
+              body: "During my third year at university, I participated in a two-week internship at San-Yu Language Institute (Private Cram School) in Hsinchu City. My main responsibilities included lesson preparation and assisting with parts of actual classes."
+            },
+            {
+              title: "Professional Experience",
+              body: "San-Yu Language Institute (Private Cram School), Hsinchu City — September 1–14, 2024. Collaborated with teachers in charge of five classes ranging from beginner to advanced to prepare lessons tailored to each proficiency level. Conducted parts of actual lessons, including vocabulary pronunciation practice, conversation practice, and role-play activities with students (5–12 students per class)."
+            },
+            {
+              title: "Qualifications",
+              body: "Human Academy — Comprehensive Japanese Language Teacher Training Course (Completed)"
+            },
+            {
+              title: "Self-Promotion",
+              body: "Through this internship, I learned both the challenges of lesson preparation and teaching in an actual classroom, as well as the enjoyment of successfully teaching Japanese to students. When the same explanation did not work, I tried different approaches such as changing example sentences, using gestures, or drawing illustrations to aid understanding. I would like to apply these experiences and skills to contribute effectively at Achieve Japan."
+            }
+          ]
         },
         {
           id: "t3",
-          name: "Rahman sensei",
-          role: "Lead Local Instructor",
-          specialty: "JLPT N5-N3 & SSW Prep",
-          experience: "10+ Years",
-          bio: "A JLPT N1 certified expert, Rahman sensei bridges the gap between Bengali and Japanese learning styles, making complex grammar easy to understand.",
-          image: "/teachers/teacher3.jpg"
+          name: "Yukari Obayashi",
+          role: "Japanese Language Instructor",
+          specialty: "Native Japanese, business communication & cross-cultural education",
+          experience: "DIP Corporation (2024–2025); Kochi University of Technology; teacher training in progress",
+          bio: "Economics graduate with corporate experience, completing Japanese Language Teacher Training. Motivated to support overseas students in reaching their academic and career goals.",
+          image: "/teachers/YUKARI OBAYASHI.png",
+          sections: [
+            {
+              title: "Objective",
+              body: "To contribute to Japanese language education overseas and support students in achieving their academic and professional goals. I aim to apply my corporate communication experience and teacher training at Achieve Japan."
+            },
+            {
+              title: "Summary",
+              body: "Bachelor's degree in Economics and Management from Kochi University of Technology. One year of professional experience at DIP Corporation in Japan. Currently completing a Japanese Language Teacher Training Course (expected completion April 2027). Strong communication skills, cross-cultural adaptability, and high motivation to work in an international educational environment."
+            },
+            {
+              title: "Work Experience",
+              body: "DIP Corporation, Japan — April 2024 to May 2025. Worked in a corporate business environment supporting recruitment-related operations. Communicated with clients and internal teams to coordinate business processes, developed professional communication and problem-solving skills, and managed tasks efficiently under deadlines."
+            },
+            {
+              title: "Education",
+              body: "Kochi University of Technology, Japan — Bachelor of Economics and Management (April 2020 – March 2024). Hiroshima Kanon High School, Japan (April 2017 – March 2020)."
+            },
+            {
+              title: "Certifications & Skills",
+              body: "Japanese Language Teacher Training Course (in progress; expected completion April 2027). Driver's License (Automatic Transmission), Japan (February 2022). Skills: native Japanese, business-level communication, cross-cultural understanding, and basic Microsoft Office."
+            }
+          ]
         }
       ]
     },
@@ -852,33 +915,96 @@ export const translations: any = {
       close: "বন্ধ করুন",
       specialty: "বিশেষত্ব",
       experience: "অভিজ্ঞতা",
+      biography: "জীবনী",
       profiles: [
         {
           id: "t1",
-          name: "সাতো সেনসেই",
-          role: "সিনিয়র নেティブ ইনস্ট্রাক্টর",
-          specialty: "বিজনেস জাপানিজ এবং JLPT N1",
-          experience: "২০+ বছর",
-          bio: "টোকিও এবং ঢাকায় দুই দশকেরও বেশি শিক্ষকতার অভিজ্ঞতা সম্পন্ন সাতো সেনসেই জাপানের উচ্চ-স্তরের পেশাদার পরিবেশের জন্য শিক্ষার্থীদের প্রস্তুত করতে বিশেষজ্ঞ।",
-          image: "/teachers/teacher1.jpg"
+          name: "কুরাতা সেনসেই",
+          role: "সিনিয়র নেটিভ জাপানি শিক্ষক",
+          specialty: "JFT, SSW (নার্সিং, স্থাপত্য, খাদ্যসেবা) ও ব্যবহারিক যোগাযোগ",
+          experience: "জাপান ও বিদেশে শিক্ষাদান; JFT/SSW প্রোগ্রাম নেতৃত্ব",
+          bio: "ব্যবহারযোগ্য জাপানি ও যোগাযোগকে গুরুত্ব দিয়ে শিক্ষার্থীদের JFT ও SSW পরীক্ষায় সাফল্য এবং জাপানে কাজের প্রস্তুতিতে সহায়তা করেন।",
+          image: "/teachers/Kurata Sensei.png",
+          sections: [
+            {
+              title: "কাজের সারাংশ",
+              body: "চিরোপ্রাক্তিক কাজের পাশাপাশি ভ্রমণ ও ভাষা প্রেমী কুরাতা সেনসেই বিশ্ববিদ্যালয়ে জাপানি ও বিদেশি ভাষা অধ্যয়ন করেছেন। জাপানি ভাষার শিক্ষক হওয়ার পর থেকে জাপান ও বিদেশে উচ্চ অনুপ্রেরণায় শিক্ষাদান করছেন—এটি তার প্রিয় পেশা।"
+            },
+            {
+              title: "শিক্ষাদানের দর্শন",
+              body: "শিক্ষার্থীরা অনেক সময় জাপানি সংস্কৃতির সঙ্গে পরিচিত হলেও প্রকৃত জাপানি মানুষ বা ভাষার সঙ্গে কম যোগাযোগ করে। তার ক্লাসে ব্যবহারযোগ্য জাপানি ও যোগাযোগকে সর্বোচ্চ গুরুত্ব দেওয়া হয়—নেটিভ শিক্ষকের সঙ্গে কথা বলার আনন্দ, তাৎক্ষণিক প্রতিক্রিয়া এবং ভাষা ও আচরণের সম্পর্ক অনুভব করানো হয়।"
+            },
+            {
+              title: "শিক্ষাদান পদ্ধতি",
+              body: "নিজের ভাষা শেখার অভিজ্ঞতা থেকে শিক্ষার্থীদের উদ্বেগ বুঝে তিনি কামিশিবাই, প্রজেক্টরে জাপানি সংবাদ, ওয়াবি-সাবি সহ সংস্কৃতি, জে-পপ ও অ্যানিমে, প্রাথমিক শ্যাডোয়িং, রূপ পরিবর্তন অনুশীলন এবং শব্দভাণ্ডার প্রসারের মতো কৌশলে আনন্দদায়ক পাঠ দেন।"
+            },
+            {
+              title: "জাপান ও বিশ্বকে সংযুক্ত করা",
+              body: "ইন্টারনেট যুগে জাপান বিশ্বের কাছাকাছি। ক্যারিয়ার, সাবকালচার, ভ্রমণ বা উচ্চশিক্ষার জন্য জাপানি শেখা শুরু হয়। তিনি ব্যবহারযোগ্য জাপানি শেখিয়ে কর্মক্ষেত্রে অবদান রাখতে সক্ষম মানবসম্পদ গড়ে তোলেন।"
+            },
+            {
+              title: "অর্জন ও পরিচয়",
+              body: "প্রায় এক বছর শ্রীলঙ্কান পাঠানো সংস্থার নতুন স্কুল চালু ও পরিচালনায় সহায়তা করেছেন। প্রতিদিন ৩ ঘণ্টা JFT ও ৪ ঘণ্টা SSW (নার্সিং, স্থাপত্য, খাদ্যসেবা) পড়ান। তিন মাসে 'ইরোডোরি' শেষ করে অধিকাংশ শিক্ষার্থী প্রথম চেষ্টায় JFT ও SSW উত্তীর্ণ হয়েছে। তিনি পাঠ্যপুস্তক, মোবাইল অ্যাপ ও AlUEO JAPANESE ইউটিউব চ্যানেলও পরিচালনা করেন।"
+            }
+          ]
         },
         {
           id: "t2",
-          name: "তানাকা সেনসেই",
-          role: "নেটিভ ল্যাঙ্গুয়েজ এক্সপার্ট",
-          specialty: "কথোপকথন এবং সংস্কৃতি",
-          experience: "১২+ বছর",
-          bio: "তানাকা সেনসেই ব্যবহারিক যোগাযোগ এবং সাংস্কৃতিক সূক্ষ্মতার উপর গুরুত্ব দেন, যা শিক্ষার্থীদের জাপানে দৈনন্দিন জীবন এবং সামাজিক মিথস্ক্রিয়ার জন্য প্রস্তুত করে তোলে।",
-          image: "/teachers/teacher2.jpg"
+          name: "কেংগো মিয়োশি",
+          role: "জাপানি ভাষা শিক্ষক",
+          specialty: "পাঠ প্রস্তুতি, উচ্চারণ, কথোপকথন ও রোল-প্লে",
+          experience: "সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউট ইন্টার্নশিপ (২০২৪); হিউম্যান একাডেমি শিক্ষক প্রশিক্ষণ (সম্পন্ন)",
+          bio: "সম্পূর্ণ জাপানি ভাষা শিক্ষক প্রশিক্ষণ সম্পন্ন করেছেন এবং তাইওয়ানের সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউটে দুই সপ্তাহের ইন্টার্নশিপের মাধ্যমে বাস্তব শ্রেণিকক্ষে শিক্ষাদানের অভিজ্ঞতা অর্জন করেছেন।",
+          image: "/teachers/Miyoshi sensei.jpeg",
+          sections: [
+            {
+              title: "পেশাগত সারাংশ",
+              body: "বিশ্ববিদ্যালয়ের তৃতীয় বর্ষে তাইওয়ানের হসিনচু শহরের সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউটে (বেসরকারি ক্র্যাম স্কুল) দুই সপ্তাহের ইন্টার্নশিপে অংশ নিয়েছি। প্রধান দায়িত্ব ছিল পাঠ প্রস্তুতি এবং প্রকৃত ক্লাসের কিছু অংশে সহায়তা করা।"
+            },
+            {
+              title: "পেশাগত অভিজ্ঞতা",
+              body: "সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউট (বেসরকারি ক্র্যাম স্কুল), হসিনচু — ১–১৪ সেপ্টেম্বর, ২০২৪। শিক্ষানবিশ থেকে উন্নত পর্যায়ের পাঁচটি ক্লাসের শিক্ষকদের সঙ্গে প্রতিটি দক্ষতার স্তর অনুযায়ী পাঠ প্রস্তুতিতে সহযোগিতা করেছি। শব্দভাণ্ডার উচ্চারণ, কথোপকথন অনুশীলন ও রোল-প্লে সহ প্রকৃত পাঠের অংশ পরিচালনা করেছি (প্রতি ক্লাসে ৫–১২ জন শিক্ষার্থী)।"
+            },
+            {
+              title: "যোগ্যতা",
+              body: "হিউম্যান একাডেমি — সমন্বিত জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স (সম্পন্ন)"
+            },
+            {
+              title: "আত্ম-পরিচয়",
+              body: "এই ইন্টার্নশিপের মাধ্যমে পাঠ প্রস্তুতি ও প্রকৃত শ্রেণিকক্ষে শিক্ষাদানের চ্যালেঞ্জ এবং শিক্ষার্থীদের জাপানি শেখানোর আনন্দ—উভয়ই শিখেছি। একই ব্যাখ্যা কাজ না করলে উদাহরণ বাক্য পরিবর্তন, অঙ্গভঙ্গি বা চিত্র অঙ্কনের মতো ভিন্ন পদ্ধতি চেষ্টা করেছি। এই অভিজ্ঞতা ও দক্ষতা অ্যাচিভ জাপানে কার্যকরভাবে অবদান রাখতে চাই।"
+            }
+          ]
         },
         {
           id: "t3",
-          name: "রহমান সেনসেই",
-          role: "লিড লোকাল ইনস্ট্রাক্টর",
-          specialty: "JLPT N5-N3 এবং SSW প্রস্তুতি",
-          experience: "১০+ বছর",
-          bio: "একজন JLPT N1 সার্টিফাইড বিশেষজ্ঞ হিসেবে, রহমান সেনসেই বাংলা এবং জাপানি শেখার পদ্ধতির মধ্যে সেতুবন্ধন তৈরি করেন, যা জটিল ব্যাকরণকেও সহজবোধ্য করে তোলে।",
-          image: "/teachers/teacher3.jpg"
+          name: "ইউকারি ওবায়াশি",
+          role: "জাপানি ভাষা শিক্ষক",
+          specialty: "নেটিভ জাপানি, ব্যবসায়িক যোগাযোগ ও আন্তঃসাংস্কৃতিক শিক্ষা",
+          experience: "ডিআইপি কর্পোরেশন (২০২৪–২০২৫); কোচি প্রযুক্তি বিশ্ববিদ্যালয়; শিক্ষক প্রশিক্ষণ চলমান",
+          bio: "অর্থনীতি স্নাতক ও কর্পোরেট অভিজ্ঞতাসম্পন্ন, জাপানি ভাষা শিক্ষক প্রশিক্ষণ সম্পন্ন করছেন। বিদেশে পড়ুয়াদের শিক্ষাগত ও পেশাগত লক্ষ্য অর্জনে সহায়তা করতে অনুপ্রাণিত।",
+          image: "/teachers/YUKARI OBAYASHI.png",
+          sections: [
+            {
+              title: "লক্ষ্য",
+              body: "বিদেশে জাপানি ভাষা শিক্ষায় অবদান রেখে শিক্ষার্থীদের শিক্ষাগত ও পেশাগত লক্ষ্য অর্জনে সহায়তা করা। কর্পোরেট যোগাযোগের অভিজ্ঞতা ও শিক্ষক প্রশিক্ষণ অ্যাচিভ জাপানে প্রয়োগ করতে চাই।"
+            },
+            {
+              title: "সারাংশ",
+              body: "কোচি প্রযুক্তি বিশ্ববিদ্যালয় থেকে অর্থনীতি ও ব্যবস্থাপনায় স্নাতক। জাপানের ডিআইপি কর্পোরেশনে এক বছরের পেশাদার অভিজ্ঞতা। বর্তমানে জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স করছেন (সমাপ্তির প্রত্যাশা: এপ্রিল ২০২৭)। শক্তিশালী যোগাযোগ দক্ষতা, আন্তঃসাংস্কৃতিক অভিযোজনক্ষমতা ও আন্তর্জাতিক শিক্ষা পরিবেশে কাজের উচ্চ অনুপ্রেরণা।"
+            },
+            {
+              title: "কর্ম অভিজ্ঞতা",
+              body: "ডিআইপি কর্পোরেশন, জাপান — এপ্রিল ২০২৪ থেকে মে ২০২৫। কর্পোরেট ব্যবসায়িক পরিবেশে নিয়োগ-সংক্রান্ত কাজে সহায়তা। ক্লায়েন্ট ও অভ্যন্তরীণ দলের সঙ্গে যোগাযোগ করে ব্যবসায়িক প্রক্রিয়া সমন্বয়, পেশাদার যোগাযোগ ও সমস্যা সমাধান দক্ষতা গড়ে তোলা এবং সময়সীমার মধ্যে কার্যকরভাবে কাজ সম্পন্ন করা।"
+            },
+            {
+              title: "শিক্ষা",
+              body: "কোচি প্রযুক্তি বিশ্ববিদ্যালয়, জাপান — অর্থনীতি ও ব্যবস্থাপনায় স্নাতক (এপ্রিল ২০২০ – মার্চ ২০২৪)। হিরোশিমা কানন উচ্চ বিদ্যালয়, জাপান (এপ্রিল ২০১৭ – মার্চ ২০২০)।"
+            },
+            {
+              title: "সার্টিফিকেশন ও দক্ষতা",
+              body: "জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স (চলমান; সমাপ্তির প্রত্যাশা এপ্রিল ২০২৭)। ড্রাইভিং লাইসেন্স (অটোমেটিক), জাপান (ফেব্রুয়ারি ২০২২)। দক্ষতা: নেটিভ জাপানি, ব্যবসায়িক-স্তরের যোগাযোগ, আন্তঃসাংস্কৃতিক বোঝাপড়া ও মাইক্রোসফ্ট অফিসের মৌলিক দক্ষতা।"
+            }
+          ]
         }
       ]
     },
@@ -1552,33 +1678,96 @@ export const translations: any = {
         close: "閉じる",
         specialty: "専門",
         experience: "経験",
+        biography: "プロフィール",
         profiles: [
           {
             id: "t1",
-            name: "佐藤先生",
-            role: "シニアネイティブ講師",
-            specialty: "ビジネス日本語 & JLPT N1",
-            experience: "20年以上",
-            bio: "東京とダッカで20年以上の指導経験を持つ佐藤先生は、日本の高度なプロフェッショナル環境に向けた学生の準備を専門としています。",
-            image: "/teachers/teacher1.jpg"
+            name: "倉田先生",
+            role: "シニアネイティブ日本語講師",
+            specialty: "JFT・SSW（介護・建築・外食）と実践的コミュニケーション",
+            experience: "国内外での指導・JFT/SSWプログラム運営",
+            bio: "実践的な日本語とコミュニケーションを重視し、JFT・SSW合格と日本での活躍を支えるネイティブ講師です。",
+            image: "/teachers/Kurata Sensei.png",
+            sections: [
+              {
+                title: "経歴概要",
+                body: "カイロプラクティックの傍ら、旅行と言語が好きで大学で日本語と外国語を学びました。日本語教師になってからも、国内外で高いモチベーションを持って教えることを愛する仕事として続けています。"
+              },
+              {
+                title: "指導理念",
+                body: "アニメやゲームなどで日本文化に触れても、実際の日本人や日本語に触れる機会はまだ少ないです。授業では使える日本語とコミュニケーションを最重視し、ネイティブ講師との会話の楽しさや、言語の違いが行動に与える影響を体感してもらいます。"
+              },
+              {
+                title: "指導方法",
+                body: "自身の語学学習経験から、進歩が感じられない不安を理解しています。紙芝居、プロジェクターでのニュース、わびさびなどの文化、J-POPやアニメ、早期シャドーイング、品詞変換、対義語・類義語による語彙拡張など、楽しい授業を心がけています。"
+              },
+              {
+                title: "日本と世界をつなぐ",
+                body: "インターネット時代、日本は人・物・情報の面で世界に近づいています。就労・サブカルチャー・留学など目的はさまざまです。実践的な日本語を身につけ、職場で即戦力となる人材育成を支援します。"
+              },
+              {
+                title: "実績・自己紹介",
+                body: "スリランカ送り出し機関の新校立ち上げから約1年、生徒管理・現場研修・教材開発を中心に担当。毎日JFT3時間、SSW（介護・建築・外食）4時間を指導。『いろどり』修了後、多くの生徒がJFT・SSWに一発合格。教材執筆、日本語学習アプリ開発、AlUEO JAPANESE YouTubeチャンネル運営も行っています。"
+              }
+            ]
           },
           {
             id: "t2",
-            name: "田中先生",
-            role: "ネイティブ言語エキスパート",
-            specialty: "会話 & 文化",
-            experience: "12年以上",
-            bio: "田中先生は、実践的なコミュニケーションと文化的なニュアンスに焦点を当て、学生が日本での日常生活や社会生活に即応できるよう指導します。",
-            image: "/teachers/teacher2.jpg"
+            name: "三好健吾",
+            role: "日本語講師",
+            specialty: "授業準備・発音・会話・ロールプレイ",
+            experience: "三友語学研究所インターン（2024年）・ヒューマンアカデミー日本語教師養成（修了）",
+            bio: "日本語教師養成講座を修了し、台湾・新竹の三友語学研究所での2週間のインターンを通じて、実際の教室での指導経験を積みました。",
+            image: "/teachers/Miyoshi sensei.jpeg",
+            sections: [
+              {
+                title: "経歴概要",
+                body: "大学3年次に、台湾・新竹市の三友語学研究所（私立塾）で2週間のインターンシップに参加しました。主な業務は授業準備と、実際の授業の一部のサポートでした。"
+              },
+              {
+                title: "職務経験",
+                body: "三友語学研究所（私立塾）、新竹市 — 2024年9月1日〜14日。初級から上級まで5クラスの担当教師と協力し、各レベルに合わせた授業準備を行いました。語彙の発音練習、会話練習、ロールプレイなど、実際の授業の一部を担当しました（1クラス5〜12名）。"
+              },
+              {
+                title: "資格",
+                body: "ヒューマンアカデミー — 日本語教師総合養成講座（修了）"
+              },
+              {
+                title: "自己PR",
+                body: "このインターンを通じて、授業準備と実際の教室での指導の難しさ、そして生徒に日本語を教えられた喜びの両方を学びました。同じ説明が伝わらないときは、例文の変更、ジェスチャー、イラストなど別の方法を試しました。これらの経験とスキルを活かし、Achieve Japanで貢献したいと考えています。"
+              }
+            ]
           },
           {
             id: "t3",
-            name: "ラーマン先生",
-            role: "リードローカル講師",
-            specialty: "JLPT N5-N3 & SSW対策",
-            experience: "10年以上",
-            bio: "JLPT N1認定のエキスパートであるラーマン先生は、ベンガル語と日本語の学習スタイルの架け橋となり、複雑な文法を分かりやすく解説します。",
-            image: "/teachers/teacher3.jpg"
+            name: "大林ゆかり",
+            role: "日本語講師",
+            specialty: "ネイティブ日本語・ビジネスコミュニケーション・異文化理解",
+            experience: "株式会社ディップ（2024–2025）・高知工科大学卒・教師養成（在学中）",
+            bio: "経済・経営学を専攻し企業勤務の経験を持ち、現在日本語教師養成講座を受講中。海外の学習者の学習・キャリア目標の達成を支援したいと考えています。",
+            image: "/teachers/YUKARI OBAYASHI.png",
+            sections: [
+              {
+                title: "志望動機",
+                body: "海外で日本語教育に貢献し、学習者の学習・キャリア目標の達成を支援したいと考えています。企業でのコミュニケーション経験と教師養成で学んだことを、Achieve Japanで活かしたいです。"
+              },
+              {
+                title: "概要",
+                body: "高知工科大学 経済・経営学部卒業。株式会社ディップで約1年の実務経験。現在、日本語教師養成講座を受講中（2027年4月修了見込み）。コミュニケーション能力、異文化への適応力があり、国際的な教育環境で働く意欲が高いです。"
+              },
+              {
+                title: "職務経験",
+                body: "株式会社ディップ（2024年4月〜2025年5月）。企業のビジネス環境で、採用関連業務をサポート。クライアントや社内チームと連携して業務を調整し、プロフェッショナルなコミュニケーション力と問題解決力を培い、期限のある業務を効率的に遂行しました。"
+              },
+              {
+                title: "学歴",
+                body: "高知工科大学 — 経済・経営学学士（2020年4月〜2024年3月）。広島観音高等学校（2017年4月〜2020年3月）。"
+              },
+              {
+                title: "資格・スキル",
+                body: "日本語教師養成講座（受講中・2027年4月修了見込み）。普通自動車免許（AT限定、2022年2月取得）。スキル：ネイティブ日本語、ビジネスレベルのコミュニケーション、異文化理解、Microsoft Officeの基礎。"
+              }
+            ]
           }
         ]
       }
