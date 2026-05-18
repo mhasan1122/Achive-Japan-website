@@ -8,6 +8,11 @@ export const translations: any = {
         program: "SSW Program",
         visa: "Visa Support"
       },
+      programs_dropdown: {
+        jlpt_prep: "JLPT Preparation",
+        jlpt_n5: "JLPT N5 Course"
+      },
+      career_counseling: "Career Counseling",
       stories: "Success Stories",
       about: "About",
       contact: "Contact",
@@ -178,7 +183,20 @@ export const translations: any = {
         r5_desc: "State-of-the-art classrooms with multimedia learning tools, digital materials, and a comfortable study environment.",
         r6_title: "Affordable Fees",
         r6_desc: "Competitive pricing with flexible installment plans. Quality education shouldn't break the bank."
-      }
+      },
+      facilities_title: "Facilities & Services You Will Get",
+      facility_items: [
+        "Complete JLPT N5, N4, N3, N2 & JFT A2 courses under one roof",
+        "Experienced native Japanese teachers",
+        "6 days/week structured classes",
+        "Minna no Nihongo & IRODORI study materials",
+        "450 sq ft air-conditioned digital classrooms with projectors & 3D monitors"
+      ],
+      promise_badge: "Our Promise",
+      promise_text:
+        "No false promises. Honest guidance based on your qualifications and potential — from Bangladesh to Japan and beyond.",
+      see_more: "See More",
+      learn_more: "Learn More"
     },
     stats: {
       s1: {
@@ -633,6 +651,11 @@ export const translations: any = {
         program: "এসএসডব্লিউ প্রোগ্রাম",
         visa: "ভিসা সাপোর্ট"
       },
+      programs_dropdown: {
+        jlpt_prep: "JLPT প্রস্তুতি",
+        jlpt_n5: "JLPT N5 কোর্স"
+      },
+      career_counseling: "ক্যারিয়ার কাউন্সেলিং",
       stories: "সাফল্যের গল্প",
       about: "আমাদের সম্পর্কে",
       contact: "যোগাযোগ",
@@ -803,7 +826,20 @@ export const translations: any = {
         r5_desc: "মাল্টিমিডিয়া লার্নিং টুলস, ডিজিটাল উপকরণ এবং একটি আরামদায়ক অধ্যয়নের পরিবেশ সহ অত্যাধুনিক ক্লাসরুম।",
         r6_title: "সাশ্রয়ী ফি",
         r6_desc: "নমনীয় কিস্তি পরিকল্পনা সহ প্রতিযোগিতামূলক মূল্য। মানসম্মত শিক্ষা আপনার পকেট খালি করবে না।"
-      }
+      },
+      facilities_title: "আপনি যে সুবিধা ও সেবা পাবেন",
+      facility_items: [
+        "এক ছাদের নিচে সম্পূর্ণ JLPT N5, N4, N3, N2 ও JFT A2 কোর্স",
+        "অভিজ্ঞ নেটিভ জাপানি শিক্ষক",
+        "সপ্তাহে ৬ দিনের কাঠামোবদ্ধ ক্লাস",
+        "মিন্না নো নিহোঙ্গো ও ইরোডোরি পাঠ্যসামগ্রী",
+        "৪৫০ বর্গফুট এয়ার কন্ডিশনড ডিজিটাল ক্লাসরুম, প্রোজেক্টর ও ৩ডি মনিটর"
+      ],
+      promise_badge: "আমাদের প্রতিশ্রুতি",
+      promise_text:
+        "কোনো মিথ্যা প্রতিশ্রুতি নয়। আপনার যোগ্যতা ও সম্ভাবনার ভিত্তিতে সৎ নির্দেশনা — বাংলাদেশ থেকে জাপান এবং তার পরেও।",
+      see_more: "আরও দেখুন",
+      learn_more: "আরও জানুন"
     },
     stats: {
       s1: {
@@ -1259,6 +1295,11 @@ export const translations: any = {
         program: "SSWプログラム",
         visa: "ビザサポート"
       },
+      programs_dropdown: {
+        jlpt_prep: "JLPT対策",
+        jlpt_n5: "JLPT N5コース"
+      },
+      career_counseling: "キャリアカウンセリング",
       stories: "成功事例",
       about: "私たちについて",
       contact: "お問い合わせ",
@@ -1429,7 +1470,20 @@ export const translations: any = {
         r5_desc: "マルチメディア学習ツールやデジタル教材を備えた最新の教室で学習できます。",
         r6_title: "リーズナブルな費用",
         r6_desc: "分割払いにも対応した競争力のある価格設定。質の高い教育を手頃な価格で提供します。"
-      }
+      },
+      facilities_title: "ご利用いただける施設とサービス",
+      facility_items: [
+        "JLPT N5〜N2およびJFT A2コースを一括で受講可能",
+        "経験豊富なネイティブ日本人講師",
+        "週6日の体系的な授業",
+        "みんなの日本語・いろどり教材",
+        "450平方フィートの空調完備デジタル教室（プロジェクター・3Dモニター付き）"
+      ],
+      promise_badge: "私たちの約束",
+      promise_text:
+        "誇大な約束はしません。資格と可能性に基づく誠実なガイダンスを、バングラデシュから日本、そしてその先まで。",
+      see_more: "もっと見る",
+      learn_more: "詳しく見る"
     },
     stats: {
       s1: {

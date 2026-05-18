@@ -8,13 +8,19 @@ import { usePathname } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
 
 const languages = [
-  { name: "English", code: "en", flag: "🇬🇧" },
-  { name: "Bangla", code: "bn", flag: "🇧🇩" },
-  { name: "Japan", code: "jp", flag: "🇯🇵" },
+  { code: "en", flag: "🇬🇧" },
+  { code: "bn", flag: "🇧🇩" },
+  { code: "jp", flag: "🇯🇵" },
 ] as const;
 
 export default function Navbar() {
   const { locale, setLocale, t } = useLanguage();
+
+  const langLabel = (code: (typeof languages)[number]["code"]) => {
+    if (code === "en") return t("navbar.lang_en");
+    if (code === "bn") return t("navbar.lang_bn");
+    return t("navbar.lang_jp");
+  };
   const pathname = usePathname();
   const sectionHref = (href: string) =>
     href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
@@ -33,8 +39,8 @@ export default function Navbar() {
       name: t("navbar.programs"),
       href: "#programs",
       submenu: [
-        { name: "JLPT Preparation", href: "/jlpt-preparation" },
-        { name: "JLPT N5 Course", href: "/jlpt-n5" },
+        { name: t("navbar.programs_dropdown.jlpt_prep"), href: "/jlpt-preparation" },
+        { name: t("navbar.programs_dropdown.jlpt_n5"), href: "/jlpt-n5" },
       ],
     },
     { 
@@ -45,7 +51,7 @@ export default function Navbar() {
         { name: t("navbar.ssw_dropdown.visa"), href: "/visa-support" },
       ]
     },
-    { name: "Career Counseling", href: "/career-counseling" },
+    { name: t("navbar.career_counseling"), href: "/career-counseling" },
     { name: t("navbar.partners"), href: "/partners" },
     { name: t("navbar.about"), href: "/about" },
   ];
@@ -243,7 +249,7 @@ export default function Navbar() {
                   }`}
                 >
                   <span className="text-xl leading-none">{activeLang.flag}</span>
-                  <span className="font-normal leading-tight">{activeLang.name}</span>
+                  <span className="font-normal leading-tight">{langLabel(activeLang.code)}</span>
                   <svg
                     className={`h-4 w-4 shrink-0 transition-transform duration-300 ${langOpen ? "rotate-180" : ""}`}
                     fill="none"
@@ -283,7 +289,7 @@ export default function Navbar() {
                           }`}
                         >
                           <span className="text-xl">{lang.flag}</span>
-                          <span>{lang.name}</span>
+                          <span>{langLabel(lang.code)}</span>
                           {locale === lang.code && (
                             <svg
                               className="ml-auto h-4 w-4"
@@ -541,7 +547,7 @@ export default function Navbar() {
                     <span
                       className={`leading-tight ${locale === lang.code ? "font-bold" : "font-normal"}`}
                     >
-                      {lang.name}
+                      {langLabel(lang.code)}
                     </span>
                     {locale === lang.code && (
                       <svg

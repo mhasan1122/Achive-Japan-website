@@ -29,6 +29,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     localStorage.setItem('language_preference', newLocale);
   };
 
+  useEffect(() => {
+    const htmlLang = locale === 'jp' ? 'ja' : locale === 'bn' ? 'bn' : 'en';
+    document.documentElement.lang = htmlLang;
+  }, [locale]);
+
   const t = (key: TranslationKey): any => {
     const keys = key.split('.');
     let result: any = translations[locale];

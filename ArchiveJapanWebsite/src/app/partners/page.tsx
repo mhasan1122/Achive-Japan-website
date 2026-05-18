@@ -8,6 +8,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CTABanner from "@/components/CTABanner";
+import DhakaOverviewVideo from "@/components/DhakaOverviewVideo";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 32 },
@@ -208,45 +209,7 @@ export default function PartnersPage() {
         </div>
       </section>
 
-      {/* Native Teachers Highlight */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="bg-secondary rounded-[3rem] p-12 lg:p-20 relative overflow-hidden text-white">
-            <div className="absolute right-0 top-0 w-1/2 h-full bg-primary/5 -skew-x-12 translate-x-1/4 pointer-events-none" />
-            <div className="relative z-10 grid lg:grid-cols-2 gap-16 items-center">
-              <div>
-                <h2 className="text-4xl lg:text-5xl font-black mb-8 leading-tight">
-                  Authentic <span className="text-primary italic">Native Japanese</span> Training
-                </h2>
-                <p className="text-xl text-white/80 mb-8 leading-relaxed">
-                  We have <strong>3 native Japanese teachers</strong> who teach students language communication, culture, discipline, and behavioral expectations.
-                </p>
-                <ul className="space-y-4">
-                  {[
-                    "Real Japanese communication styles",
-                    "Classroom and workplace manners",
-                    "Cultural values and discipline",
-                    "Confidence building before arrival"
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-center gap-4">
-                      <div className="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-xs text-white">✓</div>
-                      <span className="font-medium">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="relative aspect-square">
-                <NextImage
-                  src="/teachers/Kurata Sensei.png"
-                  alt="Native Teacher"
-                  fill
-                  className="object-cover rounded-full border-8 border-white/10"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <DhakaOverviewVideo />
 
       {/* Target Audience Tabs */}
       <section className="py-24 bg-white">
