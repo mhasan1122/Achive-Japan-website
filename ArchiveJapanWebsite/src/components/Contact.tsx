@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { DHAKA_PHONE_TEL, WHATSAPP_URL } from "@/lib/contact";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -251,7 +252,9 @@ export default function Contact() {
                 flag: "🇧🇩",
                 city: t("contact.offices.dhaka.city"),
                 address: t("contact.offices.dhaka.address"),
-                phone: "+880 1XXX-XXXXXX",
+                phone: t("contact.offices.dhaka.phone"),
+                phoneWhatsapp: true,
+                phoneHref: `tel:${DHAKA_PHONE_TEL}`,
                 email: "info@achievejapan.com",
               },
               {
@@ -259,7 +262,6 @@ export default function Contact() {
                 flag: "🇯🇵",
                 city: t("contact.offices.japan.city"),
                 address: t("contact.offices.japan.address"),
-                phone: "+81 XX-XXXX-XXXX",
                 email: "japan@achievejapan.com",
               },
             ].map((office) => (
@@ -296,22 +298,42 @@ export default function Contact() {
                     </svg>
                     {office.address}
                   </div>
-                  <div className="flex items-center gap-3 text-sm text-gray-600">
-                    <svg
-                      className="w-5 h-5 text-primary flex-shrink-0"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={1.5}
-                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                      />
-                    </svg>
-                    {office.phone}
-                  </div>
+                  {"phone" in office && office.phone && (
+                    <div className="flex items-start gap-3 text-sm text-gray-600">
+                      <svg
+                        className="w-5 h-5 text-primary flex-shrink-0 mt-0.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={1.5}
+                          d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                        />
+                      </svg>
+                      <span>
+                        {"phoneHref" in office && office.phoneHref ? (
+                          <a
+                            href={office.phoneHref}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-medium text-gray-900 hover:text-primary transition-colors"
+                          >
+                            {office.phone}
+                          </a>
+                        ) : (
+                          office.phone
+                        )}
+                        {"phoneWhatsapp" in office && office.phoneWhatsapp && (
+                          <span className="block text-xs text-gray-500 mt-0.5">
+                            {t("contact.offices.dhaka.phone_whatsapp")}
+                          </span>
+                        )}
+                      </span>
+                    </div>
+                  )}
                   <div className="flex items-center gap-3 text-sm text-gray-600">
                     <svg
                       className="w-5 h-5 text-primary flex-shrink-0"
@@ -337,7 +359,7 @@ export default function Contact() {
               <h3 className="font-bold text-gray-900 mb-4">{t("contact.quick_connect")}</h3>
               <div className="space-y-3">
                 <a
-                  href="https://wa.me/8801XXXXXXXXX"
+                  href={WHATSAPP_URL}
                   target="_blank"
                   className="flex items-center gap-3 px-4 py-3 bg-green-500 text-white font-medium hover:bg-green-600 transition-colors"
                 >

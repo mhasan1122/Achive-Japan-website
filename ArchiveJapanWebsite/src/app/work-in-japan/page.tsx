@@ -359,7 +359,7 @@ export default function WorkInJapanPage() {
               Contact Counselors Now
             </Link>
             <a
-              href="https://wa.me/8801XXXXXXXXX"
+              href="https://wa.me/8801581401878"
               target="_blank"
               rel="noopener noreferrer"
               className="px-10 py-5 bg-primary-dark border-2 border-white/20 text-white font-black text-lg rounded-xl hover:bg-primary-dark/80 transition-all shadow-xl hover:-translate-y-1"

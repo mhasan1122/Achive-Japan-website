@@ -261,7 +261,7 @@ export const translations: any = {
         name_label: "Full Name *",
         name_placeholder: "Your name",
         phone_label: "Phone Number *",
-        phone_placeholder: "+880 1XXX-XXXXXX",
+        phone_placeholder: "01581-401878",
         email_label: "Email Address *",
         email_placeholder: "you@example.com",
         goal_label: "Your Goal *",
@@ -283,11 +283,13 @@ export const translations: any = {
       offices: {
         dhaka: {
           city: "Dhaka Office",
-          address: "House 12, Road 5, Dhanmondi, Dhaka 1205"
+          address: "House # 11, Banasree Main Rd, Dhaka 1219",
+          phone: "01581-401878",
+          phone_whatsapp: "Also on WhatsApp"
         },
         japan: {
           city: "Japan Office",
-          address: "Tokyo, Japan"
+          address: "ITO Daikanyama 1F, 2-17-8 Ebisu-Nishi, Shibuya-ku, Tokyo 150-0021, Japan"
         }
       },
       quick_connect: "Quick Connect",
@@ -904,7 +906,7 @@ export const translations: any = {
         name_label: "পুরো নাম *",
         name_placeholder: "আপনার নাম",
         phone_label: "ফোন নম্বর *",
-        phone_placeholder: "+৮৮০ ১XXX-XXXXXX",
+        phone_placeholder: "০১৫৮১-৪০১৮৭৮",
         email_label: "ইমেল ঠিকানা *",
         email_placeholder: "you@example.com",
         goal_label: "আপনার লক্ষ্য *",
@@ -926,11 +928,13 @@ export const translations: any = {
       offices: {
         dhaka: {
           city: "ঢাকা অফিস",
-          address: "বাসা ১২, রোড ৫, ধানমন্ডি, ঢাকা ১২০৫"
+          address: "বাসা # ১১, বনশ্রী মেইন রোড, ঢাকা ১২১৯",
+          phone: "০১৫৮১-৪০১৮৭৮",
+          phone_whatsapp: "হোয়াটসঅ্যাপেও উপলব্ধ"
         },
         japan: {
           city: "জাপান অফিস",
-          address: "টোকিও, জাপান"
+          address: "ITO Daikanyama 1F, 2-17-8 Ebisu-Nishi, Shibuya-ku, Tokyo 150-0021, Japan"
         }
       },
       quick_connect: "কুইক কানেক্ট",
@@ -1548,7 +1552,7 @@ export const translations: any = {
         name_label: "氏名 *",
         name_placeholder: "お名前",
         phone_label: "電話番号 *",
-        phone_placeholder: "+880 1XXX-XXXXXX",
+        phone_placeholder: "01581-401878",
         email_label: "メールアドレス *",
         email_placeholder: "you@example.com",
         goal_label: "目的 *",
@@ -1570,11 +1574,13 @@ export const translations: any = {
       offices: {
         dhaka: {
           city: "ダッカ・オフィス",
-          address: "Dhaka, Bangladesh Office Address Here"
+          address: "House # 11, Banasree Main Rd, Dhaka 1219",
+          phone: "01581-401878",
+          phone_whatsapp: "WhatsAppでもご連絡いただけます"
         },
         japan: {
           city: "ジャパン・オフィス",
-          address: "東京、日本"
+          address: "ITO Daikanyama 1F, 2-17-8 Ebisu-Nishi, Shibuya-ku, Tokyo 150-0021, Japan"
         }
       },
       quick_connect: "クイック・コネクト",

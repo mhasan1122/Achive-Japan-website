@@ -387,7 +387,7 @@ export default function StudyInJapanPage() {
                 {content.footer_cta?.button}
               </Link>
               <a
-                href="https://wa.me/8801XXXXXXXXX"
+                href="https://wa.me/8801581401878"
                 className="px-12 py-6 bg-secondary text-white font-black text-xl uppercase tracking-widest hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-3"
               >
                 WhatsApp Us
