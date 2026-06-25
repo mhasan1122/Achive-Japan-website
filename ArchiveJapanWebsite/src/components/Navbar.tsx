@@ -52,7 +52,15 @@ export default function Navbar() {
       ]
     },
     { name: t("navbar.career_counseling"), href: "/career-counseling" },
-    { name: t("navbar.partners"), href: "/partners" },
+    {
+      name: t("navbar.candidates"),
+      href: "/why-japan",
+      submenu: [
+        { name: t("navbar.candidates_dropdown.study"), href: "/study-in-japan" },
+        { name: t("navbar.candidates_dropdown.work"), href: "/work-in-japan" },
+      ],
+    },
+    { name: t("navbar.recruiters"), href: "/partners" },
     { name: t("navbar.about"), href: "/about" },
   ];
 
@@ -81,6 +89,9 @@ export default function Navbar() {
     if (href === "/jlpt-preparation") return pathname === "/jlpt-preparation";
     if (href === "/jlpt-n5") return pathname === "/jlpt-n5";
     if (href === "/partners") return pathname === "/partners";
+    if (href === "/why-japan") return pathname === "/why-japan";
+    if (href === "/study-in-japan") return pathname === "/study-in-japan";
+    if (href === "/work-in-japan") return pathname === "/work-in-japan";
     return false;
   };
 

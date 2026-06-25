@@ -119,6 +119,23 @@ function CompanyIntro() {
             <p className="text-lg text-gray-600 leading-relaxed mb-8">
               {t("about_page.intro.text")}
             </p>
+            <p className="text-lg text-gray-600 leading-relaxed mb-8">
+              Achieve Japan is one of the most renowned Japanese language institutes and SSW training centers in Bangladesh. We have guided thousands of Bangladeshi students and candidates toward their goals for <strong>37 years</strong> through practical education, career counseling, and real-world preparation.
+            </p>
+            <div className="grid grid-cols-3 gap-4 mb-8">
+              <div className="p-4 bg-accent text-center">
+                <div className="text-2xl font-black text-primary">37+</div>
+                <div className="text-xs text-gray-500 uppercase tracking-widest">Years</div>
+              </div>
+              <div className="p-4 bg-accent text-center">
+                <div className="text-2xl font-black text-primary">2,600+</div>
+                <div className="text-xs text-gray-500 uppercase tracking-widest">Sent to Japan</div>
+              </div>
+              <div className="p-4 bg-accent text-center">
+                <div className="text-2xl font-black text-primary">98%</div>
+                <div className="text-xs text-gray-500 uppercase tracking-widest">Visa Success</div>
+              </div>
+            </div>
             <div className="grid grid-cols-2 gap-8">
               <div className="p-6 bg-accent rounded-none">
                 <div className="text-3xl font-bold text-primary mb-2">Honesty</div>
@@ -338,6 +355,130 @@ function SSWSpecialization() {
   );
 }
 
+function TrainingSection() {
+  const { t } = useLanguage();
+  return (
+    <section className="py-24 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl font-extrabold text-gray-900 mb-8">{t("about_page.training.title")}</h2>
+            <p className="text-lg text-gray-600 leading-relaxed mb-8">{t("about_page.training.text")}</p>
+            <div className="grid grid-cols-2 gap-4">
+              {["N5", "N4 / JFT A2", "N3", "SSW Skills"].map((level) => (
+                <div key={level} className="p-4 bg-accent border border-gray-100 text-center">
+                  <div className="font-bold text-primary text-lg">{level}</div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="relative aspect-[4/3] rounded-none overflow-hidden shadow-2xl"
+          >
+            <Image src="/education/man-practicing-japanese-handwriting-with-brush.jpg" alt="Japanese language training" fill className="object-cover" />
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const LOCATION_POINTS = [
+  "Located in Banasree, Rampura — one of Dhaka's prime, well-connected areas",
+  "Near Narai River — a calm, refreshing atmosphere that supports learning",
+  "Close to DIT Project Road and Pragati Sarani with links to Gulshan, Badda, Motijheel & Tejgaon",
+  "Easy access to BRAC University, East West University & Aftabnagar",
+  "Nearby scenic relaxation spots: Hatirjheel & Aftabnagar",
+];
+
+const FACILITIES = [
+  { icon: "📚", title: "Complete Japanese Language Courses", desc: "JLPT N5, N4, N3, N2, and JFT A2 programs are available under one roof." },
+  { icon: "🎌", title: "Experienced Native Japanese Teachers", desc: "Learn directly from native instructors with real teaching experience." },
+  { icon: "📅", title: "Structured Learning System", desc: "Classes are held 6 days a week to ensure consistent, uninterrupted progress." },
+  { icon: "📖", title: "Updated Study Materials", desc: "We follow Minna no Nihongo and IRODORI — globally recognised books." },
+  { icon: "🖥️", title: "Modern & Digital Classrooms", desc: "450 sq ft air-conditioned rooms with projectors, sound systems, and 3D monitors." },
+];
+
+function LocationSection() {
+  return (
+    <section className="py-24 bg-accent">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+          >
+            <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase mb-5">Our Location</span>
+            <h2 className="text-4xl font-extrabold text-gray-900 leading-tight mb-6">
+              A Convenient & <span className="text-primary">Inspiring</span> Environment
+            </h2>
+            <p className="text-gray-600 text-lg leading-relaxed mb-8">
+              Our institute is located in <strong className="text-gray-900">Banasree, Rampura</strong> — one of Dhaka&apos;s prime and well-connected areas. The nearby Narai River adds a touch of natural beauty, creating a calm atmosphere that supports your learning journey.
+            </p>
+            <ul className="space-y-4">
+              {LOCATION_POINTS.map((pt, i) => (
+                <li key={i} className="flex items-start gap-3">
+                  <div className="shrink-0 mt-1 w-5 h-5 bg-primary flex items-center justify-center text-white text-[10px]">✓</div>
+                  <span className="text-gray-600 leading-relaxed">{pt}</span>
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="grid grid-cols-2 gap-4"
+          >
+            {["/location/IMG_7625-HDR.jpg", "/location/01_Maruf.2e16d0ba.fill-400x400_m6aR9oC.jpg", "/location/5def7855f3981746599691.jpg", "/location/about BRACU1.jpg"].map((src, i) => (
+              <div key={src} className={`relative aspect-square overflow-hidden shadow-lg ${i === 1 ? "mt-8" : i === 2 ? "-mt-8" : ""}`}>
+                <Image src={src} alt="Achieve Japan campus location" fill className="object-cover" />
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FacilitiesSection() {
+  return (
+    <section className="py-24 bg-secondary relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center mb-14">
+          <span className="inline-block px-3 py-1 bg-primary/20 text-primary-light text-xs font-bold tracking-widest uppercase mb-4">Facilities & Services</span>
+          <h2 className="text-4xl font-extrabold text-white">Everything You Need — <span className="text-primary">Under One Roof</span></h2>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {FACILITIES.map((f, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.08 }}
+              className="bg-white/5 border border-white/10 p-7 hover:border-primary/40 transition-all duration-300"
+            >
+              <div className="text-4xl mb-5">{f.icon}</div>
+              <h3 className="font-bold text-white text-xl mb-3">{f.title}</h3>
+              <p className="text-white/60 leading-relaxed">{f.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function PhilosophySection() {
   const { t } = useLanguage();
   return (
@@ -375,7 +516,10 @@ export default function AboutPage() {
       <AboutHero />
       <CompanyIntro />
       <ServicesGrid />
+      <TrainingSection />
       <SSWSpecialization />
+      <LocationSection />
+      <FacilitiesSection />
       <PhilosophySection />
       <Teachers />
       <CTABanner />

@@ -171,7 +171,7 @@ export default function Contact() {
                   <option value="jlpt">{t("contact.form.goal_options.jlpt")}</option>
                   <option value="ssw">{t("contact.form.goal_options.ssw")}</option>
                   <option value="student">{t("contact.form.goal_options.student")}</option>
-                  <option value="ielts">{t("contact.form.goal_options.ielts")}</option>
+                  <option value="jft">{t("contact.form.goal_options.jft")}</option>
                   <option value="other">{t("contact.form.goal_options.other")}</option>
                 </select>
               </div>

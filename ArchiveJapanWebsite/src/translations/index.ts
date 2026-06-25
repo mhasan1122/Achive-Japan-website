@@ -19,7 +19,13 @@ export const translations: any = {
       company: "Company",
       blog: "Blog",
       career: "Career",
-      partners: "For Partners",
+      candidates: "For Candidates",
+      candidates_dropdown: {
+        study: "Why Study in Japan?",
+        work: "Why Job in Japan?"
+      },
+      recruiters: "For Recruiters",
+      partners: "For Recruiters",
       cta: "Start Your Journey",
       nav_title: "Navigation",
       lang_title: "Select Language",
@@ -52,10 +58,10 @@ export const translations: any = {
         back_hub: "Back to pathways"
       },
       pathways: {
-        study_title: "why choose study in Japan?",
+        study_title: "Why Study in Japan?",
         study_teaser:
           "Language schools, higher education, and student visas — earn credentials in one of the world’s most respected systems.",
-        work_title: "why choose work in Japan?",
+        work_title: "Why Job in Japan?",
         work_teaser:
           "SSW training, employer matching, and career skills — build a stable professional life with structured support.",
         see_more: "See more",
@@ -128,15 +134,15 @@ export const translations: any = {
         ]
       },
       p4: {
-        title: "IELTS Prep",
-        subtitle: "English Proficiency",
-        duration: "2–3 Months",
-        outcome: "Target band score achievement",
+        title: "JFT A2",
+        subtitle: "Japanese Language Proficiency",
+        duration: "3–4 Months",
+        outcome: "JFT-Basic certification ready",
         features: [
-          "All 4 modules covered",
-          "Practice tests weekly",
-          "Speaking mock sessions",
-          "Score improvement guarantee"
+          "JFT A2 exam preparation",
+          "Practical daily communication",
+          "Workplace Japanese basics",
+          "Mock tests & interview prep"
         ]
       }
     },
@@ -270,7 +276,8 @@ export const translations: any = {
           jlpt: "Learn Japanese (JLPT)",
           ssw: "SSW Visa & Job Placement",
           student: "Student Visa",
-          ielts: "IELTS Preparation",
+          ielts: "JFT A2 Preparation",
+          jft: "JFT A2 Preparation",
           other: "Other"
         },
         message_label: "Message (Optional)",
@@ -298,7 +305,7 @@ export const translations: any = {
       hours: {
         title: "Office Hours",
         days: "Saturday – Thursday",
-        time: "9:00 AM – 8:00 PM",
+        time: "10:00 AM – 6:00 PM",
         friday: "Friday",
         closed: "Closed"
       }
@@ -324,7 +331,8 @@ export const translations: any = {
           jlpt_n5_n4: "JLPT N5–N4",
           jlpt_n3_n2: "JLPT N3–N2",
           ssw_training: "SSW Training",
-          ielts_prep: "IELTS Prep",
+          ielts_prep: "JFT A2",
+          jft_a2: "JFT A2",
           jft_basic: "JFT-Basic"
         },
         services: {
@@ -664,7 +672,13 @@ export const translations: any = {
       company: "কোম্পানি",
       blog: "ব্লগ",
       career: "ক্যারিয়ার",
-      partners: "পার্টনারদের জন্য",
+      candidates: "প্রার্থীদের জন্য",
+      candidates_dropdown: {
+        study: "কেন জাপানে পড়াশোনা?",
+        work: "কেন জাপানে চাকরি?"
+      },
+      recruiters: "নিয়োগকর্তাদের জন্য",
+      partners: "নিয়োগকর্তাদের জন্য",
       cta: "আপনার যাত্রা শুরু করুন",
       nav_title: "ন্যাভিগেশন",
       lang_title: "ভাষা নির্বাচন করুন",
@@ -697,10 +711,10 @@ export const translations: any = {
         back_hub: "পথসমূহে ফিরে যান"
       },
       pathways: {
-        study_title: "জাপানে পড়াশোনা",
+        study_title: "কেন জাপানে পড়াশোনা?",
         study_teaser:
           "ভাষা স্কুল, উচ্চশিক্ষা ও স্টুডেন্ট ভিসা — বিশ্বের অন্যতম সম্মানিত শিক্ষাব্যবস্থায় যোগ্যতা অর্জন করুন।",
-        work_title: "জাপানে কাজ",
+        work_title: "কেন জাপানে চাকরি?",
         work_teaser:
           "এসএসডব্লিউ প্রশিক্ষণ, নিয়োগকর্তা মিলিয়ে দেওয়া ও ক্যারিয়ার দক্ষতা — কাঠামোবদ্ধ সহায়তায় স্থিতিশীল পেশাজীবন।",
         see_more: "আরও দেখুন",
@@ -773,15 +787,15 @@ export const translations: any = {
         ]
       },
       p4: {
-        title: "IELTS প্রস্তুতি",
-        subtitle: "ইংরেজি দক্ষতা",
-        duration: "২–৩ মাস",
-        outcome: "কাঙ্ক্ষিত ব্যান্ড স্কোর অর্জন",
+        title: "JFT A2",
+        subtitle: "জাপানি ভাষা দক্ষতা",
+        duration: "৩–৪ মাস",
+        outcome: "JFT-Basic সার্টিফিকেশনের জন্য প্রস্তুত",
         features: [
-          "সব ৪টি মডিউল কভার করা হয়",
-          "সপ্তাহে প্র্যাকটিস টেস্ট",
-          "স্পিকিং মক সেশন",
-          "স্কোর উন্নতির গ্যারান্টি"
+          "JFT A2 পরীক্ষার প্রস্তুতি",
+          "ব্যবহারিক দৈনন্দিন যোগাযোগ",
+          "কর্মক্ষেত্রের জাপানি ভাষার ভিত্তি",
+          "মক টেস্ট ও ইন্টারভিউ প্রস্তুতি"
         ]
       }
     },
@@ -915,7 +929,8 @@ export const translations: any = {
           jlpt: "জাপানি শিখুন (JLPT)",
           ssw: "এসএসডব্লিউ ভিসা ও জব প্লেসমেন্ট",
           student: "স্টুডেন্ট ভিসা",
-          ielts: "আইইএলটিএস প্রস্তুতি",
+          ielts: "JFT A2 প্রস্তুতি",
+          jft: "JFT A2 প্রস্তুতি",
           other: "অন্যান্য"
         },
         message_label: "বার্তা (ঐচ্ছিক)",
@@ -943,7 +958,7 @@ export const translations: any = {
       hours: {
         title: "অফিস সময়",
         days: "শনিবার – বৃহস্পতিবার",
-        time: "সকাল ৯:০০ – রাত ৮:০০",
+        time: "সকাল ১০:০০ – বিকাল ৬:০০",
         friday: "শুক্রবার",
         closed: "বন্ধ"
       }
@@ -1072,7 +1087,8 @@ export const translations: any = {
           jlpt_n5_n4: "JLPT N5–N4",
           jlpt_n3_n2: "JLPT N3–N2",
           ssw_training: "SSW ট্রেনিং",
-          ielts_prep: "IELTS প্রস্তুতি",
+          ielts_prep: "JFT A2",
+          jft_a2: "JFT A2",
           jft_basic: "JFT-Basic"
         },
         services: {
@@ -1310,7 +1326,13 @@ export const translations: any = {
       company: "会社情報",
       blog: "ブログ",
       career: "キャリア",
-      partners: "パートナー向け",
+      candidates: "候補者向け",
+      candidates_dropdown: {
+        study: "なぜ日本で学ぶのか？",
+        work: "なぜ日本で働くのか？"
+      },
+      recruiters: "採用担当者向け",
+      partners: "採用担当者向け",
       cta: "旅を始める",
       nav_title: "ナビゲーション",
       lang_title: "言語を選択",
@@ -1343,10 +1365,10 @@ export const translations: any = {
         back_hub: "パス一覧に戻る"
       },
       pathways: {
-        study_title: "日本で学ぶ",
+        study_title: "なぜ日本で学ぶのか？",
         study_teaser:
           "語学学校、高等教育、留学ビザ — 世界でも高く評価される教育システムで資格を積み上げましょう。",
-        work_title: "日本で働く",
+        work_title: "なぜ日本で働くのか？",
         work_teaser:
           "特定技能の準備、雇用主とのマッチング、キャリアスキル — 手厚いサポートのもとで安定したキャリアを。",
         see_more: "詳しく見る",
@@ -1419,15 +1441,15 @@ export const translations: any = {
         ]
       },
       p4: {
-        title: "IELTS対策",
-        subtitle: "英語能力",
-        duration: "2–3ヶ月",
-        outcome: "目標バンドスコアの達成",
+        title: "JFT A2",
+        subtitle: "日本語能力",
+        duration: "3–4ヶ月",
+        outcome: "JFT-Basic認定の準備完了",
         features: [
-          "全4モジュール対応",
-          "毎週の模擬試験",
-          "スピーキング練習",
-          "スコアアップ保証"
+          "JFT A2試験対策",
+          "実践的な日常会話",
+          "職場日本語の基礎",
+          "模擬試験・面接対策"
         ]
       }
     },
@@ -1561,7 +1583,8 @@ export const translations: any = {
           jlpt: "日本語を学ぶ (JLPT)",
           ssw: "SSWビザ・就職支援",
           student: "学生ビザ",
-          ielts: "IELTS対策",
+          ielts: "JFT A2対策",
+          jft: "JFT A2対策",
           other: "その他"
         },
         message_label: "メッセージ (任意)",
@@ -1589,7 +1612,7 @@ export const translations: any = {
       hours: {
         title: "営業時間",
         days: "土曜日 – 木曜日",
-        time: "午前9:00 – 午後8:00",
+        time: "午前10:00 – 午後6:00",
         friday: "金曜日",
         closed: "定休日"
       }
@@ -1615,7 +1638,8 @@ export const translations: any = {
           jlpt_n5_n4: "JLPT N5–N4",
           jlpt_n3_n2: "JLPT N3–N2",
           ssw_training: "SSWトレーニング",
-          ielts_prep: "IELTS対策",
+          ielts_prep: "JFT A2",
+          jft_a2: "JFT A2",
           jft_basic: "JFT-Basic"
         },
         services: {

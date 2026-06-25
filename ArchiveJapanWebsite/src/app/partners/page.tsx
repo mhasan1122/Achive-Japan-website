@@ -1,9 +1,8 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import NextImage from "next/image";
-import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -29,43 +28,15 @@ const FOCUS_AREAS = [
   { title: "Medical & Mental Readiness", icon: "🏥", desc: "Ensuring candidates are physically and mentally fit for life in Japan." },
 ];
 
-const INSTITUTION_BENEFITS = [
-  {
-    target: "Language Schools",
-    icon: "🏫",
-    benefits: [
-      "Careful student screening",
-      "Honest admission communication",
-      "Pre-departure orientation",
-      "Foundation training in Japan",
-      "Continuous counseling support",
-      "Mindset development",
-    ]
-  },
-  {
-    target: "Universities",
-    icon: "🎓",
-    benefits: [
-      "Better communication confidence",
-      "Strong academic motivation",
-      "Respect for academic rules",
-      "Better cultural adjustment",
-      "Realistic life expectations",
-      "Positive learning attitude",
-    ]
-  },
-  {
-    target: "Recruiters",
-    icon: "💼",
-    benefits: [
-      "Motivated candidate pool",
-      "Workplace discipline training",
-      "Faster cultural adjustment",
-      "Professional interview support",
-      "Organized documentation",
-      "Post-arrival problem solving",
-    ]
-  }
+const RECRUITER_BENEFITS = [
+  "Motivated and pre-screened candidate pool",
+  "Workplace discipline and manners training",
+  "Faster cultural adjustment after arrival",
+  "Professional interview and communication coaching",
+  "Organized documentation and visa support",
+  "Post-arrival problem solving through our Tokyo office",
+  "Honest candidate evaluation before recommendation",
+  "Long-term commitment-focused selection",
 ];
 
 const PROCESS_STEPS = [
@@ -75,14 +46,15 @@ const PROCESS_STEPS = [
   "Japanese language education",
   "Interview & communication training",
   "Cultural orientation",
-  "School or recruiter matching",
+  "Recruiter matching & placement",
   "Visa processing support",
   "Pre-departure guidance",
   "Post-arrival follow-up support",
 ];
 
-export default function PartnersPage() {
-  const [activeTab, setActiveTab] = useState(0);
+export default function RecruitersPage() {
+  const [activeImage, setActiveImage] = useState(0);
+  const recruiterImages = ["/kawaii/APR01881.JPG", "/kawaii/IMG_0075.JPG", "/kawaii/IMG_0124.JPG"];
 
   return (
     <main className="flex-1 min-h-screen bg-white">
@@ -93,7 +65,7 @@ export default function PartnersPage() {
         <div className="absolute inset-0 z-0">
           <NextImage
             src="/kawaii/IMG_7619-HDR.jpg"
-            alt="Achieve Japan Partners"
+            alt="Achieve Japan For Recruiters"
             fill
             className="object-cover opacity-40"
             priority
@@ -107,7 +79,7 @@ export default function PartnersPage() {
             animate={{ opacity: 1, y: 0 }}
             className="inline-block px-6 py-2 rounded-full bg-primary text-white text-sm font-black tracking-[0.2em] uppercase mb-8"
           >
-            Trusted Partner for Japanese Institutions
+            For Recruiters
           </motion.span>
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
@@ -115,7 +87,7 @@ export default function PartnersPage() {
             transition={{ delay: 0.1 }}
             className="text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter leading-[0.9] mb-8"
           >
-            Bridge to <span className="text-primary">Excellence</span>
+            Quality <span className="text-primary">Candidates</span> from Bangladesh
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -123,7 +95,7 @@ export default function PartnersPage() {
             transition={{ delay: 0.2 }}
             className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed font-medium"
           >
-            Achieve Japan connects Japanese language schools, universities, and recruiters with well-prepared, disciplined, and motivated candidates from Bangladesh.
+            Achieve Japan connects Japanese recruiters with well-prepared, disciplined, and motivated candidates from Bangladesh — trained for long-term success in Japan.
           </motion.p>
         </div>
       </section>
@@ -138,19 +110,26 @@ export default function PartnersPage() {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl font-extrabold text-gray-900 mb-8 leading-tight">
-                Why Japanese Institutions <span className="text-primary italic">Trust Us</span>
+                Why Recruiters <span className="text-primary italic">Trust Us</span>
               </h2>
               <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
                 <p>
-                  As a sister concern of <strong>Kawaii Group</strong>, Achieve Japan leverages <strong>37 years of experience</strong> in the Japanese HR market. We understand that Japanese institutions require candidates who are disciplined, responsible, and serious about their goals.
+                  As a sister concern of <strong>Kawaii Group</strong>, Achieve Japan leverages <strong>37 years of experience</strong> in the Japanese HR market. We understand that recruiters need candidates who are disciplined, responsible, and serious about their goals.
                 </p>
                 <p>
                   Our goal is not only to send candidates abroad but also to prepare them for long-term success in education, work, and daily life in Japan. We follow Japanese laws and professional standards in all our operations.
                 </p>
-                <div className="flex items-center gap-6 pt-4">
+                <p>
+                  We carefully evaluate every candidate before recommendation, focusing on attitude, communication, commitment, cultural adaptability, and medical readiness — the qualities that matter most to Japanese employers.
+                </p>
+                <div className="flex flex-wrap items-center gap-6 pt-4">
                   <div className="p-4 bg-accent rounded-xl border border-primary/10">
                     <div className="text-3xl font-black text-primary">37+</div>
                     <div className="text-xs font-bold text-gray-500 uppercase tracking-widest">Years Experience</div>
+                  </div>
+                  <div className="p-4 bg-accent rounded-xl border border-primary/10">
+                    <div className="text-3xl font-black text-primary">2,600+</div>
+                    <div className="text-xs font-bold text-gray-500 uppercase tracking-widest">Candidates Sent</div>
                   </div>
                   <div className="p-4 bg-accent rounded-xl border border-primary/10">
                     <div className="text-3xl font-black text-primary">Tokyo</div>
@@ -168,7 +147,7 @@ export default function PartnersPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] group">
                 <NextImage
                   src="/kawaii/IMG_0161.JPG"
-                  alt="Professional Training"
+                  alt="Professional Training for Recruiters"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
@@ -183,8 +162,8 @@ export default function PartnersPage() {
       <section className="py-24 bg-accent">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-black text-gray-900 mb-4">Our Core Focus Areas</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">We carefully evaluate every candidate before recommendation, focusing on the qualities that matter most to Japanese partners.</p>
+            <h2 className="text-4xl font-black text-gray-900 mb-4">How We Prepare Candidates for You</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">We carefully evaluate and train every candidate before recommendation, focusing on the qualities that matter most to Japanese recruiters.</p>
           </div>
           <motion.div
             variants={stagger}
@@ -211,61 +190,50 @@ export default function PartnersPage() {
 
       <DhakaOverviewVideo />
 
-      {/* Target Audience Tabs */}
+      {/* Recruiter Benefits */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-black text-gray-900 mb-4">Support for Our Partners</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">Tailored solutions for different types of Japanese institutions.</p>
+            <h2 className="text-4xl font-black text-gray-900 mb-4">What Recruiters Can Expect</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">Tailored support designed for Japanese recruitment agencies and employers seeking reliable Bangladeshi talent.</p>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-4 mb-12">
-            {INSTITUTION_BENEFITS.map((item, i) => (
-              <button
-                key={i}
-                onClick={() => setActiveTab(i)}
-                className={`px-8 py-3 rounded-full font-bold transition-all duration-300 ${
-                  activeTab === i
-                    ? "bg-primary text-white shadow-lg shadow-primary/20 scale-105"
-                    : "bg-gray-100 text-gray-500 hover:bg-gray-200"
-                }`}
-              >
-                {item.target}
-              </button>
-            ))}
-          </div>
-
-          <div className="relative min-h-[400px]">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeTab}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -20 }}
-                className="grid lg:grid-cols-2 gap-12 items-center"
-              >
-                <div className="p-8 bg-accent rounded-3xl">
-                  <div className="text-6xl mb-6">{INSTITUTION_BENEFITS[activeTab].icon}</div>
-                  <h3 className="text-3xl font-black text-gray-900 mb-8">What {INSTITUTION_BENEFITS[activeTab].target} Can Expect</h3>
-                  <div className="grid sm:grid-cols-2 gap-6">
-                    {INSTITUTION_BENEFITS[activeTab].benefits.map((benefit, i) => (
-                      <div key={i} className="flex items-start gap-3">
-                        <div className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center text-primary text-[10px] shrink-0 mt-1">✓</div>
-                        <span className="text-gray-700 font-medium">{benefit}</span>
-                      </div>
-                    ))}
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="p-8 bg-accent rounded-3xl">
+              <div className="text-6xl mb-6">💼</div>
+              <h3 className="text-3xl font-black text-gray-900 mb-8">Partnership Benefits for Recruiters</h3>
+              <div className="grid sm:grid-cols-2 gap-6">
+                {RECRUITER_BENEFITS.map((benefit, i) => (
+                  <div key={i} className="flex items-start gap-3">
+                    <div className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center text-primary text-[10px] shrink-0 mt-1">✓</div>
+                    <span className="text-gray-700 font-medium">{benefit}</span>
                   </div>
-                </div>
-                <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl">
-                  <NextImage
-                    src={activeTab === 0 ? "/kawaii/IMG_0075.JPG" : activeTab === 1 ? "/kawaii/IMG_0124.JPG" : "/kawaii/APR01881.JPG"}
-                    alt={INSTITUTION_BENEFITS[activeTab].target}
-                    fill
-                    className="object-cover"
+                ))}
+              </div>
+            </div>
+            <div className="relative">
+              <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl">
+                <NextImage
+                  src={recruiterImages[activeImage]}
+                  alt="Recruiter partnership with Achieve Japan"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="flex justify-center gap-2 mt-4">
+                {recruiterImages.map((_, i) => (
+                  <button
+                    key={i}
+                    type="button"
+                    onClick={() => setActiveImage(i)}
+                    className={`w-2.5 h-2.5 rounded-full transition-all ${
+                      activeImage === i ? "bg-primary w-8" : "bg-gray-300 hover:bg-gray-400"
+                    }`}
+                    aria-label={`Show image ${i + 1}`}
                   />
-                </div>
-              </motion.div>
-            </AnimatePresence>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -281,7 +249,7 @@ export default function PartnersPage() {
           >
             <h2 className="text-4xl lg:text-5xl font-black mb-8">One-Year Support After Arrival</h2>
             <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed mb-12">
-              Our responsibility does not end at the airport. Our Tokyo office provides one-year support for students and workers to assist with adjustment, communication, or workplace issues.
+              Our responsibility does not end at the airport. Our Tokyo office provides one-year support for students and workers to assist with adjustment, communication, or workplace issues — giving recruiters confidence in long-term placement success.
             </p>
             <div className="inline-flex items-center gap-4 p-6 bg-white/10 backdrop-blur-md rounded-2xl border border-white/20">
               <span className="text-4xl">🗼</span>
@@ -298,8 +266,8 @@ export default function PartnersPage() {
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-black text-gray-900 mb-4">Our Work Process</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">A partnership built on transparency and quality preparation.</p>
+            <h2 className="text-4xl font-black text-gray-900 mb-4">Our Recruitment Process</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">A partnership built on transparency, quality preparation, and recruiter matching at every stage.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
             {PROCESS_STEPS.map((step, i) => (
