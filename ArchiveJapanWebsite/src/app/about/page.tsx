@@ -259,10 +259,10 @@ function SSWSpecialization() {
   
   const [currentIndex, setCurrentIndex] = useState(0);
   const images = [
-    "/about/ssw-hero.png",
-    "/about/ssw-caregiver.png",
-    "/about/ssw-construction.png",
-    "/about/ssw-agriculture.png",
+    "/ssw-gallery/ssw-hero.png",
+    "/ssw-gallery/ssw-caregiver.png",
+    "/ssw-gallery/ssw-construction.png",
+    "/ssw-gallery/ssw-agriculture.png",
   ];
 
   useEffect(() => {

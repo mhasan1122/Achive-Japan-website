@@ -13,7 +13,7 @@ const posts = [
     category: "Guide",
     readTime: "5 min read",
     date: "Oct 2024",
-    image: "/blog/best-places-to-learn-japanese-in-dhaka.png",
+    image: "/blog-assets/best-places-to-learn-japanese-in-dhaka.png",
   },
   {
     slug: "how-to-learn-japanese-step-by-step-guide",
@@ -23,7 +23,7 @@ const posts = [
     category: "Education",
     readTime: "7 min read",
     date: "Oct 2024",
-    image: "/blog/how-to-learn-japanese-featured.png",
+    image: "/blog-assets/how-to-learn-japanese-featured.png",
   },
   {
     slug: "what-should-bangladeshi-candidates-do-to-get-an-ssw-visa",
@@ -33,7 +33,7 @@ const posts = [
     category: "Visa",
     readTime: "8 min read",
     date: "Oct 2024",
-    image: "/blog/ssw-visa-guide-bangladesh.png",
+    image: "/blog-assets/ssw-visa-guide-bangladesh.png",
   },
 ];
 

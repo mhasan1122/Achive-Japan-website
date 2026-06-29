@@ -185,7 +185,7 @@ export default function BlogContent() {
               >
                 <div className="mb-12 overflow-hidden shadow-2xl border border-gray-100">
                   <img 
-                    src="/blog/ssw-visa-guide-bangladesh.png" 
+                    src="/blog-assets/ssw-visa-guide-bangladesh.png" 
                     alt="SSW Visa Guide for Bangladeshis" 
                     className="w-full h-auto object-cover m-0"
                   />

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: 'What should Bangladeshi Candidates do to get an SSW Visa? | Achieve Japan',
     description: 'What should Bangladeshi Candidates do to get an SSW Visa? Achieve Japan explains exams, documents, jobs, and preparation stepwise for Bangladeshis.',
     type: 'article',
-    images: [{ url: '/blog/ssw-visa-guide-bangladesh.png' }]
+    images: [{ url: '/blog-assets/ssw-visa-guide-bangladesh.png' }]
   }
 };
 
