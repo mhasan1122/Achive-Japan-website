@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState, useMemo } from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import EmojiFlag from "@/components/EmojiFlag";
 
 /** Public-folder paths; segments are encoded when used in URLs (spaces in filenames). */
 const HERO_IMAGES = [
@@ -140,12 +141,11 @@ export default function Hero() {
                     <span className="text-white font-bold inline-block mr-1">
                       {t("hero.why_japan.line2b")}
                     </span>
-                    <span
-                      className="inline-block ml-4 sm:ml-6 align-middle text-6xl sm:text-7xl lg:text-8xl animate-float"
-                      aria-hidden
-                    >
-                      🇯🇵
-                    </span>
+                    <EmojiFlag
+                      code="jp"
+                      title="Japan"
+                      className="ml-4 sm:ml-6 align-middle h-14 sm:h-16 lg:h-20 w-auto animate-float drop-shadow-md"
+                    />
                   </span>
                 </span>
 

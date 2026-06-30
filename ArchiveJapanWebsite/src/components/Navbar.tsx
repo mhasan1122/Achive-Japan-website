@@ -6,11 +6,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
+import FlagIcon, { type FlagCode } from "@/components/FlagIcon";
 
 const languages = [
-  { code: "en", flag: "🇬🇧" },
-  { code: "bn", flag: "🇧🇩" },
-  { code: "jp", flag: "🇯🇵" },
+  { code: "en", flag: "gb" as FlagCode },
+  { code: "bn", flag: "bd" as FlagCode },
+  { code: "jp", flag: "jp" as FlagCode },
 ] as const;
 
 export default function Navbar() {
@@ -96,7 +97,7 @@ export default function Navbar() {
   };
 
   const navLinkClass = (active: boolean) =>
-    "whitespace-nowrap px-3 py-2 text-base uppercase tracking-wide transition-all duration-300 sm:px-4 cursor-pointer flex items-center gap-1 " +
+    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2 lg:py-2 lg:text-[0.8125rem] xl:px-2.5 xl:text-sm 2xl:px-3 2xl:text-base cursor-pointer flex items-center gap-0.5 shrink-0 " +
     (active ? "font-bold " : "font-normal ") +
     (active
       ? navSolid
@@ -106,7 +107,7 @@ export default function Navbar() {
         (navSolid ? "text-gray-700" : "text-white/90 hover:text-white"));
 
   const blogLinkClass =
-    "whitespace-nowrap px-3 py-2 text-base uppercase tracking-wide transition-all duration-300 sm:px-4 " +
+    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2 lg:py-2 lg:text-[0.8125rem] xl:px-2.5 xl:text-sm 2xl:px-3 2xl:text-base shrink-0 " +
     (pathname.startsWith("/blog") ? "font-bold " : "font-normal ") +
     (pathname.startsWith("/blog")
       ? navSolid
@@ -150,11 +151,11 @@ export default function Navbar() {
             : "bg-black/10 backdrop-blur-sm border-b border-white/10"
         }`}
       >
-        <div className="w-full px-6 lg:px-12">
-          <div className="flex min-h-[4.25rem] items-center justify-between gap-3 py-2 sm:min-h-[4.75rem] lg:min-h-[5.25rem] lg:py-2.5">
+        <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 xl:px-10">
+          <div className="flex min-h-[4.25rem] items-center gap-2 py-2 sm:min-h-[4.75rem] sm:gap-3 lg:min-h-[5rem] lg:gap-4 lg:py-2.5 xl:min-h-[5.25rem]">
             <motion.a
               href={sectionHref("#home")}
-              className="group flex min-w-0 shrink-0 items-center"
+              className="group relative z-10 flex shrink-0 items-center"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
             >
@@ -163,14 +164,15 @@ export default function Navbar() {
                 alt="Achieve Japan — Study, Work, Smile"
                 width={640}
                 height={200}
-                sizes="(max-width: 640px) 260px, (max-width: 1024px) 320px, 420px"
-                className="h-11 w-auto max-w-[11rem] object-contain object-left min-[400px]:h-12 min-[400px]:max-w-[13rem] sm:h-[3.25rem] sm:max-w-[15rem] md:max-w-[17rem] lg:h-14 lg:max-w-[18rem] xl:h-16 xl:max-w-[20rem] 2xl:max-w-[24rem]"
+                sizes="(max-width: 640px) 260px, (max-width: 1024px) 300px, (max-width: 1536px) 340px, 380px"
+                className="h-11 w-auto max-w-[10.5rem] object-contain object-left min-[400px]:h-12 min-[400px]:max-w-[12rem] sm:h-[3.25rem] sm:max-w-[13.5rem] md:max-w-[14.5rem] lg:h-12 lg:max-w-[13rem] xl:h-14 xl:max-w-[15rem] 2xl:h-16 2xl:max-w-[18rem]"
                 priority
               />
             </motion.a>
 
-            {/* Desktop: Home → Blog, language, CTA — one group, flush right */}
-            <div className="hidden min-w-0 flex-1 items-center justify-end gap-0.5 lg:flex xl:gap-1.5 2xl:gap-2">
+            {/* Desktop nav links — bounded between logo and actions */}
+            <div className="hidden min-w-0 flex-1 items-center justify-center lg:flex">
+              <div className="flex max-w-full flex-wrap items-center justify-center gap-x-0 gap-y-0.5 xl:gap-x-0.5 2xl:gap-x-1">
               {navLinks.map((link) => {
                 if (link.submenu) {
                   const isActive = link.submenu.some(sub => isNavLinkActive(sub.href));
@@ -248,21 +250,32 @@ export default function Navbar() {
               >
                 {t("navbar.blog")}
               </Link>
+              </div>
+            </div>
 
-              <div className="relative ml-1 shrink-0 xl:ml-2" ref={langRef}>
+            {/* Desktop actions — language + CTA, fixed width on the right */}
+            <div className="hidden shrink-0 items-center gap-1 lg:flex xl:gap-2">
+              <div className="relative" ref={langRef}>
                 <button
                   type="button"
                   onClick={() => setLangOpen(!langOpen)}
-                  className={`flex items-center gap-2 px-3 py-2 text-base uppercase tracking-wide transition-all duration-300 ${
+                  aria-label={t("navbar.lang_title")}
+                  className={`flex items-center gap-1.5 px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2.5 lg:py-2 xl:gap-2 xl:px-3 xl:text-sm 2xl:text-base ${
                     navSolid
                       ? "bg-gray-100/80 text-gray-700 hover:bg-gray-100"
                       : "bg-white/15 text-white hover:bg-white/20"
                   }`}
                 >
-                  <span className="text-xl leading-none">{activeLang.flag}</span>
-                  <span className="font-normal leading-tight">{langLabel(activeLang.code)}</span>
+                  <FlagIcon
+                    code={activeLang.flag}
+                    className="h-[1.125rem] w-[1.625rem] xl:h-5 xl:w-7"
+                    title={langLabel(activeLang.code)}
+                  />
+                  <span className="hidden font-normal leading-tight xl:inline">
+                    {langLabel(activeLang.code)}
+                  </span>
                   <svg
-                    className={`h-4 w-4 shrink-0 transition-transform duration-300 ${langOpen ? "rotate-180" : ""}`}
+                    className={`h-3.5 w-3.5 shrink-0 transition-transform duration-300 xl:h-4 xl:w-4 ${langOpen ? "rotate-180" : ""}`}
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -299,7 +312,11 @@ export default function Navbar() {
                               : "text-gray-700 font-normal"
                           }`}
                         >
-                          <span className="text-xl">{lang.flag}</span>
+                          <FlagIcon
+                            code={lang.flag}
+                            className="h-5 w-7"
+                            title={langLabel(lang.code)}
+                          />
                           <span>{langLabel(lang.code)}</span>
                           {locale === lang.code && (
                             <svg
@@ -325,7 +342,7 @@ export default function Navbar() {
 
               <motion.a
                 href={sectionHref("#contact")}
-                className="ml-1 shrink-0 bg-gradient-to-r from-primary to-primary-dark px-4 py-2.5 text-base font-semibold uppercase tracking-wide text-white transition-all duration-300 xl:ml-2 xl:px-5 2xl:px-6"
+                className="shrink-0 bg-gradient-to-r from-primary to-primary-dark px-2.5 py-2 text-xs font-semibold uppercase tracking-wide text-white transition-all duration-300 lg:px-3 lg:py-2 xl:px-4 xl:py-2.5 xl:text-sm 2xl:px-5 2xl:text-base"
                 whileHover={{ scale: 1.05, y: -1 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -333,7 +350,7 @@ export default function Navbar() {
               </motion.a>
             </div>
 
-            <div className="flex shrink-0 items-center gap-2 sm:gap-3 lg:hidden">
+            <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 lg:hidden">
               <button
                 type="button"
                 onClick={() => setMobileOpen(!mobileOpen)}
@@ -554,7 +571,11 @@ export default function Navbar() {
                         : "bg-gray-50 text-gray-700 active:scale-95"
                     }`}
                   >
-                    <span className="text-2xl">{lang.flag}</span>
+                    <FlagIcon
+                      code={lang.flag}
+                      className="h-6 w-9"
+                      title={langLabel(lang.code)}
+                    />
                     <span
                       className={`leading-tight ${locale === lang.code ? "font-bold" : "font-normal"}`}
                     >

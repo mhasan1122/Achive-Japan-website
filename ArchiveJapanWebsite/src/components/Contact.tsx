@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { DHAKA_PHONE_TEL, WHATSAPP_URL } from "@/lib/contact";
+import FlagIcon, { type FlagCode } from "@/components/FlagIcon";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -249,7 +250,7 @@ export default function Contact() {
             {[
               {
                 key: "dhaka",
-                flag: "🇧🇩",
+                flag: "bd" as FlagCode,
                 city: t("contact.offices.dhaka.city"),
                 address: t("contact.offices.dhaka.address"),
                 phone: t("contact.offices.dhaka.phone"),
@@ -259,7 +260,7 @@ export default function Contact() {
               },
               {
                 key: "japan",
-                flag: "🇯🇵",
+                flag: "jp" as FlagCode,
                 city: t("contact.offices.japan.city"),
                 address: t("contact.offices.japan.address"),
                 email: "japan@achievejapan.com",
@@ -270,7 +271,7 @@ export default function Contact() {
                 className="p-6 bg-gradient-to-br from-gray-50 to-white border border-gray-100"
               >
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="text-2xl">{office.flag}</span>
+                  <FlagIcon code={office.flag} className="h-6 w-9" title={office.city} />
                   <h3 className="text-lg font-bold text-gray-900">
                     {office.city}
                   </h3>
