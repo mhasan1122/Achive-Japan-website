@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
+import PromoModal from "@/components/PromoModal";
 
 export const metadata: Metadata = {
   title: "Achieve Japan | Japanese Language Training & SSW Visa Consultancy",
@@ -54,6 +55,7 @@ export default function RootLayout({
       >
         <LanguageProvider>
           {children}
+          <PromoModal />
         </LanguageProvider>
       </body>
     </html>
