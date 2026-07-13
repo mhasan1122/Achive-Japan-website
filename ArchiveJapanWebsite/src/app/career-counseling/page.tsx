@@ -307,7 +307,7 @@ function SessionsSection() {
     {
       num: "03",
       title: "Smart Recommendations for Courses and Job Sectors",
-      desc: "We recommend courses with strong demand and long-term growth in Japan. For SSW candidates, we guide you through Caregiver, Construction, Agriculture, and Food Service (Upcoming). We deliver reliable advice aligned with real market needs.",
+      desc: "We recommend courses with strong demand and long-term growth in Japan. For SSW candidates, we guide you through Caregiver, Construction, Agriculture, and Aviation (Newly Launched). We deliver reliable advice aligned with real market needs.",
     },
     {
       num: "04",
@@ -552,7 +552,7 @@ function PathwaysSection() {
             { icon: "🏥", label: "Caregiver" },
             { icon: "🏗️", label: "Construction" },
             { icon: "🌾", label: "Agriculture" },
-            { icon: "🍱", label: "Food Service", tag: "Upcoming" },
+            { icon: "✈️", label: "Aviation", tag: "Newly Launched" },
           ].map((sector, i) => (
             <motion.div
               key={i}
