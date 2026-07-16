@@ -25,6 +25,16 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Apply Anek Bangla font for Bengali language */
+html[lang="bn"],
+html[lang="bn"] body,
+html[lang="bn"] input,
+html[lang="bn"] textarea,
+html[lang="bn"] button,
+html[lang="bn"] select {
+  font-family: 'Anek Bangla', var(--font-sans) !important;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

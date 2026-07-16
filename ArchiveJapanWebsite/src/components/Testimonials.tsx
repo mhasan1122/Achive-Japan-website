@@ -62,6 +62,7 @@ export default function Testimonials() {
           src="/kawaii/20231025_152352%20copy.jpg"
           alt="Success Stories Background"
           className="w-full h-full object-cover opacity-100"
+          loading="lazy"
         />
         {/* Very light overlay to ensure text contrast */}
         <div className="absolute inset-0 bg-black/30 backdrop-blur-[1px]" />

@@ -70,8 +70,10 @@ export default function Hero() {
     >
       <div className="absolute inset-0 z-0">
         <AnimatePresence mode="sync" initial={false}>
-          <motion.div
+          <motion.img
             key={currentImageIndex}
+            src={encodePublicImagePath(HERO_IMAGES[currentImageIndex])}
+            alt="Scenic Japan background slideshow"
             initial={{ opacity: 0, scale: 1.1 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
@@ -79,11 +81,11 @@ export default function Hero() {
               opacity: { duration: 1.5, ease: "easeInOut" },
               scale: { duration: 5, ease: "linear" },
             }}
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            className="absolute inset-0 w-full h-full object-cover"
             style={{
-              backgroundImage: `url('${encodePublicImagePath(HERO_IMAGES[currentImageIndex])}')`,
               willChange: "opacity, transform",
             }}
+            fetchPriority={currentImageIndex === 0 ? "high" : "low"}
           />
         </AnimatePresence>
 
