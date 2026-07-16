@@ -97,7 +97,7 @@ export default function Navbar() {
   };
 
   const navLinkClass = (active: boolean) =>
-    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2 lg:py-2 lg:text-[0.8125rem] xl:px-2.5 xl:text-sm 2xl:px-3 2xl:text-base cursor-pointer flex items-center gap-0.5 shrink-0 " +
+    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-[clamp(3px,0.35vw,10px)] lg:py-2 lg:text-[clamp(10px,0.75vw,14px)] lg:tracking-tight xl:px-[clamp(5px,0.45vw,12px)] xl:text-[clamp(12px,0.8vw,15px)] xl:tracking-normal 2xl:px-3 2xl:text-base cursor-pointer flex items-center gap-0.5 shrink-0 " +
     (active ? "font-bold " : "font-normal ") +
     (active
       ? navSolid
@@ -107,7 +107,7 @@ export default function Navbar() {
         (navSolid ? "text-gray-700" : "text-white/90 hover:text-white"));
 
   const blogLinkClass =
-    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2 lg:py-2 lg:text-[0.8125rem] xl:px-2.5 xl:text-sm 2xl:px-3 2xl:text-base shrink-0 " +
+    "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-[clamp(3px,0.35vw,10px)] lg:py-2 lg:text-[clamp(10px,0.75vw,14px)] lg:tracking-tight xl:px-[clamp(5px,0.45vw,12px)] xl:text-[clamp(12px,0.8vw,15px)] xl:tracking-normal 2xl:px-3 2xl:text-base shrink-0 " +
     (pathname.startsWith("/blog") ? "font-bold " : "font-normal ") +
     (pathname.startsWith("/blog")
       ? navSolid
@@ -152,7 +152,7 @@ export default function Navbar() {
         }`}
       >
         <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 xl:px-10">
-          <div className="flex min-h-[4.25rem] items-center gap-2 py-2 sm:min-h-[4.75rem] sm:gap-3 lg:min-h-[5rem] lg:gap-4 lg:py-2.5 xl:min-h-[5.25rem]">
+          <div className="flex min-h-[4.25rem] items-center gap-2 py-2 sm:min-h-[4.75rem] sm:gap-3 lg:min-h-[5rem] lg:gap-[clamp(8px,1vw,16px)] lg:py-2.5 xl:min-h-[5.25rem] xl:gap-[clamp(12px,1.2vw,20px)] 2xl:gap-8">
             <motion.a
               href={sectionHref("#home")}
               className="group relative z-10 flex shrink-0 items-center"
@@ -165,14 +165,14 @@ export default function Navbar() {
                 width={640}
                 height={200}
                 sizes="(max-width: 640px) 260px, (max-width: 1024px) 300px, (max-width: 1536px) 340px, 380px"
-                className="h-11 w-auto max-w-[10.5rem] object-contain object-left min-[400px]:h-12 min-[400px]:max-w-[12rem] sm:h-[3.25rem] sm:max-w-[13.5rem] md:max-w-[14.5rem] lg:h-12 lg:max-w-[13rem] xl:h-14 xl:max-w-[15rem] 2xl:h-16 2xl:max-w-[18rem]"
+                className="h-11 w-auto max-w-[10.5rem] object-contain object-left min-[400px]:h-12 min-[400px]:max-w-[12rem] sm:h-[3.25rem] sm:max-w-[13.5rem] md:max-w-[14.5rem] lg:h-10 lg:max-w-[11rem] xl:h-12 xl:max-w-[13.5rem] 2xl:h-15 2xl:max-w-[17.5rem]"
                 priority
               />
             </motion.a>
 
             {/* Desktop nav links — bounded between logo and actions */}
             <div className="hidden min-w-0 flex-1 items-center justify-center lg:flex">
-              <div className="flex max-w-full flex-wrap items-center justify-center gap-x-0 gap-y-0.5 xl:gap-x-0.5 2xl:gap-x-1">
+              <div className="flex max-w-full items-center justify-center gap-x-[clamp(1px,0.15vw,4px)] xl:gap-x-[clamp(2px,0.2vw,6px)] 2xl:gap-x-1">
               {navLinks.map((link) => {
                 if (link.submenu) {
                   const isActive = link.submenu.some(sub => isNavLinkActive(sub.href));
@@ -192,7 +192,7 @@ export default function Navbar() {
                       >
                         {link.name}
                         <svg
-                          className={`h-4 w-4 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                          className={`h-3.5 w-3.5 xl:h-4 xl:w-4 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
                           fill="none"
                           viewBox="0 0 24 24"
                           stroke="currentColor"
@@ -260,7 +260,7 @@ export default function Navbar() {
                   type="button"
                   onClick={() => setLangOpen(!langOpen)}
                   aria-label={t("navbar.lang_title")}
-                  className={`flex items-center gap-1.5 px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-2.5 lg:py-2 xl:gap-2 xl:px-3 xl:text-sm 2xl:text-base ${
+                  className={`flex items-center gap-1 px-1.5 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-[clamp(6px,0.5vw,10px)] lg:py-2 xl:gap-1.5 xl:px-2.5 xl:text-xs 2xl:text-sm 2xl:gap-2 2xl:px-3 ${
                     navSolid
                       ? "bg-gray-100/80 text-gray-700 hover:bg-gray-100"
                       : "bg-white/15 text-white hover:bg-white/20"
@@ -271,7 +271,7 @@ export default function Navbar() {
                     className="h-[1.125rem] w-[1.625rem] xl:h-5 xl:w-7"
                     title={langLabel(activeLang.code)}
                   />
-                  <span className="hidden font-normal leading-tight xl:inline">
+                  <span className="hidden font-normal leading-tight min-[1400px]:inline">
                     {langLabel(activeLang.code)}
                   </span>
                   <svg
@@ -342,7 +342,7 @@ export default function Navbar() {
 
               <motion.a
                 href={sectionHref("#contact")}
-                className="shrink-0 bg-gradient-to-r from-primary to-primary-dark px-2.5 py-2 text-xs font-semibold uppercase tracking-wide text-white transition-all duration-300 lg:px-3 lg:py-2 xl:px-4 xl:py-2.5 xl:text-sm 2xl:px-5 2xl:text-base"
+                className="shrink-0 bg-gradient-to-r from-primary to-primary-dark px-2.5 py-2 text-xs font-semibold uppercase tracking-wide text-white transition-all duration-300 lg:px-[clamp(8px,0.7vw,14px)] lg:py-2 lg:text-[clamp(10px,0.75vw,12px)] xl:px-[clamp(12px,0.9vw,18px)] xl:py-2.5 xl:text-xs 2xl:px-5 2xl:text-base"
                 whileHover={{ scale: 1.05, y: -1 }}
                 whileTap={{ scale: 0.95 }}
               >

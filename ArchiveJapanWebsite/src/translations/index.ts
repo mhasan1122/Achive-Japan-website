@@ -655,7 +655,7 @@ export const translations: any = {
   bn: {
     navbar: {
       home: "হোম",
-      programs: "প্রোগ্রামসমূহ",
+      programs: "প্রোগ্রাম",
       ssw: "এসএসডব্লিউ ভিসা",
       ssw_dropdown: {
         program: "এসএসডব্লিউ প্রোগ্রাম",
@@ -665,20 +665,20 @@ export const translations: any = {
         jlpt_prep: "JLPT প্রস্তুতি",
         jlpt_n5: "JLPT N5 কোর্স"
       },
-      career_counseling: "ক্যারিয়ার কাউন্সেলিং",
+      career_counseling: "ক্যারিয়ার গাইড",
       stories: "সাফল্যের গল্প",
-      about: "আমাদের সম্পর্কে",
+      about: "আমাদের কথা",
       contact: "যোগাযোগ",
       company: "কোম্পানি",
       blog: "ব্লগ",
       career: "ক্যারিয়ার",
-      candidates: "প্রার্থীদের জন্য",
+      candidates: "প্রার্থী",
       candidates_dropdown: {
         study: "কেন জাপানে পড়াশোনা?",
         work: "কেন জাপানে চাকরি?"
       },
-      recruiters: "নিয়োগকর্তাদের জন্য",
-      partners: "নিয়োগকর্তাদের জন্য",
+      recruiters: "নিয়োগকারী",
+      partners: "নিয়োগকারী",
       cta: "আপনার যাত্রা শুরু করুন",
       nav_title: "ন্যাভিগেশন",
       lang_title: "ভাষা নির্বাচন করুন",
@@ -1319,7 +1319,7 @@ export const translations: any = {
         jlpt_prep: "JLPT対策",
         jlpt_n5: "JLPT N5コース"
       },
-      career_counseling: "キャリアカウンセリング",
+      career_counseling: "キャリア相談",
       stories: "成功事例",
       about: "私たちについて",
       contact: "お問い合わせ",
@@ -1331,8 +1331,8 @@ export const translations: any = {
         study: "なぜ日本で学ぶのか？",
         work: "なぜ日本で働くのか？"
       },
-      recruiters: "採用担当者向け",
-      partners: "採用担当者向け",
+      recruiters: "企業向け",
+      partners: "企業向け",
       cta: "旅を始める",
       nav_title: "ナビゲーション",
       lang_title: "言語を選択",
