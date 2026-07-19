@@ -16,8 +16,8 @@ export default function PromoModal() {
   useEffect(() => {
     setIsMounted(true);
 
-    // July 16, 2026 local time. Month is 0-indexed (6 = July)
-    const expiryDate = new Date(2026, 6, 16); 
+    // August 2, 2026 local time. Month is 0-indexed (7 = August). Shows up to and including August 1
+    const expiryDate = new Date(2026, 7, 2); 
     const isWithinDateRange = new Date() < expiryDate;
 
     if (isWithinDateRange && !hasShownPromoThisSession) {
@@ -95,14 +95,14 @@ export default function PromoModal() {
 
             {/* Banner Image wrapper with Facebook link */}
             <a
-              href="https://www.facebook.com/photo?fbid=1014168971514053&set=a.111321738465452"
+              href="https://www.facebook.com/share/p/14ipEH3HfYC/"
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleClose}
               className="relative w-full h-full max-h-[80vh] flex items-center justify-center bg-black/20 hover:opacity-95 transition-opacity cursor-pointer group"
             >
               <img
-                src="/banar/banar.jpg"
+                src="/banar/poster.jpeg"
                 alt="Promo Banner"
                 className="w-full h-auto max-h-[75vh] object-contain group-hover:scale-[1.01] transition-transform duration-500"
                 draggable={false}
