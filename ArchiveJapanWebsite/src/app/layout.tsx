@@ -2,11 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import PromoModal from "@/components/PromoModal";
+import JsonLd from "@/components/JsonLd";
+import { getSiteSchemas } from "@/lib/schema/siteSchemas";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Achieve Japan | Japanese Language Training & SSW Visa Consultancy",
-  description:
-    "Build your future in Japan with Achieve Japan. 37+ years of excellence in Japanese language training (JLPT N5-N2), SSW Visa support, job placement, and study abroad consultancy. Start your journey today!",
+  metadataBase: new URL(SITE_URL),
+  title: `${SITE_NAME} | Japanese Language Training & SSW Visa Consultancy`,
+  description: `${SITE_DESCRIPTION} Start your journey today!`,
   keywords: [
     "Japanese language training",
     "JLPT",
@@ -17,16 +21,25 @@ export const metadata: Metadata = {
     "Japanese language course Dhaka",
     "SSW training Bangladesh",
   ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Achieve Japan | Build Your Future in Japan 🇯🇵",
+    title: `${SITE_NAME} | Build Your Future in Japan`,
     description:
       "37+ years of excellence in Japanese language training, SSW Visa support & job placement.",
     type: "website",
     locale: "en_US",
+    url: SITE_URL,
+    siteName: SITE_NAME,
   },
   icons: {
     icon: [{ url: "/favicon.ico", sizes: "any" }],
     apple: "/apple-icon.png",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
@@ -48,6 +61,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700&family=Oswald:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Anek+Bangla:wght@300;400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
+        <JsonLd schemas={getSiteSchemas()} />
       </head>
       <body
         className="min-h-full flex flex-col bg-white text-gray-900 font-[Inter]"
@@ -57,6 +71,7 @@ export default function RootLayout({
           {children}
           <PromoModal />
         </LanguageProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   );
