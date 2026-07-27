@@ -11,6 +11,11 @@ let hasShownPromoThisSession = false;
 
 const banners = [
   {
+    src: "/banar/Flight.png",
+    link: "https://www.facebook.com/achievejapanssw",
+    alt: "Dhaka–Narita direct flight resumes — Biman Bangladesh Airlines promotional poster",
+  },
+  {
     src: "/banar/banar.jpeg",
     link: "https://www.facebook.com/achievejapanssw",
     alt: "Achieve Japan SSW Promotion Banner",
