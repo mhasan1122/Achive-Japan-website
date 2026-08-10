@@ -398,6 +398,33 @@ export const translations: any = {
               body: "For about a year he helped launch and run a new school for a Sri Lankan sending organization—handling student management, on-site training, and materials. He teaches three hours of JFT and four hours of SSW (nursing, architecture, food service) daily. After completing the Irodori textbook in three months, most non-kanji-background students passed JFT and SSW on the first try, with support through interviews. He has written Japanese textbooks, developed a Japanese learning app, and runs the AlUEO JAPANESE YouTube channel—always respecting each student's culture and individuality."
             }
           ]
+        },
+        {
+          id: "t2",
+          name: "Saikat Sarkar",
+          role: "Japanese Language Instructor",
+          specialty: "JFT Japanese, communication & student support",
+          experience: "JFT Score 246; bilingual Bengali–English instructor",
+          bio: "JFT-qualified instructor with strong communication and leadership skills. Supports learners with practical Japanese while bridging Bengali and English in the classroom.",
+          image: "/teachers/saikot sarkar.jpeg",
+          sections: [
+            {
+              title: "Career Objective",
+              body: "Motivated to grow in professional education and organizational settings, taking on increasing responsibilities while helping students build confidence in Japanese language learning."
+            },
+            {
+              title: "Educational Qualification",
+              body: "Higher Secondary School Certificate (HSC) — Govt. Rajendra College, Humanities, Dhaka Board (2023), GPA 4.67. Secondary School Certificate (SSC) — M.K.B.H High School, Science, Dhaka Board (2021), GPA 4.78."
+            },
+            {
+              title: "Languages",
+              body: "Japanese (JFT Score 246). Bengali (Native). English (Fluent in listening, speaking, and writing)."
+            },
+            {
+              title: "Skills",
+              body: "Microsoft Word, PowerPoint, and Excel. Teamwork, communication, leadership, and problem-solving."
+            }
+          ]
         }
       ]
     },
@@ -944,6 +971,33 @@ export const translations: any = {
             {
               title: "অর্জন ও পরিচয়",
               body: "প্রায় এক বছর শ্রীলঙ্কান পাঠানো সংস্থার নতুন স্কুল চালু ও পরিচালনায় সহায়তা করেছেন। প্রতিদিন ৩ ঘণ্টা JFT ও ৪ ঘণ্টা SSW (নার্সিং, স্থাপত্য, খাদ্যসেবা) পড়ান। তিন মাসে 'ইরোডোরি' শেষ করে অধিকাংশ শিক্ষার্থী প্রথম চেষ্টায় JFT ও SSW উত্তীর্ণ হয়েছে। তিনি পাঠ্যপুস্তক, মোবাইল অ্যাপ ও AlUEO JAPANESE ইউটিউব চ্যানেলও পরিচালনা করেন।"
+            }
+          ]
+        },
+        {
+          id: "t2",
+          name: "সাইকাত সরকার",
+          role: "জাপানি ভাষা শিক্ষক",
+          specialty: "JFT জাপানি, যোগাযোগ ও শিক্ষার্থী সহায়তা",
+          experience: "JFT স্কোর ২৪৬; দ্বিভাষিক বাংলা–ইংরেজি শিক্ষক",
+          bio: "JFT-যোগ্য শিক্ষক, শক্তিশালী যোগাযোগ ও নেতৃত্ব দক্ষতাসম্পন্ন। ব্যবহারিক জাপানি শেখাতে সহায়তা করেন এবং ক্লাসরুমে বাংলা ও ইংরেজির সেতুবন্ধন করেন।",
+          image: "/teachers/saikot sarkar.jpeg",
+          sections: [
+            {
+              title: "ক্যারিয়ার লক্ষ্য",
+              body: "পেশাদার শিক্ষা ও সাংগঠনিক পরিবেশে দায়িত্ব বাড়িয়ে এগিয়ে যেতে অনুপ্রাণিত, এবং শিক্ষার্থীদের জাপানি ভাষা শেখায় আত্মবিশ্বাস গড়ে তুলতে সহায়তা করতে আগ্রহী।"
+            },
+            {
+              title: "শিক্ষাগত যোগ্যতা",
+              body: "উচ্চ মাধ্যমিক সার্টিফিকেট (HSC) — সরকারি রাজেন্দ্র কলেজ, মানবিক, ঢাকা বোর্ড (২০২৩), GPA ৪.৬৭। মাধ্যমিক স্কুল সার্টিফিকেট (SSC) — এম.কে.বি.এইচ উচ্চ বিদ্যালয়, বিজ্ঞান, ঢাকা বোর্ড (২০২১), GPA ৪.৭৮।"
+            },
+            {
+              title: "ভাষা",
+              body: "জাপানি (JFT স্কোর ২৪৬)। বাংলা (মাতৃভাষা)। ইংরেজি (শোনা, বলা ও লেখায় সাবলীল)।"
+            },
+            {
+              title: "দক্ষতা",
+              body: "মাইক্রোসফট ওয়ার্ড, পাওয়ারপয়েন্ট ও এক্সেল। টিমওয়ার্ক, যোগাযোগ, নেতৃত্ব ও সমস্যা সমাধান।"
             }
           ]
         }
@@ -1679,6 +1733,33 @@ export const translations: any = {
               {
                 title: "実績・自己紹介",
                 body: "スリランカ送り出し機関の新校立ち上げから約1年、生徒管理・現場研修・教材開発を中心に担当。毎日JFT3時間、SSW（介護・建築・外食）4時間を指導。『いろどり』修了後、多くの生徒がJFT・SSWに一発合格。教材執筆、日本語学習アプリ開発、AlUEO JAPANESE YouTubeチャンネル運営も行っています。"
+              }
+            ]
+          },
+          {
+            id: "t2",
+            name: "サイカット・サルカール",
+            role: "日本語講師",
+            specialty: "JFT日本語・コミュニケーション・学習支援",
+            experience: "JFTスコア246・ベンガル語・英語バイリンガル講師",
+            bio: "JFT資格を持つ講師で、コミュニケーション力とリーダーシップに優れています。実践的な日本語学習を支え、授業ではベンガル語と英語をつなぐ役割を果たします。",
+            image: "/teachers/saikot sarkar.jpeg",
+            sections: [
+              {
+                title: "キャリア目標",
+                body: "専門教育や組織の場で責任を広げながら成長し、学習者が日本語に自信を持てるよう支援したいと考えています。"
+              },
+              {
+                title: "学歴",
+                body: "高等教育証明書（HSC）— Govt. Rajendra College、人文系、ダッカ教育委員会（2023年）、GPA 4.67。中等教育証明書（SSC）— M.K.B.H High School、理科、ダッカ教育委員会（2021年）、GPA 4.78。"
+              },
+              {
+                title: "言語",
+                body: "日本語（JFTスコア246）。ベンガル語（母語）。英語（聴く・話す・書くが流暢）。"
+              },
+              {
+                title: "スキル",
+                body: "Microsoft Word、PowerPoint、Excel。チームワーク、コミュニケーション、リーダーシップ、問題解決。"
               }
             ]
           }
