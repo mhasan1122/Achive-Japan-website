@@ -80,7 +80,7 @@ export default function Teachers() {
           </motion.p>
         </div>
 
-              <div className="grid md:grid-cols-3 gap-8">
+              <div className="flex flex-wrap justify-center gap-8">
           {Array.isArray(teachers) &&
             teachers.map((teacher, idx) => (
               <motion.div
@@ -89,7 +89,7 @@ export default function Teachers() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="group relative bg-white/5 border border-white/10 p-2 overflow-hidden hover:border-primary/40 transition-all duration-500 hover:bg-white/10"
+                className="group relative w-full max-w-sm bg-white/5 border border-white/10 p-2 overflow-hidden hover:border-primary/40 transition-all duration-500 hover:bg-white/10"
               >
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <Image

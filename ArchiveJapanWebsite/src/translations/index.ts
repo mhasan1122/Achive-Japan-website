@@ -398,64 +398,6 @@ export const translations: any = {
               body: "For about a year he helped launch and run a new school for a Sri Lankan sending organization—handling student management, on-site training, and materials. He teaches three hours of JFT and four hours of SSW (nursing, architecture, food service) daily. After completing the Irodori textbook in three months, most non-kanji-background students passed JFT and SSW on the first try, with support through interviews. He has written Japanese textbooks, developed a Japanese learning app, and runs the AlUEO JAPANESE YouTube channel—always respecting each student's culture and individuality."
             }
           ]
-        },
-        {
-          id: "t2",
-          name: "Kengo Miyoshi",
-          role: "Japanese Language Instructor",
-          specialty: "Lesson preparation, pronunciation, conversation & role-play",
-          experience: "San-Yu Language Institute internship (2024); Human Academy teacher training (completed)",
-          bio: "Completed comprehensive Japanese language teacher training and gained hands-on classroom experience through a two-week internship at San-Yu Language Institute in Taiwan.",
-          image: "/teachers/Miyoshi sensei.jpeg",
-          sections: [
-            {
-              title: "Professional Summary",
-              body: "During my third year at university, I participated in a two-week internship at San-Yu Language Institute (Private Cram School) in Hsinchu City. My main responsibilities included lesson preparation and assisting with parts of actual classes."
-            },
-            {
-              title: "Professional Experience",
-              body: "San-Yu Language Institute (Private Cram School), Hsinchu City — September 1–14, 2024. Collaborated with teachers in charge of five classes ranging from beginner to advanced to prepare lessons tailored to each proficiency level. Conducted parts of actual lessons, including vocabulary pronunciation practice, conversation practice, and role-play activities with students (5–12 students per class)."
-            },
-            {
-              title: "Qualifications",
-              body: "Human Academy — Comprehensive Japanese Language Teacher Training Course (Completed)"
-            },
-            {
-              title: "Self-Promotion",
-              body: "Through this internship, I learned both the challenges of lesson preparation and teaching in an actual classroom, as well as the enjoyment of successfully teaching Japanese to students. When the same explanation did not work, I tried different approaches such as changing example sentences, using gestures, or drawing illustrations to aid understanding. I would like to apply these experiences and skills to contribute effectively at Achieve Japan."
-            }
-          ]
-        },
-        {
-          id: "t3",
-          name: "Yukari Obayashi",
-          role: "Japanese Language Instructor",
-          specialty: "Native Japanese, business communication & cross-cultural education",
-          experience: "DIP Corporation (2024–2025); Kochi University of Technology; teacher training in progress",
-          bio: "Economics graduate with corporate experience, completing Japanese Language Teacher Training. Motivated to support overseas students in reaching their academic and career goals.",
-          image: "/teachers/YUKARI OBAYASHI.png",
-          sections: [
-            {
-              title: "Objective",
-              body: "To contribute to Japanese language education overseas and support students in achieving their academic and professional goals. I aim to apply my corporate communication experience and teacher training at Achieve Japan."
-            },
-            {
-              title: "Summary",
-              body: "Bachelor's degree in Economics and Management from Kochi University of Technology. One year of professional experience at DIP Corporation in Japan. Currently completing a Japanese Language Teacher Training Course (expected completion April 2027). Strong communication skills, cross-cultural adaptability, and high motivation to work in an international educational environment."
-            },
-            {
-              title: "Work Experience",
-              body: "DIP Corporation, Japan — April 2024 to May 2025. Worked in a corporate business environment supporting recruitment-related operations. Communicated with clients and internal teams to coordinate business processes, developed professional communication and problem-solving skills, and managed tasks efficiently under deadlines."
-            },
-            {
-              title: "Education",
-              body: "Kochi University of Technology, Japan — Bachelor of Economics and Management (April 2020 – March 2024). Hiroshima Kanon High School, Japan (April 2017 – March 2020)."
-            },
-            {
-              title: "Certifications & Skills",
-              body: "Japanese Language Teacher Training Course (in progress; expected completion April 2027). Driver's License (Automatic Transmission), Japan (February 2022). Skills: native Japanese, business-level communication, cross-cultural understanding, and basic Microsoft Office."
-            }
-          ]
         }
       ]
     },
@@ -1002,64 +944,6 @@ export const translations: any = {
             {
               title: "অর্জন ও পরিচয়",
               body: "প্রায় এক বছর শ্রীলঙ্কান পাঠানো সংস্থার নতুন স্কুল চালু ও পরিচালনায় সহায়তা করেছেন। প্রতিদিন ৩ ঘণ্টা JFT ও ৪ ঘণ্টা SSW (নার্সিং, স্থাপত্য, খাদ্যসেবা) পড়ান। তিন মাসে 'ইরোডোরি' শেষ করে অধিকাংশ শিক্ষার্থী প্রথম চেষ্টায় JFT ও SSW উত্তীর্ণ হয়েছে। তিনি পাঠ্যপুস্তক, মোবাইল অ্যাপ ও AlUEO JAPANESE ইউটিউব চ্যানেলও পরিচালনা করেন।"
-            }
-          ]
-        },
-        {
-          id: "t2",
-          name: "কেংগো মিয়োশি",
-          role: "জাপানি ভাষা শিক্ষক",
-          specialty: "পাঠ প্রস্তুতি, উচ্চারণ, কথোপকথন ও রোল-প্লে",
-          experience: "সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউট ইন্টার্নশিপ (২০২৪); হিউম্যান একাডেমি শিক্ষক প্রশিক্ষণ (সম্পন্ন)",
-          bio: "সম্পূর্ণ জাপানি ভাষা শিক্ষক প্রশিক্ষণ সম্পন্ন করেছেন এবং তাইওয়ানের সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউটে দুই সপ্তাহের ইন্টার্নশিপের মাধ্যমে বাস্তব শ্রেণিকক্ষে শিক্ষাদানের অভিজ্ঞতা অর্জন করেছেন।",
-          image: "/teachers/Miyoshi sensei.jpeg",
-          sections: [
-            {
-              title: "পেশাগত সারাংশ",
-              body: "বিশ্ববিদ্যালয়ের তৃতীয় বর্ষে তাইওয়ানের হসিনচু শহরের সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউটে (বেসরকারি ক্র্যাম স্কুল) দুই সপ্তাহের ইন্টার্নশিপে অংশ নিয়েছি। প্রধান দায়িত্ব ছিল পাঠ প্রস্তুতি এবং প্রকৃত ক্লাসের কিছু অংশে সহায়তা করা।"
-            },
-            {
-              title: "পেশাগত অভিজ্ঞতা",
-              body: "সান-ইউ ল্যাঙ্গুয়েজ ইনস্টিটিউট (বেসরকারি ক্র্যাম স্কুল), হসিনচু — ১–১৪ সেপ্টেম্বর, ২০২৪। শিক্ষানবিশ থেকে উন্নত পর্যায়ের পাঁচটি ক্লাসের শিক্ষকদের সঙ্গে প্রতিটি দক্ষতার স্তর অনুযায়ী পাঠ প্রস্তুতিতে সহযোগিতা করেছি। শব্দভাণ্ডার উচ্চারণ, কথোপকথন অনুশীলন ও রোল-প্লে সহ প্রকৃত পাঠের অংশ পরিচালনা করেছি (প্রতি ক্লাসে ৫–১২ জন শিক্ষার্থী)।"
-            },
-            {
-              title: "যোগ্যতা",
-              body: "হিউম্যান একাডেমি — সমন্বিত জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স (সম্পন্ন)"
-            },
-            {
-              title: "আত্ম-পরিচয়",
-              body: "এই ইন্টার্নশিপের মাধ্যমে পাঠ প্রস্তুতি ও প্রকৃত শ্রেণিকক্ষে শিক্ষাদানের চ্যালেঞ্জ এবং শিক্ষার্থীদের জাপানি শেখানোর আনন্দ—উভয়ই শিখেছি। একই ব্যাখ্যা কাজ না করলে উদাহরণ বাক্য পরিবর্তন, অঙ্গভঙ্গি বা চিত্র অঙ্কনের মতো ভিন্ন পদ্ধতি চেষ্টা করেছি। এই অভিজ্ঞতা ও দক্ষতা অ্যাচিভ জাপানে কার্যকরভাবে অবদান রাখতে চাই।"
-            }
-          ]
-        },
-        {
-          id: "t3",
-          name: "ইউকারি ওবায়াশি",
-          role: "জাপানি ভাষা শিক্ষক",
-          specialty: "নেটিভ জাপানি, ব্যবসায়িক যোগাযোগ ও আন্তঃসাংস্কৃতিক শিক্ষা",
-          experience: "ডিআইপি কর্পোরেশন (২০২৪–২০২৫); কোচি প্রযুক্তি বিশ্ববিদ্যালয়; শিক্ষক প্রশিক্ষণ চলমান",
-          bio: "অর্থনীতি স্নাতক ও কর্পোরেট অভিজ্ঞতাসম্পন্ন, জাপানি ভাষা শিক্ষক প্রশিক্ষণ সম্পন্ন করছেন। বিদেশে পড়ুয়াদের শিক্ষাগত ও পেশাগত লক্ষ্য অর্জনে সহায়তা করতে অনুপ্রাণিত।",
-          image: "/teachers/YUKARI OBAYASHI.png",
-          sections: [
-            {
-              title: "লক্ষ্য",
-              body: "বিদেশে জাপানি ভাষা শিক্ষায় অবদান রেখে শিক্ষার্থীদের শিক্ষাগত ও পেশাগত লক্ষ্য অর্জনে সহায়তা করা। কর্পোরেট যোগাযোগের অভিজ্ঞতা ও শিক্ষক প্রশিক্ষণ অ্যাচিভ জাপানে প্রয়োগ করতে চাই।"
-            },
-            {
-              title: "সারাংশ",
-              body: "কোচি প্রযুক্তি বিশ্ববিদ্যালয় থেকে অর্থনীতি ও ব্যবস্থাপনায় স্নাতক। জাপানের ডিআইপি কর্পোরেশনে এক বছরের পেশাদার অভিজ্ঞতা। বর্তমানে জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স করছেন (সমাপ্তির প্রত্যাশা: এপ্রিল ২০২৭)। শক্তিশালী যোগাযোগ দক্ষতা, আন্তঃসাংস্কৃতিক অভিযোজনক্ষমতা ও আন্তর্জাতিক শিক্ষা পরিবেশে কাজের উচ্চ অনুপ্রেরণা।"
-            },
-            {
-              title: "কর্ম অভিজ্ঞতা",
-              body: "ডিআইপি কর্পোরেশন, জাপান — এপ্রিল ২০২৪ থেকে মে ২০২৫। কর্পোরেট ব্যবসায়িক পরিবেশে নিয়োগ-সংক্রান্ত কাজে সহায়তা। ক্লায়েন্ট ও অভ্যন্তরীণ দলের সঙ্গে যোগাযোগ করে ব্যবসায়িক প্রক্রিয়া সমন্বয়, পেশাদার যোগাযোগ ও সমস্যা সমাধান দক্ষতা গড়ে তোলা এবং সময়সীমার মধ্যে কার্যকরভাবে কাজ সম্পন্ন করা।"
-            },
-            {
-              title: "শিক্ষা",
-              body: "কোচি প্রযুক্তি বিশ্ববিদ্যালয়, জাপান — অর্থনীতি ও ব্যবস্থাপনায় স্নাতক (এপ্রিল ২০২০ – মার্চ ২০২৪)। হিরোশিমা কানন উচ্চ বিদ্যালয়, জাপান (এপ্রিল ২০১৭ – মার্চ ২০২০)।"
-            },
-            {
-              title: "সার্টিফিকেশন ও দক্ষতা",
-              body: "জাপানি ভাষা শিক্ষক প্রশিক্ষণ কোর্স (চলমান; সমাপ্তির প্রত্যাশা এপ্রিল ২০২৭)। ড্রাইভিং লাইসেন্স (অটোমেটিক), জাপান (ফেব্রুয়ারি ২০২২)। দক্ষতা: নেটিভ জাপানি, ব্যবসায়িক-স্তরের যোগাযোগ, আন্তঃসাংস্কৃতিক বোঝাপড়া ও মাইক্রোসফ্ট অফিসের মৌলিক দক্ষতা।"
             }
           ]
         }
@@ -1795,64 +1679,6 @@ export const translations: any = {
               {
                 title: "実績・自己紹介",
                 body: "スリランカ送り出し機関の新校立ち上げから約1年、生徒管理・現場研修・教材開発を中心に担当。毎日JFT3時間、SSW（介護・建築・外食）4時間を指導。『いろどり』修了後、多くの生徒がJFT・SSWに一発合格。教材執筆、日本語学習アプリ開発、AlUEO JAPANESE YouTubeチャンネル運営も行っています。"
-              }
-            ]
-          },
-          {
-            id: "t2",
-            name: "三好健吾",
-            role: "日本語講師",
-            specialty: "授業準備・発音・会話・ロールプレイ",
-            experience: "三友語学研究所インターン（2024年）・ヒューマンアカデミー日本語教師養成（修了）",
-            bio: "日本語教師養成講座を修了し、台湾・新竹の三友語学研究所での2週間のインターンを通じて、実際の教室での指導経験を積みました。",
-            image: "/teachers/Miyoshi sensei.jpeg",
-            sections: [
-              {
-                title: "経歴概要",
-                body: "大学3年次に、台湾・新竹市の三友語学研究所（私立塾）で2週間のインターンシップに参加しました。主な業務は授業準備と、実際の授業の一部のサポートでした。"
-              },
-              {
-                title: "職務経験",
-                body: "三友語学研究所（私立塾）、新竹市 — 2024年9月1日〜14日。初級から上級まで5クラスの担当教師と協力し、各レベルに合わせた授業準備を行いました。語彙の発音練習、会話練習、ロールプレイなど、実際の授業の一部を担当しました（1クラス5〜12名）。"
-              },
-              {
-                title: "資格",
-                body: "ヒューマンアカデミー — 日本語教師総合養成講座（修了）"
-              },
-              {
-                title: "自己PR",
-                body: "このインターンを通じて、授業準備と実際の教室での指導の難しさ、そして生徒に日本語を教えられた喜びの両方を学びました。同じ説明が伝わらないときは、例文の変更、ジェスチャー、イラストなど別の方法を試しました。これらの経験とスキルを活かし、Achieve Japanで貢献したいと考えています。"
-              }
-            ]
-          },
-          {
-            id: "t3",
-            name: "大林ゆかり",
-            role: "日本語講師",
-            specialty: "ネイティブ日本語・ビジネスコミュニケーション・異文化理解",
-            experience: "株式会社ディップ（2024–2025）・高知工科大学卒・教師養成（在学中）",
-            bio: "経済・経営学を専攻し企業勤務の経験を持ち、現在日本語教師養成講座を受講中。海外の学習者の学習・キャリア目標の達成を支援したいと考えています。",
-            image: "/teachers/YUKARI OBAYASHI.png",
-            sections: [
-              {
-                title: "志望動機",
-                body: "海外で日本語教育に貢献し、学習者の学習・キャリア目標の達成を支援したいと考えています。企業でのコミュニケーション経験と教師養成で学んだことを、Achieve Japanで活かしたいです。"
-              },
-              {
-                title: "概要",
-                body: "高知工科大学 経済・経営学部卒業。株式会社ディップで約1年の実務経験。現在、日本語教師養成講座を受講中（2027年4月修了見込み）。コミュニケーション能力、異文化への適応力があり、国際的な教育環境で働く意欲が高いです。"
-              },
-              {
-                title: "職務経験",
-                body: "株式会社ディップ（2024年4月〜2025年5月）。企業のビジネス環境で、採用関連業務をサポート。クライアントや社内チームと連携して業務を調整し、プロフェッショナルなコミュニケーション力と問題解決力を培い、期限のある業務を効率的に遂行しました。"
-              },
-              {
-                title: "学歴",
-                body: "高知工科大学 — 経済・経営学学士（2020年4月〜2024年3月）。広島観音高等学校（2017年4月〜2020年3月）。"
-              },
-              {
-                title: "資格・スキル",
-                body: "日本語教師養成講座（受講中・2027年4月修了見込み）。普通自動車免許（AT限定、2022年2月取得）。スキル：ネイティブ日本語、ビジネスレベルのコミュニケーション、異文化理解、Microsoft Officeの基礎。"
               }
             ]
           }
