@@ -18,6 +18,7 @@ export const translations: any = {
       contact: "Contact",
       company: "Company",
       blog: "Blog",
+      orientation: "Orientation",
       career: "Career",
       candidates: "For Candidates",
       candidates_dropdown: {
@@ -640,6 +641,7 @@ export const translations: any = {
       contact: "যোগাযোগ",
       company: "কোম্পানি",
       blog: "ব্লগ",
+      orientation: "Orientation",
       career: "ক্যারিয়ার",
       candidates: "প্রার্থী",
       candidates_dropdown: {
@@ -1263,6 +1265,7 @@ export const translations: any = {
       contact: "お問い合わせ",
       company: "会社情報",
       blog: "ブログ",
+      orientation: "Orientation",
       career: "キャリア",
       candidates: "候補者向け",
       candidates_dropdown: {

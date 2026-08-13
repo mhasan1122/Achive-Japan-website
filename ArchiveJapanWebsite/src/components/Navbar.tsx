@@ -25,9 +25,9 @@ export default function Navbar() {
   const pathname = usePathname();
   const sectionHref = (href: string) =>
     href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
-  const isBlogIndex = pathname === "/blog";
+  const isOrientationPage = pathname.startsWith("/orientation");
   const [scrolled, setScrolled] = useState(false);
-  const navSolid = scrolled || isBlogIndex;
+  const navSolid = scrolled || isOrientationPage;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -106,10 +106,10 @@ export default function Navbar() {
       : "hover:bg-primary/10 hover:text-primary " +
         (navSolid ? "text-gray-700" : "text-white/90 hover:text-white"));
 
-  const blogLinkClass =
+  const orientationLinkClass =
     "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-[clamp(3px,0.35vw,10px)] lg:py-2 lg:text-[clamp(10px,0.75vw,14px)] lg:tracking-tight xl:px-[clamp(5px,0.45vw,12px)] xl:text-[clamp(12px,0.8vw,15px)] xl:tracking-normal 2xl:px-3 2xl:text-base shrink-0 " +
-    (pathname.startsWith("/blog") ? "font-bold " : "font-normal ") +
-    (pathname.startsWith("/blog")
+    (pathname.startsWith("/orientation") ? "font-bold " : "font-normal ") +
+    (pathname.startsWith("/orientation")
       ? navSolid
         ? "bg-primary/10 text-primary"
         : "bg-white/15 text-white"
@@ -244,11 +244,11 @@ export default function Navbar() {
                 );
               })}
               <Link
-                href="/blog"
-                className={blogLinkClass}
-                aria-current={pathname.startsWith("/blog") ? "page" : undefined}
+                href="/orientation"
+                className={orientationLinkClass}
+                aria-current={pathname.startsWith("/orientation") ? "page" : undefined}
               >
-                {t("navbar.blog")}
+                {t("navbar.orientation")}
               </Link>
               </div>
             </div>
@@ -505,17 +505,17 @@ export default function Navbar() {
                 );
               })}
               <Link
-                href="/blog"
+                href="/orientation"
                 onClick={() => setMobileOpen(false)}
                 className={`flex items-center justify-between px-4 py-3 text-base transition-all hover:bg-gray-50 ${
-                  pathname.startsWith("/blog")
+                  pathname.startsWith("/orientation")
                     ? "text-primary bg-primary/10 font-bold"
                     : "text-gray-800 font-normal hover:text-primary"
                 }`}
-                aria-current={pathname.startsWith("/blog") ? "page" : undefined}
+                aria-current={pathname.startsWith("/orientation") ? "page" : undefined}
               >
-                {t("navbar.blog")}
-                {pathname.startsWith("/blog") ? (
+                {t("navbar.orientation")}
+                {pathname.startsWith("/orientation") ? (
                   <svg
                     className="h-5 w-5 text-primary"
                     fill="none"
