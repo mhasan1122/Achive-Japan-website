@@ -19,8 +19,6 @@ import {
   LANGUAGE_LEVEL_OPTIONS,
   ORIENTATION_REGISTRATION_CLOSES_AT,
   ORIENTATION_WHATSAPP_NUMBERS,
-  REAPPLY_OPTIONS,
-  SPONSOR_OPTIONS,
   submitOrientationForm,
 } from "@/lib/orientation-form";
 
@@ -398,12 +396,11 @@ export default function OrientationContent() {
                     htmlFor="orientation-dob"
                     className="block text-sm font-semibold text-gray-700 mb-2"
                   >
-                    Date of Birth <span className="text-primary">*</span>
+                    Date of Birth
                   </label>
                   <input
                     id="orientation-dob"
                     type="date"
-                    required
                     value={formData.dateOfBirth}
                     onChange={(e) =>
                       setFormData({ ...formData, dateOfBirth: e.target.value })
@@ -488,31 +485,6 @@ export default function OrientationContent() {
 
                 <div>
                   <label
-                    htmlFor="orientation-sponsor"
-                    className="block text-sm font-semibold text-gray-700 mb-2"
-                  >
-                    Sponsor <span className="text-primary">*</span>
-                  </label>
-                  <select
-                    id="orientation-sponsor"
-                    required
-                    value={formData.sponsor}
-                    onChange={(e) =>
-                      setFormData({ ...formData, sponsor: e.target.value })
-                    }
-                    className={inputClass}
-                  >
-                    <option value="">Select sponsor</option>
-                    {SPONSOR_OPTIONS.map((option) => (
-                      <option key={option} value={option}>
-                        {option}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label
                     htmlFor="orientation-email"
                     className="block text-sm font-semibold text-gray-700 mb-2"
                   >
@@ -559,40 +531,13 @@ export default function OrientationContent() {
 
                 <div>
                   <label
-                    htmlFor="orientation-reapply"
-                    className="block text-sm font-semibold text-gray-700 mb-2"
-                  >
-                    Re-Apply <span className="text-primary">*</span>
-                  </label>
-                  <select
-                    id="orientation-reapply"
-                    required
-                    value={formData.reApply}
-                    onChange={(e) =>
-                      setFormData({ ...formData, reApply: e.target.value })
-                    }
-                    className={inputClass}
-                  >
-                    <option value="">Select</option>
-                    {REAPPLY_OPTIONS.map((option) => (
-                      <option key={option} value={option}>
-                        {option}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label
                     htmlFor="orientation-why"
                     className="block text-sm font-semibold text-gray-700 mb-2"
                   >
-                    Why do you want to go to Japan?{" "}
-                    <span className="text-primary">*</span>
+                    Why do you want to go to Japan?
                   </label>
                   <textarea
                     id="orientation-why"
-                    required
                     rows={4}
                     value={formData.whyJapan}
                     onChange={(e) =>

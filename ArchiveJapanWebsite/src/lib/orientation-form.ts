@@ -68,25 +68,17 @@ export const ORIENTATION_REGISTRATION_CLOSES_AT = "2026-08-28T11:00:00+06:00";
 export function buildOrientationFormPayload(
   values: OrientationFormValues
 ): Record<string, string> {
-  const [year = "", month = "", day = ""] = values.dateOfBirth.split("-");
   const fbzx = String(Math.floor(Math.random() * 9e18) + 1e17);
 
-  return {
+  const payload: Record<string, string> = {
     [ORIENTATION_FORM_FIELDS.name]: values.name.trim(),
-    [`${ORIENTATION_FORM_FIELDS.dateOfBirth}_year`]: String(Number(year) || year),
-    [`${ORIENTATION_FORM_FIELDS.dateOfBirth}_month`]: String(Number(month) || month),
-    [`${ORIENTATION_FORM_FIELDS.dateOfBirth}_day`]: String(Number(day) || day),
     [ORIENTATION_FORM_FIELDS.phone]: values.phone.trim(),
     [ORIENTATION_FORM_FIELDS.address]: values.address.trim(),
     [ORIENTATION_FORM_FIELDS.education]: values.education,
     [`${ORIENTATION_FORM_FIELDS.education}_sentinel`]: "",
-    [ORIENTATION_FORM_FIELDS.sponsor]: values.sponsor,
-    [`${ORIENTATION_FORM_FIELDS.sponsor}_sentinel`]: "",
     [ORIENTATION_FORM_FIELDS.email]: values.email.trim(),
     [ORIENTATION_FORM_FIELDS.languageLevel]: values.languageLevel,
     [`${ORIENTATION_FORM_FIELDS.languageLevel}_sentinel`]: "",
-    [ORIENTATION_FORM_FIELDS.reApply]: values.reApply,
-    [`${ORIENTATION_FORM_FIELDS.reApply}_sentinel`]: "",
     [ORIENTATION_FORM_FIELDS.whyJapan]: values.whyJapan.trim(),
     fvv: "1",
     fbzx,
@@ -94,6 +86,35 @@ export function buildOrientationFormPayload(
     pageHistory: "0,1",
     submissionTimestamp: "-1",
   };
+
+  // Date of Birth is now optional on the website UI.
+  // If provided, Google date question must be posted as year/month/day keys.
+  if (values.dateOfBirth) {
+    const [year = "", month = "", day = ""] = values.dateOfBirth.split("-");
+    payload[`${ORIENTATION_FORM_FIELDS.dateOfBirth}_year`] = String(
+      Number(year) || year
+    );
+    payload[`${ORIENTATION_FORM_FIELDS.dateOfBirth}_month`] = String(
+      Number(month) || month
+    );
+    payload[`${ORIENTATION_FORM_FIELDS.dateOfBirth}_day`] = String(
+      Number(day) || day
+    );
+  }
+
+  // Sponsor & Re-Apply are optional on the website UI. If they are empty,
+  // do not POST them at all (safer for when Google Form has been updated).
+  if (values.sponsor) {
+    payload[ORIENTATION_FORM_FIELDS.sponsor] = values.sponsor;
+    payload[`${ORIENTATION_FORM_FIELDS.sponsor}_sentinel`] = "";
+  }
+
+  if (values.reApply) {
+    payload[ORIENTATION_FORM_FIELDS.reApply] = values.reApply;
+    payload[`${ORIENTATION_FORM_FIELDS.reApply}_sentinel`] = "";
+  }
+
+  return payload;
 }
 
 /** Native form POST via hidden iframe — Google Forms blocks readable fetch CORS. */
