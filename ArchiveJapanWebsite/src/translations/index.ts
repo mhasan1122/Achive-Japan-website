@@ -426,6 +426,37 @@ export const translations: any = {
               body: "Microsoft Word, PowerPoint, and Excel. Teamwork, communication, leadership, and problem-solving."
             }
           ]
+        },
+        {
+          id: "t3",
+          name: "Mizanur Rahman Rubel",
+          role: "Japanese Language Instructor | Career Mentor",
+          specialty: "JF Standard pedagogy, JFT/JLPT prep, visa guidance & student counseling",
+          experience: "5+ years digital marketing; JFT score 218; JLPT N5 & SSW Agriculture certified",
+          bio: "A dedicated Japanese Language Instructor and Career Mentor with 5 years of digital marketing expertise. Combines a learner-practitioner approach with modern e-learning strategies to guide students through language proficiency, skill tests, and visa processing.",
+          image: "/teachers/mizan.jpeg",
+          sections: [
+            {
+              title: "Professional Summary",
+              body: "A results-driven professional with a proven track record of achieving goals under pressure. Detail-oriented and highly motivated, actively pursuing JLPT N3 certification alongside specialized technical vocabulary in the construction and agriculture sectors to further enrich student instruction and placement success."
+            },
+            {
+              title: "Teaching & Mentorship",
+              body: "Delivers structured Japanese language training aligned with official JF Standard pedagogical guidelines. Prepares candidates for JFT-Basic and JLPT N5/N4 examinations, mentors students on career pathways and visa documentation, and provides personalized student counseling."
+            },
+            {
+              title: "Professional Experience",
+              body: "Japanese Language Instructor at Kawaii Group BD and Achieve Japan Language Institute, mentoring a cohort of 15 students. Founder & E-Commerce Manager at Noor Lifestyle and Gadgets. Freelance Marketing Specialist since 2019 with expertise in Facebook Ads, social media strategy, and affiliate marketing."
+            },
+            {
+              title: "Certifications & Training",
+              body: "Japanese Language Brush-up Training (2025) — Institute of Modern Languages, University of Dhaka & The Japan Foundation. JFT-Basic Certification (score 218). Specified Skilled Worker (SSW) Agriculture Skill Test — Officially Certified. JLPT N5 Certification — Officially Certified; currently pursuing N3."
+            },
+            {
+              title: "Education & Languages",
+              body: "HSC — AKM Rahmat Ullah Degree College, Humanities, GPA 4.11 (2022–2023). SSC — Govt. Kalachandpur School and College, Humanities, GPA 4.13 (2020–2021). Languages: Bangla (Native), English (Fluent), Japanese (Highly Proficient, N3 prep)."
+            }
+          ]
         }
       ]
     },
@@ -1000,6 +1031,37 @@ export const translations: any = {
             {
               title: "দক্ষতা",
               body: "মাইক্রোসফট ওয়ার্ড, পাওয়ারপয়েন্ট ও এক্সেল। টিমওয়ার্ক, যোগাযোগ, নেতৃত্ব ও সমস্যা সমাধান।"
+            }
+          ]
+        },
+        {
+          id: "t3",
+          name: "মিজানুর রহমান রুবেল",
+          role: "জাপানি ভাষা শিক্ষক | ক্যারিয়ার মেন্টর",
+          specialty: "JF Standard পদ্ধতি, JFT/JLPT প্রস্তুতি, ভিসা গাইডেন্স ও শিক্ষার্থী কাউন্সেলিং",
+          experience: "৫+ বছর ডিজিটাল মার্কেটিং; JFT স্কোর ২১৮; JLPT N5 ও SSW কৃষি সার্টিফাইড",
+          bio: "৫ বছরের ডিজিটাল মার্কেটিং অভিজ্ঞতাসহ নিবেদিত জাপানি ভাষা শিক্ষক ও ক্যারিয়ার মেন্টর। আধুনিক ই-লার্নিং কৌশলের সঙ্গে শিক্ষার্থী-অনুশীলনকারী পদ্ধতি মিলিয়ে ভাষা দক্ষতা, স্কিল টেস্ট ও ভিসা প্রক্রিয়ায় সহায়তা করেন।",
+          image: "/teachers/mizan.jpeg",
+          sections: [
+            {
+              title: "পেশাগত সারাংশ",
+              body: "চাপের মধ্যেও লক্ষ্য অর্জনে প্রমাণিত অভিজ্ঞতাসম্পন্ন পেশাদার। বিস্তারিতমনা ও উচ্চাভিলাষী, শিক্ষার্থীদের নির্দেশনা ও প্লেসমেন্ট সাফল্যে সমৃদ্ধ করতে নির্মাণ ও কৃষি খাতের বিশেষায়িত প্রযুক্তিগত শব্দভাণ্ডারের পাশাপাশি JLPT N3 সার্টিফিকেশন অর্জনে সক্রিয়।"
+            },
+            {
+              title: "শিক্ষাদান ও মেন্টরশিপ",
+              body: "অফিসিয়াল JF Standard পদ্ধতির সঙ্গে সামঞ্জস্যপূর্ণ কাঠামোগত জাপানি ভাষা প্রশিক্ষণ প্রদান করেন। JFT-Basic ও JLPT N5/N4 পরীক্ষার জন্য প্রস্তুতি, ক্যারিয়ার পথ ও ভিসা ডকুমেন্টেশনে মেন্টরিং এবং ব্যক্তিগতকৃত শিক্ষার্থী কাউন্সেলিং প্রদান করেন।"
+            },
+            {
+              title: "পেশাগত অভিজ্ঞতা",
+              body: "Kawaii Group BD ও Achieve Japan Language Institute-এ জাপানি ভাষা শিক্ষক, ১৫ জন শিক্ষার্থীর কোহর্টের প্রধান মেন্টর। Noor Lifestyle and Gadgets-এ প্রতিষ্ঠাতা ও ই-কমার্স ম্যানেজার। ২০১৯ সাল থেকে ফ্রিল্যান্স মার্কেটিং বিশেষজ্ঞ, Facebook Ads, সোশ্যাল মিডিয়া কৌশল ও অ্যাফিলিয়েট মার্কেটিংয়ে দক্ষ।"
+            },
+            {
+              title: "সার্টিফিকেশন ও প্রশিক্ষণ",
+              body: "জাপানি ভাষা ব্রাশ-আপ ট্রেনিং (২০২৫) — ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব মডার্ন ল্যাঙ্গুয়েজেস ও জাপান ফাউন্ডেশন। JFT-Basic সার্টিফিকেশন (স্কোর ২১৮)। Specified Skilled Worker (SSW) কৃষি স্কিল টেস্ট — অফিসিয়ালি সার্টিফাইড। JLPT N5 সার্টিফিকেশন — অফিসিয়ালি সার্টিফাইড; বর্তমানে N3 অর্জনে কর্মরত।"
+            },
+            {
+              title: "শিক্ষা ও ভাষা",
+              body: "HSC — এ কে এম রহমত উল্লাহ ডিগ্রি কলেজ, মানবিক, GPA ৪.১১ (২০২২–২০২৩)। SSC — সরকারি কলাচাঁদপুর স্কুল অ্যান্ড কলেজ, মানবিক, GPA ৪.১৩ (২০২০–২০২১)। ভাষা: বাংলা (মাতৃভাষা), ইংরেজি (সাবলীল), জাপানি (উচ্চ দক্ষতা, N3 প্রস্তুতি)।"
             }
           ]
         }
@@ -1763,6 +1825,37 @@ export const translations: any = {
               {
                 title: "スキル",
                 body: "Microsoft Word、PowerPoint、Excel。チームワーク、コミュニケーション、リーダーシップ、問題解決。"
+              }
+            ]
+          },
+          {
+            id: "t3",
+            name: "ミザヌル・ラフマン・ルベル",
+            role: "日本語講師｜キャリアメンター",
+            specialty: "JFスタンダード指導、JFT/JLPT対策、ビザガイダンス・学習者カウンセリング",
+            experience: "デジタルマーケティング5年以上・JFTスコア218・JLPT N5・SSW農業認定",
+            bio: "デジタルマーケティング5年の経験を持つ献身的な日本語講師兼キャリアメンター。現代のeラーニング戦略と学習者実践型アプローチを組み合わせ、語学力・技能試験・ビザ手続きを支援します。",
+            image: "/teachers/mizan.jpeg",
+            sections: [
+              {
+                title: "プロフェッショナルサマリー",
+                body: "プレッシャーの中でも目標達成の実績を持つ結果重視のプロフェッショナル。細部への注意力と高いモチベーションを持ち、建設・農業分野の専門語彙と並行してJLPT N3取得に向けて学習中。指導と就職支援の質向上に努めています。"
+              },
+              {
+                title: "指導・メンタリング",
+                body: "日本財団のJFスタンダードに沿った体系的な日本語指導を提供。JFT-BasicおよびJLPT N5/N4試験対策、キャリアパスとビザ書類のメンタリング、個別学習者カウンセリングを行います。"
+              },
+              {
+                title: "職歴",
+                body: "Kawaii Group BDおよびAchieve Japan Language Instituteで日本語講師として15名の学習者コホートを担当。Noor Lifestyle and Gadgetsの創業者兼ECマネージャー。2019年よりフリーランスマーケティング専門家としてFacebook広告・SNS戦略・アフィリエイトマーケティングに従事。"
+              },
+              {
+                title: "資格・研修",
+                body: "日本語ブラッシュアップ研修（2025年）— ダッカ大学現代言語研究所・国際交流基金。JFT-Basic認定（スコア218）。特定技能（SSW）農業技能試験 — 公式認定。JLPT N5認定 — 公式認定、現在N3取得に向けて学習中。"
+              },
+              {
+                title: "学歴・言語",
+                body: "HSC — AKM Rahmat Ullah Degree College、人文系、GPA 4.11（2022–2023年）。SSC — Govt. Kalachandpur School and College、人文系、GPA 4.13（2020–2021年）。言語：ベンガル語（母語）、英語（流暢）、日本語（高い習熟度、N3準備中）。"
               }
             ]
           }
