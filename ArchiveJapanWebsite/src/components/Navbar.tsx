@@ -25,9 +25,9 @@ export default function Navbar() {
   const pathname = usePathname();
   const sectionHref = (href: string) =>
     href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
-  const isOrientationPage = pathname.startsWith("/orientation");
+  const isCareerPage = pathname === "/career" || pathname.startsWith("/career/");
   const [scrolled, setScrolled] = useState(false);
-  const navSolid = scrolled || isOrientationPage;
+  const navSolid = scrolled || isCareerPage;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -93,6 +93,7 @@ export default function Navbar() {
     if (href === "/why-japan") return pathname === "/why-japan";
     if (href === "/study-in-japan") return pathname === "/study-in-japan";
     if (href === "/work-in-japan") return pathname === "/work-in-japan";
+    if (href === "/career") return pathname === "/career" || pathname.startsWith("/career/");
     return false;
   };
 
@@ -106,10 +107,10 @@ export default function Navbar() {
       : "hover:bg-primary/10 hover:text-primary " +
         (navSolid ? "text-gray-700" : "text-white/90 hover:text-white"));
 
-  const orientationLinkClass =
+  const careerLinkClass =
     "whitespace-nowrap px-2 py-1.5 text-xs uppercase tracking-wide transition-all duration-300 lg:px-[clamp(3px,0.35vw,10px)] lg:py-2 lg:text-[clamp(10px,0.75vw,14px)] lg:tracking-tight xl:px-[clamp(5px,0.45vw,12px)] xl:text-[clamp(12px,0.8vw,15px)] xl:tracking-normal 2xl:px-3 2xl:text-base shrink-0 " +
-    (pathname.startsWith("/orientation") ? "font-bold " : "font-normal ") +
-    (pathname.startsWith("/orientation")
+    (isCareerPage ? "font-bold " : "font-normal ") +
+    (isCareerPage
       ? navSolid
         ? "bg-primary/10 text-primary"
         : "bg-white/15 text-white"
@@ -244,11 +245,11 @@ export default function Navbar() {
                 );
               })}
               <Link
-                href="/orientation"
-                className={orientationLinkClass}
-                aria-current={pathname.startsWith("/orientation") ? "page" : undefined}
+                href="/career"
+                className={careerLinkClass}
+                aria-current={isCareerPage ? "page" : undefined}
               >
-                {t("navbar.orientation")}
+                {t("navbar.career")}
               </Link>
               </div>
             </div>
@@ -505,17 +506,17 @@ export default function Navbar() {
                 );
               })}
               <Link
-                href="/orientation"
+                href="/career"
                 onClick={() => setMobileOpen(false)}
                 className={`flex items-center justify-between px-4 py-3 text-base transition-all hover:bg-gray-50 ${
-                  pathname.startsWith("/orientation")
+                  isCareerPage
                     ? "text-primary bg-primary/10 font-bold"
                     : "text-gray-800 font-normal hover:text-primary"
                 }`}
-                aria-current={pathname.startsWith("/orientation") ? "page" : undefined}
+                aria-current={isCareerPage ? "page" : undefined}
               >
-                {t("navbar.orientation")}
-                {pathname.startsWith("/orientation") ? (
+                {t("navbar.career")}
+                {isCareerPage ? (
                   <svg
                     className="h-5 w-5 text-primary"
                     fill="none"

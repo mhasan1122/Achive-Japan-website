@@ -11,6 +11,11 @@ let hasShownPromoThisSession = false;
 
 const banners = [
   {
+    src: "/banar/AJ-COVER-01.jpg",
+    link: "https://www.facebook.com/achievejapanssw/posts/pfbid0dbnRcAx7H8VxNrLfHANTdmUNLftEnFHSCbeu6jrciPCCjt14B3HAbfqVXVdyJGW7l",
+    alt: "Achieve Japan — Japanese language & SSW skill training institute promotional banner",
+  },
+  {
     src: "/banar/Flight.png",
     link: "https://www.facebook.com/achievejapanssw",
     alt: "Dhaka–Narita direct flight resumes — Biman Bangladesh Airlines promotional poster",
@@ -36,8 +41,8 @@ export default function PromoModal() {
   useEffect(() => {
     setIsMounted(true);
 
-    // August 2, 2026 local time. Month is 0-indexed (7 = August). Shows up to and including August 1
-    const expiryDate = new Date(2026, 7, 2); 
+    // October 1, 2026 local time. Month is 0-indexed (9 = October). Shows through September 30
+    const expiryDate = new Date(2026, 9, 1);
     const isWithinDateRange = new Date() < expiryDate;
 
     if (isWithinDateRange && !hasShownPromoThisSession) {

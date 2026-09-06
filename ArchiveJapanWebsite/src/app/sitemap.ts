@@ -16,7 +16,8 @@ const routes: { path: string; changeFrequency: MetadataRoute.Sitemap[number]["ch
   { path: "/jlpt-n5/", changeFrequency: "monthly", priority: 0.7 },
   { path: "/career-counseling/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/partners/", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/orientation/", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/career/", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/orientation/", changeFrequency: "monthly", priority: 0.5 },
   { path: "/blog/", changeFrequency: "weekly", priority: 0.8 },
   {
     path: "/blog/how-to-learn-japanese-step-by-step-guide/",
