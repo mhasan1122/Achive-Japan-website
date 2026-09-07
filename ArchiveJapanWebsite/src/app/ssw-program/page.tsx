@@ -85,7 +85,6 @@ function SSWHero() {
           animate="visible"
           custom={1}
           className="text-5xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-tight mb-5"
-          style={{ fontFamily: "Inter, system-ui, sans-serif" }}
         >
           SSW Program
         </motion.h1>
@@ -96,7 +95,6 @@ function SSWHero() {
           animate="visible"
           custom={2}
           className="text-lg sm:text-xl text-gray-200 max-w-2xl mx-auto leading-relaxed mb-12"
-          style={{ fontFamily: "Inter, system-ui, sans-serif" }}
         >
           Start Your Professional Journey in Japan with Achieve Japan
         </motion.p>
@@ -146,17 +144,16 @@ function WhatIsSSW() {
             </span>
             <h2
               className="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-6"
-              style={{ fontFamily: "Inter, system-ui, sans-serif" }}
             >
               Specified Skilled Worker (SSW) Program
             </h2>
-            <p className="text-gray-600 text-base leading-relaxed mb-5" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <p className="text-gray-600 text-base leading-relaxed mb-5">
               The SSW Program is a Japanese government project addressing the labor shortage in Japan. It is an authorized work visa system that allows skilled foreign nationals to work legally in Japan in industries facing labor shortages.
             </p>
-            <p className="text-gray-600 text-base leading-relaxed mb-5" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <p className="text-gray-600 text-base leading-relaxed mb-5">
               The program focuses on practical skills, workplace readiness, and Japanese language ability, ensuring fair employment and long-term stability.
             </p>
-            <p className="text-gray-600 text-base leading-relaxed" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <p className="text-gray-600 text-base leading-relaxed">
               For Bangladeshi candidates, the SSW program offers a clear, legal, and realistic pathway to work in Japan. Achieve Japan is a trusted Japanese language and SSW skill training centre in Bangladesh — dedicated to preparing candidates not just for visa approval, but for successful employment.
             </p>
           </motion.div>
@@ -186,11 +183,10 @@ function WhatIsSSW() {
                 <div className="text-3xl mb-3">{card.icon}</div>
                 <h3
                   className="font-bold text-gray-900 mb-1 group-hover:text-[#E60023] transition-colors text-base"
-                  style={{ fontFamily: "Inter, system-ui, sans-serif" }}
                 >
                   {card.title}
                 </h3>
-                <p className="text-gray-500 text-sm leading-relaxed" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>{card.desc}</p>
+                <p className="text-gray-500 text-sm leading-relaxed">{card.desc}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -224,7 +220,6 @@ function VisaTypes() {
             whileInView="visible"
             viewport={{ once: true }}
             className="text-3xl sm:text-4xl font-extrabold text-white"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             SSW Visa Types
           </motion.h2>
@@ -235,7 +230,6 @@ function VisaTypes() {
             viewport={{ once: true }}
             custom={1}
             className="text-gray-400 mt-4 max-w-2xl mx-auto text-base"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             The SSW program offers two types of visas, each designed for different stages of your career in Japan.
           </motion.p>
@@ -258,13 +252,12 @@ function VisaTypes() {
                 <div className="text-[#FF4D6A] text-xs font-bold uppercase tracking-widest">Entry Level</div>
                 <h3
                   className="text-white font-bold text-xl"
-                  style={{ fontFamily: "Inter, system-ui, sans-serif" }}
                 >
                   SSW Type-1
                 </h3>
               </div>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed mb-6" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <p className="text-gray-400 text-sm leading-relaxed mb-6">
               This type is for entry-level workers with basic working skills. Candidates must demonstrate Japanese language proficiency and pass the required assessments.
             </p>
             <ul className="space-y-3 mb-8">
@@ -275,7 +268,7 @@ function VisaTypes() {
                 "Spouse not permitted under this visa type",
                 "Renewable within the 5-year period",
               ].map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm text-gray-300" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+                <li key={i} className="flex items-start gap-3 text-sm text-gray-300">
                   <div className="w-5 h-5 bg-[#E60023]/20 flex items-center justify-center text-[#E60023] text-xs mt-0.5 shrink-0">✓</div>
                   {item}
                 </li>
@@ -285,7 +278,7 @@ function VisaTypes() {
               <span className="text-2xl">🗓️</span>
               <div>
                 <div className="text-[#FF4D6A] text-xs font-bold uppercase tracking-wider">Duration</div>
-                <div className="text-white font-bold" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>Up to 5 Years</div>
+                <div className="text-white font-bold">Up to 5 Years</div>
               </div>
             </div>
           </motion.div>
@@ -306,13 +299,12 @@ function VisaTypes() {
                 <div className="text-[#FF4D6A] text-xs font-bold uppercase tracking-widest">Advanced Level</div>
                 <h3
                   className="text-white font-bold text-xl"
-                  style={{ fontFamily: "Inter, system-ui, sans-serif" }}
                 >
                   SSW Type-2
                 </h3>
               </div>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed mb-6" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <p className="text-gray-400 text-sm leading-relaxed mb-6">
               After completing SSW Type-1 and gaining experience, the candidate can extend their visa for the next 5 years. This advanced tier brings greater rights including family reunification.
             </p>
             <ul className="space-y-3 mb-8">
@@ -323,7 +315,7 @@ function VisaTypes() {
                 "Candidates may bring family to Japan",
                 "Legal procedures required for family arrival",
               ].map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm text-gray-300" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+                <li key={i} className="flex items-start gap-3 text-sm text-gray-300">
                   <div className="w-5 h-5 bg-[#E60023]/20 flex items-center justify-center text-[#E60023] text-xs mt-0.5 shrink-0">✓</div>
                   {item}
                 </li>
@@ -333,7 +325,7 @@ function VisaTypes() {
               <span className="text-2xl">👨‍👩‍👧‍👦</span>
               <div>
                 <div className="text-[#FF4D6A] text-xs font-bold uppercase tracking-wider">Family</div>
-                <div className="text-white font-bold" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>Family Members Allowed</div>
+                <div className="text-white font-bold">Family Members Allowed</div>
               </div>
             </div>
           </motion.div>
@@ -349,10 +341,10 @@ function AvailableSectors() {
     {
       num: "01",
       icon: "🏥",
-      title: "Nursing Care",
+      title: "Nursing Care Skills Evaluation Test",
       subtitle: "Caregiver Sector",
       tags: ["High Demand", "Respectable Profession", "Long-Term Career Stability"],
-      desc: "The number of aged people in Japan's society is rapidly growing, creating a continuous demand for skilled caregivers. Workers in the SSW Caregiver sector provide daily life support to elderly individuals in nursing homes and care facilities.",
+      desc: "The number of aged people in Japan's society is rapidly growing, creating a continuous demand for skilled caregivers. Workers in the SSW Caregiver sector provide daily life support to elderly individuals in nursing homes and care facilities. Candidates prepare for the Nursing Care Skills Evaluation Test as part of SSW eligibility.",
       cta: "Apply for SSW Caregiver Training",
     },
     {
@@ -394,7 +386,6 @@ function AvailableSectors() {
             whileInView="visible"
             viewport={{ once: true }}
             className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-5"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Available SSW Sectors in Bangladesh
           </motion.h2>
@@ -405,7 +396,6 @@ function AvailableSectors() {
             viewport={{ once: true }}
             custom={1}
             className="text-gray-600 text-base leading-relaxed"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Achieve Japan currently offers training and placement support for three high-demand SSW sectors available for Bangladeshi candidates.
           </motion.p>
@@ -441,10 +431,7 @@ function AvailableSectors() {
                     {/* Content */}
                     <div className="flex-1">
                       <div className="flex flex-wrap items-center gap-3 mb-3">
-                        <h3
-                          className="text-xl font-extrabold text-gray-900"
-                          style={{ fontFamily: "Inter, system-ui, sans-serif" }}
-                        >
+                        <h3 className="text-lg sm:text-xl font-extrabold text-gray-900 leading-snug">
                           {sector.title}
                         </h3>
                         <span className="text-xs font-bold text-[#E60023] uppercase tracking-widest px-2 py-0.5 bg-[#E60023]/10">
@@ -466,7 +453,6 @@ function AvailableSectors() {
 
                       <p
                         className="text-gray-600 text-sm leading-relaxed mb-6"
-                        style={{ fontFamily: "Inter, system-ui, sans-serif" }}
                       >
                         {sector.desc}
                       </p>
@@ -529,7 +515,6 @@ function OtherSectors() {
             whileInView="visible"
             viewport={{ once: true }}
             className="text-3xl sm:text-4xl font-extrabold text-gray-900"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Other SSW Sectors
           </motion.h2>
@@ -540,7 +525,6 @@ function OtherSectors() {
             viewport={{ once: true }}
             custom={1}
             className="text-gray-500 mt-4 max-w-2xl mx-auto text-base"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             In addition to the currently available sectors, the SSW program also includes a wide range of future expansion opportunities.
           </motion.p>
@@ -560,7 +544,6 @@ function OtherSectors() {
               <span className="text-2xl shrink-0">{item.icon}</span>
               <span
                 className="text-gray-700 text-sm font-semibold leading-snug"
-                style={{ fontFamily: "Inter, system-ui, sans-serif" }}
               >
                 {item.label}
               </span>
@@ -626,7 +609,6 @@ function WhyAchieveJapan() {
             whileInView="visible"
             viewport={{ once: true }}
             className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-5"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Why Achieve Japan Is the Right Choice
           </motion.h2>
@@ -637,7 +619,6 @@ function WhyAchieveJapan() {
             viewport={{ once: true }}
             custom={1}
             className="text-gray-600 text-base leading-relaxed max-w-2xl mx-auto"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Achieve Japan is more than a Japanese language and SSW skill training center. We are your long-term partner for Japan. We prepare candidates to adapt to Japanese work culture, perform confidently in their roles, and advance professionally.
           </motion.p>
@@ -658,11 +639,10 @@ function WhyAchieveJapan() {
               <div className="text-3xl mb-4">{reason.icon}</div>
               <h3
                 className="font-bold text-gray-900 text-base mb-3 group-hover:text-[#E60023] transition-colors"
-                style={{ fontFamily: "Inter, system-ui, sans-serif" }}
               >
                 {reason.title}
               </h3>
-              <p className="text-gray-500 text-sm leading-relaxed" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>{reason.desc}</p>
+              <p className="text-gray-500 text-sm leading-relaxed">{reason.desc}</p>
             </motion.div>
           ))}
         </div>
@@ -695,14 +675,13 @@ function FinalCTA() {
           <span className="text-5xl mb-6 inline-block">🎌</span>
           <h2
             className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight mb-6"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Take the First Step<br />Toward Japan
           </h2>
-          <p className="text-white/80 text-lg max-w-2xl mx-auto mb-4 leading-relaxed" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+          <p className="text-white/80 text-lg max-w-2xl mx-auto mb-4 leading-relaxed">
             If you are planning to go to Japan under the SSW Caregiver, Construction, or Agriculture sector, today is the right time to start your preparation.
           </p>
-          <p className="text-white/70 text-base max-w-xl mx-auto mb-10" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+          <p className="text-white/70 text-base max-w-xl mx-auto mb-10">
             Contact Achieve Japan today to check your eligibility. Get expert guidance from Bangladesh to Japan.
           </p>
 
@@ -739,7 +718,6 @@ function FinalCTA() {
             viewport={{ once: true }}
             transition={{ delay: 0.5 }}
             className="text-white/60 text-sm font-semibold uppercase tracking-widest"
-            style={{ fontFamily: "Inter, system-ui, sans-serif" }}
           >
             Achieve Japan — Turning Skills into Opportunities in Japan
           </motion.p>
@@ -752,7 +730,7 @@ function FinalCTA() {
             className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 bg-white/10 backdrop-blur-md border border-white/20"
           >
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-            <span className="text-white/90 text-sm font-medium" style={{ fontFamily: "Inter, system-ui, sans-serif" }}>
+            <span className="text-white/90 text-sm font-medium">
               SSW advisors are available now — Check your eligibility today
             </span>
           </motion.div>

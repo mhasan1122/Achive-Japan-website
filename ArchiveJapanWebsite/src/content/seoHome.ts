@@ -18,7 +18,7 @@ export const homeSeo = {
     "Our Japanese language courses cover beginner to advanced levels, including JLPT N5, N4, N3, and N2 preparation. Classes focus on speaking, listening, reading, writing, kanji, and real conversation practice so you can use Japanese in daily life, interviews, and workplaces. Students learn with structured materials such as Minna no Nihongo and IRODORI, mock tests, multimedia classrooms, and guidance from experienced instructors, including native Japanese teachers.",
     "If your goal is employment in Japan, our Specified Skilled Worker (SSW) pathway combines language training with skill-test readiness, interview coaching, documentation support, and employer matching across approved sectors such as caregiving, food service, agriculture, and construction. We also guide candidates through Certificate of Eligibility (COE) steps and visa preparation so the process stays clear from the first consultation to departure.",
     "For learners who want to study in Japan, we support language-school applications, student-visa planning, financial documentation guidance, and pre-departure orientation. Whether you are starting from zero Japanese knowledge or aiming for professional fluency, Achieve Japan offers end-to-end support designed for Bangladeshi candidates who want a trusted pathway to Japan.",
-    "Choosing the right institute matters because Japanese language ability, exam strategy, and visa paperwork are closely connected. At Achieve Japan you can learn Japanese, prepare for JLPT or JFT-Basic, understand SSW requirements, and receive career counseling in one place. Our team explains realistic timelines, required documents, and next steps so you can make confident decisions without confusion or false promises.",
+    "Choosing the right institute matters because Japanese language ability, exam strategy, and visa paperwork are closely connected. At Achieve Japan you can learn Japanese, prepare for JLPT or JFT A2, understand SSW requirements, and receive career counseling in one place. Our team explains realistic timelines, required documents, and next steps so you can make confident decisions without confusion or false promises.",
     "Many candidates begin with foundational Japanese, then progress to exam certification, and finally move into study-abroad or SSW job placement support. Others already have some language background and need focused coaching for interviews, workplace Japanese, or visa documentation. In both cases, we review your education history, goals, and readiness, then recommend a pathway that fits your profile.",
     "If you are comparing Japanese language courses in Dhaka, look for consistent class schedules, qualified instructors, exam-oriented practice, and transparent consultancy for visas and placement. Achieve Japan combines classroom training with practical overseas guidance, Japan office coordination, and ongoing support so you are not left alone after enrollment. Visit our Dhaka office or book a free consultation to discuss JLPT preparation, SSW training, student visas, or job pathways to Japan.",
     "Our instructors teach with a practical mindset: clear explanations, repetition for retention, and exam strategies that reflect how JLPT and JFT questions are structured. Beyond the classroom, candidates receive help understanding Japanese workplace expectations, cultural etiquette, and the documents typically required for COE and visa applications. That combination of language skill and process clarity is what helps many Bangladeshi learners move from interest in Japan to a concrete next step.",
@@ -35,8 +35,8 @@ export const homeSeo = {
   programs: [
     { icon: "🗾", text: "JLPT N5–N4 beginner Japanese — hiragana, katakana, core grammar, vocabulary, and conversation skills for daily life and early certification." },
     { icon: "🎌", text: "JLPT N3–N2 advanced Japanese — business communication, advanced kanji, reading comprehension, and interview-ready speaking for professional goals." },
-    { icon: "⛩️", text: "SSW training — Specified Skilled Worker language and skill preparation, JFT-Basic readiness, documentation support, and employer-sector guidance." },
-    { icon: "📚", text: "JFT A2 / JFT-Basic preparation — exam-focused practice for candidates pursuing work visas and workplace communication in Japan." },
+    { icon: "⛩️", text: "SSW training — Specified Skilled Worker language and skill preparation, JFT A2 readiness, documentation support, and employer-sector guidance." },
+    { icon: "📚", text: "JFT A2 preparation — exam-focused practice for candidates pursuing work visas and workplace communication in Japan." },
     { icon: "🎓", text: "Student visa consultancy — language-school selection, application documents, COE guidance, and pre-departure orientation for study in Japan." },
     { icon: "💼", text: "Career counseling — honest advice on whether study or work is the better first step based on your education, budget, and Japanese level." },
   ],
@@ -73,7 +73,7 @@ export const homeSeo = {
   faqs: [
     {
       q: "What Japanese courses does Achieve Japan offer?",
-      a: "We offer JLPT N5–N2 preparation, JFT A2 / JFT-Basic readiness, conversation practice, and SSW-focused language training. Course length depends on your starting level and target exam, typically ranging from a few months for beginners to longer tracks for advanced certification.",
+      a: "We offer JLPT N5–N2 preparation, JFT A2 readiness, conversation practice, and SSW-focused language training. Course length depends on your starting level and target exam, typically ranging from a few months for beginners to longer tracks for advanced certification.",
     },
     {
       q: "Can Achieve Japan help with SSW visa and job placement?",
@@ -123,7 +123,7 @@ export const homeSeo = {
   journeySteps: [
     {
       title: "Step 1: Learn Japanese in Dhaka",
-      text: "Start with structured JLPT-focused classes at Achieve Japan. Beginners learn hiragana, katakana, grammar, and conversation; advanced learners prepare for N3, N2, or JFT-Basic depending on whether they aim to study or work in Japan.",
+      text: "Start with structured JLPT-focused classes at Achieve Japan. Beginners learn hiragana, katakana, grammar, and conversation; advanced learners prepare for N3, N2, or JFT A2 depending on whether they aim to study or work in Japan.",
     },
     {
       title: "Step 2: Pass JLPT, JFT, or SSW Skill Requirements",

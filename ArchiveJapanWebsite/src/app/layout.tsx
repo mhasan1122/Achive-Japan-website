@@ -64,7 +64,7 @@ export default function RootLayout({
         <JsonLd schemas={getSiteSchemas()} />
       </head>
       <body
-        className="min-h-full flex flex-col bg-white text-gray-900 font-[Inter]"
+        className="min-h-full flex flex-col bg-white text-gray-900 font-[family-name:var(--font-sans)]"
         suppressHydrationWarning
       >
         <LanguageProvider>

@@ -27,15 +27,15 @@ const courses = [
     id: "ssw-training",
     name: "SSW Specified Skilled Worker Training",
     description:
-      "Specified Skilled Worker (SSW) preparation including Japanese language, skill-test readiness, JFT-Basic support, and visa documentation guidance for work in Japan.",
+      "Specified Skilled Worker (SSW) preparation including Japanese language, skill-test readiness, JFT A2 support, and visa documentation guidance for work in Japan.",
     duration: "P4M",
     level: "Intermediate",
   },
   {
-    id: "jft-basic",
-    name: "JFT A2 / JFT-Basic Preparation Course",
+    id: "jft-a2",
+    name: "JFT A2 Preparation Course",
     description:
-      "Exam-focused Japanese course preparing candidates for JFT A2 and JFT-Basic tests required for work visas and workplace communication in Japan.",
+      "Exam-focused Japanese course preparing candidates for JFT A2 tests required for work visas and workplace communication in Japan.",
     duration: "P4M",
     level: "Beginner",
   },

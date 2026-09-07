@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { DHAKA_PHONE_TEL, WHATSAPP_URL } from "@/lib/contact";
+import { SITE_URL } from "@/lib/site";
 import FlagIcon, { type FlagCode } from "@/components/FlagIcon";
 
 export default function Contact() {
@@ -349,8 +350,38 @@ export default function Contact() {
                         d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                       />
                     </svg>
-                    {office.email}
+                    <a
+                      href={`mailto:${office.email}`}
+                      className="font-medium text-gray-900 hover:text-primary transition-colors break-all"
+                    >
+                      {office.email}
+                    </a>
                   </div>
+                  {office.key === "dhaka" && (
+                    <div className="flex items-start gap-3 text-sm text-gray-600">
+                      <svg
+                        className="w-5 h-5 text-primary flex-shrink-0 mt-0.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={1.5}
+                          d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"
+                        />
+                      </svg>
+                      <a
+                        href={`${SITE_URL}/`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-gray-900 hover:text-primary transition-colors break-all"
+                      >
+                        https://achievejapanssw.com/
+                      </a>
+                    </div>
+                  )}
                 </div>
               </div>
             ))}

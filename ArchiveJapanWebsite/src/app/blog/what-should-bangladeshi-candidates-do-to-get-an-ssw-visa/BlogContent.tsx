@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     question: "Is learning the Japanese language mandatory for Bangladeshi SSW applicants?",
-    answer: "To get an SSW visa, learning the Japanese language JLPT N4 or JFT A2(Basic) is mandatory. You couldn’t get a Japanese visa approval without a language certification."
+    answer: "To get an SSW visa, learning the Japanese language JLPT N4 or JFT A2 is mandatory. You couldn’t get a Japanese visa approval without a language certification."
   },
   {
     question: "Which sectors of SSW are available in Bangladesh?",
@@ -258,7 +258,7 @@ export default function BlogContent() {
                     <span className="absolute -bottom-2 left-0 w-16 h-1 bg-primary"></span>
                   </h2>
                   <p>
-                    To get an SSW visa, having Japanese language skills is compulsory. For the SSW program, you must pass <strong>JLPT N4</strong> or <strong>JFT A2 (Basic)</strong>. These exams test your ability for daily communication. Without language proof, visa approval is impossible.
+                    To get an SSW visa, having Japanese language skills is compulsory. For the SSW program, you must pass <strong>JLPT N4</strong> or <strong>JFT A2</strong>. These exams test your ability for daily communication. Without language proof, visa approval is impossible.
                   </p>
                   <p>
                     You must learn basic sentence structure and understand the terms of your workplace. Listening and speaking skills are crucial for building confidence with supervisors and understanding daily work.

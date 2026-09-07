@@ -158,8 +158,8 @@ function ServicesGrid() {
   const services = [
     { title: "Career Counseling", icon: "🤝" },
     { title: "Japanese Language Prep", icon: "🇯🇵" },
-    { title: "Visa Documentation", icon: "📄" },
-    { title: "SSW Training", icon: "🛠️" },
+    { title: "CV and Documentation Support", icon: "📄" },
+    { title: "VISA Processing Assistance", icon: "🛂" },
   ];
 
   const containerVariants: Variants = {
@@ -196,7 +196,7 @@ function ServicesGrid() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl font-extrabold text-gray-900 mb-6"
+            className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6 tracking-tight"
           >
             {t("about_page.services.title")}
           </motion.h2>
@@ -205,7 +205,7 @@ function ServicesGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-lg text-gray-600 max-w-3xl mx-auto"
+            className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed px-2"
           >
             {t("about_page.services.text")}
           </motion.p>
@@ -216,7 +216,7 @@ function ServicesGrid() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid md:grid-cols-4 gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8"
         >
           {services.map((service, idx) => (
             <motion.div
@@ -227,19 +227,28 @@ function ServicesGrid() {
                 scale: 1.02,
                 transition: { duration: 0.3, ease: "easeOut" }
               }}
-              className="bg-white p-8 rounded-none shadow-xl hover:shadow-[0_20px_40px_rgba(230,0,35,0.1)] transition-shadow duration-300 border border-gray-100 group cursor-default"
+              className="bg-white p-6 sm:p-8 rounded-none shadow-xl hover:shadow-[0_20px_40px_rgba(230,0,35,0.1)] transition-shadow duration-300 border border-gray-100 group cursor-default flex flex-col items-center text-center"
             >
-              <motion.div 
-                className="text-5xl mb-6 inline-block"
-                whileHover={{ rotate: [0, -10, 10, -10, 0] }}
-                transition={{ duration: 0.5 }}
-              >
-                {service.icon}
-              </motion.div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors duration-300">
+              <div className="flex w-full items-center justify-center gap-3 mb-5">
+                <span
+                  className="h-px flex-1 max-w-[3.5rem] bg-primary/25 group-hover:bg-primary/60 transition-colors duration-300"
+                  aria-hidden
+                />
+                <motion.div 
+                  className="text-4xl sm:text-5xl shrink-0 leading-none"
+                  whileHover={{ rotate: [0, -10, 10, -10, 0] }}
+                  transition={{ duration: 0.5 }}
+                >
+                  {service.icon}
+                </motion.div>
+                <span
+                  className="h-px flex-1 max-w-[3.5rem] bg-primary/25 group-hover:bg-primary/60 transition-colors duration-300"
+                  aria-hidden
+                />
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-gray-900 group-hover:text-primary transition-colors duration-300 leading-snug min-h-[2.75rem] flex items-center justify-center">
                 {service.title}
               </h3>
-              <div className="w-10 h-1 bg-primary/20 rounded-full group-hover:w-full transition-all duration-500" />
             </motion.div>
           ))}
         </motion.div>

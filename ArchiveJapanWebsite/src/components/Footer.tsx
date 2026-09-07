@@ -16,7 +16,6 @@ export default function Footer() {
         { id: "jlpt_n3_n2", label: t("footer.links.programs.jlpt_n3_n2"), href: "#programs" },
         { id: "ssw_training", label: t("footer.links.programs.ssw_training"), href: "#programs" },
         { id: "jft_a2", label: t("footer.links.programs.jft_a2"), href: "#programs" },
-        { id: "jft_basic", label: t("footer.links.programs.jft_basic"), href: "#programs" },
       ],
     },
     {
@@ -67,9 +66,17 @@ export default function Footer() {
                 className="h-14 w-auto max-w-[min(100%,320px)] object-contain object-left sm:h-16 sm:max-w-[380px] lg:h-20 lg:max-w-[440px]"
               />
             </motion.div>
-            <p className="text-base text-gray-400 leading-relaxed max-w-md mb-6">
+            <p className="text-base text-gray-400 leading-relaxed max-w-md mb-4">
               {t("footer.description")}
             </p>
+            <a
+              href="https://achievejapanssw.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm text-gray-400 hover:text-primary transition-colors mb-6 break-all"
+            >
+              https://achievejapanssw.com/
+            </a>
             <div className="flex gap-4">
               {[
                 {

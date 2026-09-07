@@ -128,7 +128,7 @@ export const translations: any = {
         duration: "3–4 Months",
         outcome: "Ready for Japan employment",
         features: [
-          "JFT-Basic / JLPT prep",
+          "JFT A2 / JLPT prep",
           "Skill test preparation",
           "Japanese work culture",
           "Visa documentation support"
@@ -138,7 +138,7 @@ export const translations: any = {
         title: "JFT A2",
         subtitle: "Japanese Language Proficiency",
         duration: "3–4 Months",
-        outcome: "JFT-Basic certification ready",
+        outcome: "JFT A2 certification ready",
         features: [
           "JFT A2 exam preparation",
           "Practical daily communication",
@@ -243,7 +243,7 @@ export const translations: any = {
         name: "Mohammad Hasan",
         role: "Student Visa — Language School",
         location: "Now in Osaka, Japan",
-        text: "The quality of teaching at Achieve Japan is unmatched. Their experienced teachers make learning Japanese fun and effective. I cleared JFT-Basic on my first attempt and got my student visa smoothly."
+        text: "The quality of teaching at Achieve Japan is unmatched. Their experienced teachers make learning Japanese fun and effective. I cleared JFT A2 on my first attempt and got my student visa smoothly."
       },
       t4: {
         name: "Tasnim Rahman",
@@ -334,7 +334,7 @@ export const translations: any = {
           ssw_training: "SSW Training",
           ielts_prep: "JFT A2",
           jft_a2: "JFT A2",
-          jft_basic: "JFT-Basic"
+          jft_basic: "JFT A2"
         },
         services: {
           ssw_visa_support: "SSW Visa Support",
@@ -442,7 +442,7 @@ export const translations: any = {
             },
             {
               title: "Teaching & Mentorship",
-              body: "Delivers structured Japanese language training aligned with official JF Standard pedagogical guidelines. Prepares candidates for JFT-Basic and JLPT N5/N4 examinations, mentors students on career pathways and visa documentation, and provides personalized student counseling."
+              body: "Delivers structured Japanese language training aligned with official JF Standard pedagogical guidelines. Prepares candidates for JFT A2 and JLPT N5/N4 examinations, mentors students on career pathways and visa documentation, and provides personalized student counseling."
             },
             {
               title: "Professional Experience",
@@ -450,7 +450,7 @@ export const translations: any = {
             },
             {
               title: "Certifications & Training",
-              body: "Japanese Language Brush-up Training (2025) — Institute of Modern Languages, University of Dhaka & The Japan Foundation. JFT-Basic Certification (score 218). Specified Skilled Worker (SSW) Agriculture Skill Test — Officially Certified. JLPT N5 Certification — Officially Certified; currently pursuing N3."
+              body: "Japanese Language Brush-up Training (2025) — Institute of Modern Languages, University of Dhaka & The Japan Foundation. JFT A2 Certification (score 218). Specified Skilled Worker (SSW) Agriculture Skill Test — Officially Certified. JLPT N5 Certification — Officially Certified; currently pursuing N3."
             },
             {
               title: "Education & Languages",
@@ -473,12 +473,12 @@ export const translations: any = {
       },
       services: {
         title: "Our Specialized Services",
-        text: "We offer personalized counseling that helps you understand your goals. Our service for you starts from career counseling, Japanese language preparation, to visa documentation, and SSW training. Our skilled teachers teach Japanese simply and effectively, so you can learn with confidence."
+        text: "We offer personalized counseling that helps you understand your goals. Our service for you starts from career counseling and Japanese language preparation, through CV and documentation support, to VISA processing assistance. Our skilled teachers teach Japanese simply and effectively, so you can learn with confidence."
       },
       ssw: {
         title: "SSW Preparation",
         text: "Achieve Japan offers complete SSW preparation for those who are aiming to work in Japan. Our SSW classes follow Japan’s required standards for workplace skills and safety awareness.",
-        caregiver: "Caregiver Training",
+        caregiver: "Nursing Care Skills Evaluation Test",
         construction: "Construction Skills",
         agriculture: "Modern Agriculture",
         interview: "Interview Preparation",
@@ -486,7 +486,7 @@ export const translations: any = {
       },
       training: {
         title: "Education & Skills",
-        text: "We teach N5, N4/JFT-A2(Basic), N3, and train in job manners, task practices, and the required skills. All these help you to gain confidence for exams, interviews, and actual job demands."
+        text: "We teach N5, N4 / JFT A2, N3, and train in job manners, task practices, and the required skills. All these help you to gain confidence for exams, interviews, and actual job demands."
       },
       philosophy: {
         title: "You Are Never Alone",
@@ -782,7 +782,7 @@ export const translations: any = {
         duration: "৩–৪ মাস",
         outcome: "জাপানে কর্মসংস্থানের জন্য প্রস্তুত",
         features: [
-          "JFT-Basic / JLPT প্রস্তুতি",
+          "JFT A2 / JLPT প্রস্তুতি",
           "স্কিল টেস্ট প্রস্তুতি",
           "জাপানি কাজের সংস্কৃতি",
           "ভিসা নথি সাপোর্ট"
@@ -792,7 +792,7 @@ export const translations: any = {
         title: "JFT A2",
         subtitle: "জাপানি ভাষা দক্ষতা",
         duration: "৩–৪ মাস",
-        outcome: "JFT-Basic সার্টিফিকেশনের জন্য প্রস্তুত",
+        outcome: "JFT A2 সার্টিফিকেশনের জন্য প্রস্তুত",
         features: [
           "JFT A2 পরীক্ষার প্রস্তুতি",
           "ব্যবহারিক দৈনন্দিন যোগাযোগ",
@@ -897,7 +897,7 @@ export const translations: any = {
         name: "মোহাম্মদ হাসান",
         role: "স্টুডেন্ট ভিসা — ল্যাঙ্গুয়েজ স্কুল",
         location: "বর্তমানে ওসাকা, জাপান",
-        text: "অ্যাচিভ জাপানে শিক্ষার মান অতুলনীয়। তাদের অভিজ্ঞ শিক্ষকরা জাপানি ভাষা শেখাকে আনন্দদায়ক এবং কার্যকর করে তোলেন। আমি প্রথম প্রচেষ্টায় JFT-Basic পাস করেছি এবং সহজে স্টুডেন্ট ভিসা পেয়েছি।"
+        text: "অ্যাচিভ জাপানে শিক্ষার মান অতুলনীয়। তাদের অভিজ্ঞ শিক্ষকরা জাপানি ভাষা শেখাকে আনন্দদায়ক এবং কার্যকর করে তোলেন। আমি প্রথম প্রচেষ্টায় JFT A2 পাস করেছি এবং সহজে স্টুডেন্ট ভিসা পেয়েছি।"
       },
       t4: {
         name: "তাসনিম রহমান",
@@ -1049,7 +1049,7 @@ export const translations: any = {
             },
             {
               title: "শিক্ষাদান ও মেন্টরশিপ",
-              body: "অফিসিয়াল JF Standard পদ্ধতির সঙ্গে সামঞ্জস্যপূর্ণ কাঠামোগত জাপানি ভাষা প্রশিক্ষণ প্রদান করেন। JFT-Basic ও JLPT N5/N4 পরীক্ষার জন্য প্রস্তুতি, ক্যারিয়ার পথ ও ভিসা ডকুমেন্টেশনে মেন্টরিং এবং ব্যক্তিগতকৃত শিক্ষার্থী কাউন্সেলিং প্রদান করেন।"
+              body: "অফিসিয়াল JF Standard পদ্ধতির সঙ্গে সামঞ্জস্যপূর্ণ কাঠামোগত জাপানি ভাষা প্রশিক্ষণ প্রদান করেন। JFT A2 ও JLPT N5/N4 পরীক্ষার জন্য প্রস্তুতি, ক্যারিয়ার পথ ও ভিসা ডকুমেন্টেশনে মেন্টরিং এবং ব্যক্তিগতকৃত শিক্ষার্থী কাউন্সেলিং প্রদান করেন।"
             },
             {
               title: "পেশাগত অভিজ্ঞতা",
@@ -1057,7 +1057,7 @@ export const translations: any = {
             },
             {
               title: "সার্টিফিকেশন ও প্রশিক্ষণ",
-              body: "জাপানি ভাষা ব্রাশ-আপ ট্রেনিং (২০২৫) — ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব মডার্ন ল্যাঙ্গুয়েজেস ও জাপান ফাউন্ডেশন। JFT-Basic সার্টিফিকেশন (স্কোর ২১৮)। Specified Skilled Worker (SSW) কৃষি স্কিল টেস্ট — অফিসিয়ালি সার্টিফাইড। JLPT N5 সার্টিফিকেশন — অফিসিয়ালি সার্টিফাইড; বর্তমানে N3 অর্জনে কর্মরত।"
+              body: "জাপানি ভাষা ব্রাশ-আপ ট্রেনিং (২০২৫) — ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব মডার্ন ল্যাঙ্গুয়েজেস ও জাপান ফাউন্ডেশন। JFT A2 সার্টিফিকেশন (স্কোর ২১৮)। Specified Skilled Worker (SSW) কৃষি স্কিল টেস্ট — অফিসিয়ালি সার্টিফাইড। JLPT N5 সার্টিফিকেশন — অফিসিয়ালি সার্টিফাইড; বর্তমানে N3 অর্জনে কর্মরত।"
             },
             {
               title: "শিক্ষা ও ভাষা",
@@ -1091,7 +1091,7 @@ export const translations: any = {
           ssw_training: "SSW ট্রেনিং",
           ielts_prep: "JFT A2",
           jft_a2: "JFT A2",
-          jft_basic: "JFT-Basic"
+          jft_basic: "JFT A2"
         },
         services: {
           ssw_visa_support: "এসএসডব্লিউ ভিসা সাপোর্ট",
@@ -1128,20 +1128,20 @@ export const translations: any = {
       },
       services: {
         title: "আমাদের বিশেষ সেবা",
-        text: "আমরা ব্যক্তিগত কাউন্সেলিং প্রদান করি যা আপনাকে আপনার লক্ষ্য বুঝতে সাহায্য করে। আমাদের সেবা আপনার ক্যারিয়ার কাউন্সেলিং থেকে শুরু করে জাপানি ভাষা প্রস্তুতি, ভিসা প্রসেসিং এবং এসএসডব্লিউ ট্রেনিং পর্যন্ত বিস্তৃত। আমাদের অভিজ্ঞ শিক্ষকরা খুব সহজ ও কার্যকরভাবে জাপানি ভাষা শেখান।"
+        text: "আমরা ব্যক্তিগত কাউন্সেলিং প্রদান করি যা আপনাকে আপনার লক্ষ্য বুঝতে সাহায্য করে। আমাদের সেবা ক্যারিয়ার কাউন্সেলিং ও জাপানি ভাষা প্রস্তুতি থেকে শুরু করে CV ও ডকুমেন্টেশন সাপোর্ট এবং VISA প্রসেসিং সহায়তা পর্যন্ত বিস্তৃত। আমাদের অভিজ্ঞ শিক্ষকরা খুব সহজ ও কার্যকরভাবে জাপানি ভাষা শেখান।"
       },
       ssw: {
         title: "এসএসডব্লিউ প্রস্তুতি",
         text: "যারা জাপানে কাজ করতে চান তাদের জন্য অ্যাচিভ জাপান সম্পূর্ণ এসএসডব্লিউ প্রস্তুতি অফার করে। আমাদের এসএসডব্লিউ ক্লাসগুলো জাপানের নির্ধারিত মান অনুযায়ী কর্মক্ষেত্রের দক্ষতা ও নিরাপত্তা সচেতনতা অনুসরণ করে।",
-        caregiver: "কেয়ারগিভার ট্রেনিং",
+        caregiver: "নার্সিং কেয়ার স্কিলস ইভ্যালুয়েশন টেস্ট",
         construction: "কনস্ট্রাকশন স্কিলস",
         agriculture: "আধুনিক এগ্রিকালচার",
         interview: "ইন্টারভিউ প্রস্তুতি",
-        sectors: "ケアーギバー、コンストラクション、アグリカルチャラル ファーム、および日本企業面接の準備。"
+        sectors: "কেয়ারগিভার, কনস্ট্রাকশন, এগ্রিকালচার ফার্ম, এবং জাপানি কোম্পানি ইন্টারভিউ।"
       },
       training: {
         title: "শিক্ষা ও দক্ষতা",
-        text: "আমরা N5, N4/JFT-A2 (বেসিক), N3 শেখাই এবং জব ম্যানারস, টাস্ক প্র্যাকটিস ও প্রয়োজনীয় দক্ষতা প্রদান করি। এই সব আপনাকে পরীক্ষা, ইন্টারভিউ এবং প্রকৃত কাজের জন্য আত্মবিশ্বাস যোগাতে সাহায্য করে।"
+        text: "আমরা N5, N4 / JFT A2, N3 শেখাই এবং জব ম্যানারস, টাস্ক প্র্যাকটিস ও প্রয়োজনীয় দক্ষতা প্রদান করি। এই সব আপনাকে পরীক্ষা, ইন্টারভিউ এবং প্রকৃত কাজের জন্য আত্মবিশ্বাস যোগাতে সাহায্য করে।"
       },
       philosophy: {
         title: "আপনি কখনোই একা নন",
@@ -1437,7 +1437,7 @@ export const translations: any = {
         duration: "3–4ヶ月",
         outcome: "日本での就労準備完了",
         features: [
-          "JFT-Basic / JLPT対策",
+          "JFT A2 / JLPT対策",
           "技能試験対策",
           "日本のビジネスマナー",
           "ビザ申請書類サポート"
@@ -1447,7 +1447,7 @@ export const translations: any = {
         title: "JFT A2",
         subtitle: "日本語能力",
         duration: "3–4ヶ月",
-        outcome: "JFT-Basic認定の準備完了",
+        outcome: "JFT A2認定の準備完了",
         features: [
           "JFT A2試験対策",
           "実践的な日常会話",
@@ -1552,7 +1552,7 @@ export const translations: any = {
         name: "モハンマド・ハサン",
         role: "学生ビザ — 日本語学校",
         location: "現在、大阪、日本",
-        text: "アチーブ・ジャパンの教育の質は他とは比べものになりません。経験豊富な講師陣が日本語学習を楽しく効率的にしてくれます。最初の挑戦でJFT-Basicに合格し、学生ビザもスムーズに取得できました。"
+        text: "アチーブ・ジャパンの教育の質は他とは比べものになりません。経験豊富な講師陣が日本語学習を楽しく効率的にしてくれます。最初の挑戦でJFT A2に合格し、学生ビザもスムーズに取得できました。"
       },
       t4: {
         name: "タスニム・ラーマン",
@@ -1643,7 +1643,7 @@ export const translations: any = {
           ssw_training: "SSWトレーニング",
           ielts_prep: "JFT A2",
           jft_a2: "JFT A2",
-          jft_basic: "JFT-Basic"
+          jft_basic: "JFT A2"
         },
         services: {
           ssw_visa_support: "SSWビザサポート",
@@ -1679,12 +1679,12 @@ export const translations: any = {
         },
         services: {
           title: "私たちの専門サービス",
-          text: "私たちは、あなたの目標を理解するための個別カウンセリングを提供します。キャリアカウンセリング、日本語の準備から、ビザの書類作成、SSWトレーニングまで。"
+          text: "私たちは、あなたの目標を理解するための個別カウンセリングを提供します。キャリアカウンセリング、日本語学習、CV・書類サポート、ビザ手続き支援まで一貫して対応します。"
         },
         ssw: {
           title: "SSW対策",
           text: "アチーブ・ジャパンは、日本での就労を目指す方のために完全なSSW対策を提供しています。SSWクラスは、日本の技能・安全基準に従っています。",
-          caregiver: "介護トレーニング",
+          caregiver: "介護技能評価試験",
           construction: "建設技術",
           agriculture: "現代農業",
           interview: "面接対策",
@@ -1692,7 +1692,7 @@ export const translations: any = {
         },
         training: {
           title: "教育とスキル",
-          text: "N5、N4/JFT-A2(初級)、N3を教え、ビジネスマナーや実技訓練を行います。"
+          text: "N5、N4 / JFT A2、N3を教え、ビジネスマナーや実技訓練を行います。"
         },
         philosophy: {
           title: "独りではありません",
@@ -1843,7 +1843,7 @@ export const translations: any = {
               },
               {
                 title: "指導・メンタリング",
-                body: "日本財団のJFスタンダードに沿った体系的な日本語指導を提供。JFT-BasicおよびJLPT N5/N4試験対策、キャリアパスとビザ書類のメンタリング、個別学習者カウンセリングを行います。"
+                body: "日本財団のJFスタンダードに沿った体系的な日本語指導を提供。JFT A2およびJLPT N5/N4試験対策、キャリアパスとビザ書類のメンタリング、個別学習者カウンセリングを行います。"
               },
               {
                 title: "職歴",
@@ -1851,7 +1851,7 @@ export const translations: any = {
               },
               {
                 title: "資格・研修",
-                body: "日本語ブラッシュアップ研修（2025年）— ダッカ大学現代言語研究所・国際交流基金。JFT-Basic認定（スコア218）。特定技能（SSW）農業技能試験 — 公式認定。JLPT N5認定 — 公式認定、現在N3取得に向けて学習中。"
+                body: "日本語ブラッシュアップ研修（2025年）— ダッカ大学現代言語研究所・国際交流基金。JFT A2認定（スコア218）。特定技能（SSW）農業技能試験 — 公式認定。JLPT N5認定 — 公式認定、現在N3取得に向けて学習中。"
               },
               {
                 title: "学歴・言語",
