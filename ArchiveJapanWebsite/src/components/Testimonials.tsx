@@ -59,7 +59,7 @@ export default function Testimonials() {
       {/* Background Image with Minimal Overlay for Maximum Visibility */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/kawaii/20231025_152352%20copy.jpg"
+          src="/tertimonial/image.png"
           alt="Success Stories Background"
           className="w-full h-full object-cover opacity-100"
           loading="lazy"
