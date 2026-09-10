@@ -39,8 +39,11 @@ type CareerJob = {
   badge: string;
   status: "open" | "closed";
   salary: string;
+  /** Label above salary/highlight value (default: Salary) */
+  metaLabel?: string;
   location: string;
   type: string;
+  tag?: string;
   summary: string;
   image: string;
   imageAlt: string;
@@ -54,6 +57,27 @@ type CareerJob = {
 
 const CAREER_JOBS: CareerJob[] = [
   {
+    id: "april-2027-language-program",
+    title: "April 2027 Japan Language Program",
+    shortTitle: "April 2027 Language Program",
+    badge: "Admission Open",
+    status: "open",
+    salary: "No service charge until COE",
+    metaLabel: "Offer",
+    location: "Kobe · Ibaraki",
+    type: "Student · 2-Year Course",
+    tag: "JLPT N5",
+    summary:
+      "JLPT N5 passed? Start your Japanese Language Program journey in Kobe City or Ibaraki Prefecture — April 2027 intake.",
+    image: "/job/april-2027-japan-language-program-kobe-ibaraki.jpeg",
+    imageAlt: "April 2027 Japan Language Program — Kobe and Ibaraki",
+    href: "/career/april-2027-language-program",
+    qualifications: [],
+    responsibilities: [],
+    whyUs: [],
+    emailSubject: "Interest — April 2027 Japan Language Program",
+  },
+  {
     id: "ssw-aviation-instructor",
     title: "SSW Aviation Instructor",
     shortTitle: "SSW Aviation Instructor",
@@ -62,6 +86,7 @@ const CAREER_JOBS: CareerJob[] = [
     salary: "Attractive / Negotiable",
     location: "Banasree, Dhaka",
     type: "Full-time · Academic",
+    tag: "Academic Team",
     summary:
       "Japanese Language & Aviation Instructor for Achieve Japan’s SSW Aviation Course — online and offline.",
     image: "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png",
@@ -81,6 +106,7 @@ const CAREER_JOBS: CareerJob[] = [
     salary: "Negotiable / Experience অনুযায়ী",
     location: "Banasree, Dhaka",
     type: "Full-time · Academic",
+    tag: "Academic Team",
     summary:
       "Achieve Japan is expanding its academic team and seeking a skilled, responsible, and experienced instructor for Japanese language and skill-test training.",
     image: "/hiring/japanese-teacher-hiring.jpeg",
@@ -511,12 +537,14 @@ function JobCard({
 
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600">
             <span className="bg-[#f8f8fa] px-3 py-1.5">{job.location}</span>
-            <span className="bg-[#f8f8fa] px-3 py-1.5">Academic Team</span>
+            <span className="bg-[#f8f8fa] px-3 py-1.5">
+              {job.tag ?? "Academic Team"}
+            </span>
           </div>
 
           <div className="mt-3">
             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gray-500">
-              Salary
+              {job.metaLabel ?? "Salary"}
             </p>
             <p className="mt-0.5 text-sm font-semibold text-[#1a1a2e]">{job.salary}</p>
           </div>

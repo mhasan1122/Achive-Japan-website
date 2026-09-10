@@ -17,6 +17,7 @@ const routes: { path: string; changeFrequency: MetadataRoute.Sitemap[number]["ch
   { path: "/career-counseling/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/partners/", changeFrequency: "monthly", priority: 0.6 },
   { path: "/career/", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/career/april-2027-language-program/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/career/ssw-aviation-instructor/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/jobopportunity/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/orientation/", changeFrequency: "monthly", priority: 0.5 },

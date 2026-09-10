@@ -525,19 +525,6 @@ function ConstructionLeadRegistrationForm() {
                 >
                   {submitting ? "পাঠানো হচ্ছে..." : "আবেদন সাবমিট করুন"}
                 </button>
-
-                <p className="text-center text-xs leading-relaxed text-gray-500">
-                  Submit করলে আপনার ডেটা Google Form-এ সেভ হবে। প্রয়োজনে{" "}
-                  <a
-                    href={WHATSAPP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-primary hover:underline"
-                  >
-                    WhatsApp
-                  </a>{" "}
-                  করুন।
-                </p>
               </form>
             )}
           </motion.div>

@@ -9,7 +9,6 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { WHATSAPP_URL } from "@/lib/contact";
 import {
-  AVIATION_INSTRUCTOR_FORM_VIEW,
   AVIATION_SKILLS_PASSED_OPTIONS,
   EMPTY_AVIATION_INSTRUCTOR_FORM,
   LANGUAGE_QUALIFICATION_OPTIONS,
@@ -262,28 +261,6 @@ function RegistrationForm() {
                 >
                   {submitting ? "Submitting..." : "Submit Application"}
                 </button>
-
-                <p className="text-center text-xs leading-relaxed text-gray-500">
-                  Submit করলে ডেটা{" "}
-                  <a
-                    href={AVIATION_INSTRUCTOR_FORM_VIEW}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-primary hover:underline"
-                  >
-                    Google Form (SSW Aviation)
-                  </a>
-                  -এ সেভ হবে। প্রয়োজনে{" "}
-                  <a
-                    href={WHATSAPP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-primary hover:underline"
-                  >
-                    WhatsApp
-                  </a>{" "}
-                  করুন।
-                </p>
               </form>
             )}
           </motion.div>
