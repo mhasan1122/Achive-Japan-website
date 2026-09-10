@@ -10,9 +10,9 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { WHATSAPP_URL } from "@/lib/contact";
 import {
   AVIATION_INSTRUCTOR_FORM_VIEW,
+  AVIATION_SKILLS_PASSED_OPTIONS,
   EMPTY_AVIATION_INSTRUCTOR_FORM,
-  INTAKE_OPTIONS,
-  LANGUAGE_LEVEL_OPTIONS,
+  LANGUAGE_QUALIFICATION_OPTIONS,
   submitAviationInstructorForm,
   type AviationInstructorFormValues,
 } from "@/lib/aviation-instructor-lead-form";
@@ -70,8 +70,8 @@ function RegistrationForm() {
     if (
       !formData.name.trim() ||
       !formData.phone.trim() ||
-      !formData.languageLevel ||
-      !formData.intake
+      !formData.languageQualification ||
+      !formData.aviationSkillsPassed
     ) {
       setError("সবগুলো প্রয়োজনীয় ঘর পূরণ করুন।");
       return;
@@ -112,9 +112,9 @@ function RegistrationForm() {
             </p>
             <ul className="mt-8 space-y-4 text-sm text-white/85">
               {[
-                "নাম ও মোবাইল নাম্বার দিন",
-                "Japanese Language Level সিলেক্ট করুন",
-                "পছন্দের Intake জানান",
+                "Full Name ও Phone / WhatsApp নম্বর দিন",
+                "Japanese Language Qualification সিলেক্ট করুন",
+                "SSW Aviation Skills Test Pass করেছেন কিনা জানান",
                 "Submit করলে Achieve Japan টিম যোগাযোগ করবে",
               ].map((item) => (
                 <li key={item} className="flex gap-3">
@@ -167,7 +167,7 @@ function RegistrationForm() {
                     htmlFor="av-name"
                     className="mb-2 block text-sm font-bold text-[#1a1a2e]"
                   >
-                    আপনার নাম <span className="text-primary">*</span>
+                    Full Name (আপনার নাম) <span className="text-primary">*</span>
                   </label>
                   <input
                     id="av-name"
@@ -184,7 +184,8 @@ function RegistrationForm() {
                     htmlFor="av-phone"
                     className="mb-2 block text-sm font-bold text-[#1a1a2e]"
                   >
-                    মোবাইল নাম্বার <span className="text-primary">*</span>
+                    Phone / WhatsApp Number (যোগাযোগের নম্বর){" "}
+                    <span className="text-primary">*</span>
                   </label>
                   <input
                     id="av-phone"
@@ -198,17 +199,17 @@ function RegistrationForm() {
 
                 <fieldset>
                   <legend className="mb-3 text-sm font-bold text-[#1a1a2e]">
-                    আপনার Japanese Language Level কোনটি?{" "}
+                    Japanese Language Qualification (ভাষার দক্ষতা){" "}
                     <span className="text-primary">*</span>
                   </legend>
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {LANGUAGE_LEVEL_OPTIONS.map((option) => {
-                      const active = formData.languageLevel === option;
+                  <div className="grid grid-cols-2 gap-3">
+                    {LANGUAGE_QUALIFICATION_OPTIONS.map((option) => {
+                      const active = formData.languageQualification === option;
                       return (
                         <button
                           key={option}
                           type="button"
-                          onClick={() => onChange("languageLevel", option)}
+                          onClick={() => onChange("languageQualification", option)}
                           className={`border px-4 py-3.5 text-center text-sm font-bold transition ${
                             active
                               ? "border-primary bg-primary text-white shadow-md shadow-primary/25"
@@ -224,17 +225,17 @@ function RegistrationForm() {
 
                 <fieldset>
                   <legend className="mb-3 text-sm font-bold text-[#1a1a2e]">
-                    আপনি কোন Intake-এ জাপানে যেতে চান?{" "}
-                    <span className="text-primary">*</span>
+                    SSW Aviation Skills Test Passed? (এভিয়েশন স্কিলস পাস
+                    করেছেন?) <span className="text-primary">*</span>
                   </legend>
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-                    {INTAKE_OPTIONS.map((option) => {
-                      const active = formData.intake === option;
+                  <div className="grid grid-cols-2 gap-3">
+                    {AVIATION_SKILLS_PASSED_OPTIONS.map((option) => {
+                      const active = formData.aviationSkillsPassed === option;
                       return (
                         <button
                           key={option}
                           type="button"
-                          onClick={() => onChange("intake", option)}
+                          onClick={() => onChange("aviationSkillsPassed", option)}
                           className={`border px-4 py-3.5 text-center text-sm font-bold transition ${
                             active
                               ? "border-primary bg-primary text-white shadow-md shadow-primary/25"
@@ -270,7 +271,7 @@ function RegistrationForm() {
                     rel="noopener noreferrer"
                     className="font-semibold text-primary hover:underline"
                   >
-                    Google Form
+                    Google Form (SSW Aviation)
                   </a>
                   -এ সেভ হবে। প্রয়োজনে{" "}
                   <a

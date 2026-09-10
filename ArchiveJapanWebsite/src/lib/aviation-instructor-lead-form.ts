@@ -1,42 +1,42 @@
-/** Google Form — April 2027 Japan Language Program Lead (SSW Aviation Instructor apply) */
+/** Google Form — SSW Aviation Instructor application */
 export const AVIATION_INSTRUCTOR_FORM_ACTION =
-  "https://docs.google.com/forms/d/e/1FAIpQLSf9H9x1WCjqjXMN-kIYScL9hM6FkdSPxrd2gEWNq-ody9rzUA/formResponse";
+  "https://docs.google.com/forms/d/e/1FAIpQLSe77rffdE5lRUi2rP60yQ-J6BOVAQH5ibfZie3CdkEnXeW_vQ/formResponse";
 
 export const AVIATION_INSTRUCTOR_FORM_VIEW =
-  "https://docs.google.com/forms/d/e/1FAIpQLSf9H9x1WCjqjXMN-kIYScL9hM6FkdSPxrd2gEWNq-ody9rzUA/viewform";
+  "https://docs.google.com/forms/d/e/1FAIpQLSe77rffdE5lRUi2rP60yQ-J6BOVAQH5ibfZie3CdkEnXeW_vQ/viewform";
 
 export const AVIATION_INSTRUCTOR_FORM_FIELDS = {
-  name: "entry.1371573370",
-  phone: "entry.94059100",
-  languageLevel: "entry.450746391",
-  intake: "entry.367698607",
+  name: "entry.1504099436",
+  phone: "entry.1989157511",
+  languageQualification: "entry.943578155",
+  aviationSkillsPassed: "entry.383102947",
 } as const;
 
-export const LANGUAGE_LEVEL_OPTIONS = [
-  "JLPT N5 Passed",
-  "JFT-Basic Passed",
-  "N5 শিখছি",
-  "Japanese শিখছি",
+/** Exact option labels from the Google Form */
+export const LANGUAGE_QUALIFICATION_OPTIONS = [
+  "JLPT N2",
+  "JLPT N3",
+  "LPT N4",
+  "JFT-Basic",
 ] as const;
 
-export const INTAKE_OPTIONS = [
-  "April 2027",
-  "October 2027",
-  "এখনও নিশ্চিত নই।",
+export const AVIATION_SKILLS_PASSED_OPTIONS = [
+  "Yes (হ্যাঁ)",
+  "No (না)",
 ] as const;
 
 export type AviationInstructorFormValues = {
   name: string;
   phone: string;
-  languageLevel: string;
-  intake: string;
+  languageQualification: string;
+  aviationSkillsPassed: string;
 };
 
 export const EMPTY_AVIATION_INSTRUCTOR_FORM: AviationInstructorFormValues = {
   name: "",
   phone: "",
-  languageLevel: "",
-  intake: "",
+  languageQualification: "",
+  aviationSkillsPassed: "",
 };
 
 export function buildAviationInstructorFormPayload(
@@ -45,8 +45,10 @@ export function buildAviationInstructorFormPayload(
   return {
     [AVIATION_INSTRUCTOR_FORM_FIELDS.name]: values.name.trim(),
     [AVIATION_INSTRUCTOR_FORM_FIELDS.phone]: values.phone.trim(),
-    [AVIATION_INSTRUCTOR_FORM_FIELDS.languageLevel]: values.languageLevel,
-    [AVIATION_INSTRUCTOR_FORM_FIELDS.intake]: values.intake,
+    [AVIATION_INSTRUCTOR_FORM_FIELDS.languageQualification]:
+      values.languageQualification,
+    [AVIATION_INSTRUCTOR_FORM_FIELDS.aviationSkillsPassed]:
+      values.aviationSkillsPassed,
   };
 }
 
@@ -63,7 +65,6 @@ export async function submitAviationInstructorForm(
 
   const payload = buildAviationInstructorFormPayload(values);
 
-  // Primary: fetch no-cors (works reliably from localhost / production)
   try {
     const body = new URLSearchParams(payload);
     await fetch(AVIATION_INSTRUCTOR_FORM_ACTION, {
