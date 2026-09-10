@@ -1,6 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -14,10 +15,16 @@ const CAREER_EMAIL = "careeraj17@gmail.com";
 const PHONE_DISPLAY = "01901-850570";
 const PHONE_TEL = "+8801901850570";
 const WHATSAPP_DISPLAY = "01581-401878";
+const OFFICE_ADDRESS =
+  "House 11 (2nd Floor), Block-B, Main Road, Banasree, Rampura, Dhaka";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] as const } },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] as const },
+  },
 };
 
 const stagger = {
@@ -25,304 +32,331 @@ const stagger = {
   show: { transition: { staggerChildren: 0.08 } },
 };
 
-const QUALIFICATIONS = [
-  "JLPT N3 উত্তীর্ণ — ন্যূনতম N4 / JFT A2 Pass",
-  "Japanese Language Teaching-এর পূর্ব অভিজ্ঞতা",
-  "Aviation অথবা Construction Skill Test Pass",
-  "সংশ্লিষ্ট Skill Test-এর জন্য শিক্ষার্থীদের Training দেওয়ার সক্ষমতা",
-  "Professional, Responsible & Punctual",
-  "সপ্তাহে ৬ দিন নিয়মিত ক্লাস নেওয়ার মানসিকতা",
+type CareerJob = {
+  id: string;
+  title: string;
+  shortTitle: string;
+  badge: string;
+  status: "open" | "closed";
+  salary: string;
+  location: string;
+  type: string;
+  summary: string;
+  image: string;
+  imageAlt: string;
+  /** If set, card navigates to this route instead of inline details */
+  href?: string;
+  qualifications: string[];
+  responsibilities: string[];
+  whyUs: string[];
+  emailSubject: string;
+};
+
+const CAREER_JOBS: CareerJob[] = [
+  {
+    id: "ssw-aviation-instructor",
+    title: "SSW Aviation Instructor",
+    shortTitle: "SSW Aviation Instructor",
+    badge: "Urgent Hiring",
+    status: "open",
+    salary: "Attractive / Negotiable",
+    location: "Banasree, Dhaka",
+    type: "Full-time · Academic",
+    summary:
+      "Japanese Language & Aviation Instructor for Achieve Japan’s SSW Aviation Course — online and offline.",
+    image: "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png",
+    imageAlt: "Achieve Japan SSW Aviation Instructor recruitment",
+    href: "/career/ssw-aviation-instructor",
+    qualifications: [],
+    responsibilities: [],
+    whyUs: [],
+    emailSubject: "Application — SSW Aviation Instructor",
+  },
+  {
+    id: "japanese-instructor",
+    title: "Japanese Language & Skill Test Instructor",
+    shortTitle: "Language & Skill Test Instructor",
+    badge: "Closed",
+    status: "closed",
+    salary: "Negotiable / Experience অনুযায়ী",
+    location: "Banasree, Dhaka",
+    type: "Full-time · Academic",
+    summary:
+      "Achieve Japan is expanding its academic team and seeking a skilled, responsible, and experienced instructor for Japanese language and skill-test training.",
+    image: "/hiring/japanese-teacher-hiring.jpeg",
+    imageAlt: "Achieve Japan Japanese Language Teacher recruitment poster",
+    qualifications: [
+      "JLPT N3 উত্তীর্ণ — ন্যূনতম N4 / JFT A2 Pass",
+      "Japanese Language Teaching-এর পূর্ব অভিজ্ঞতা",
+      "Aviation অথবা Construction Skill Test Pass",
+      "সংশ্লিষ্ট Skill Test-এর জন্য শিক্ষার্থীদের Training দেওয়ার সক্ষমতা",
+      "Professional, Responsible & Punctual",
+      "সপ্তাহে ৬ দিন নিয়মিত ক্লাস নেওয়ার মানসিকতা",
+    ],
+    responsibilities: [
+      "Japanese Language Class পরিচালনা",
+      "Aviation / Construction Skill Test Training",
+      "শিক্ষার্থীদের Progress Evaluation",
+      "পরীক্ষার প্রস্তুতি ও প্রয়োজনীয় Guidance",
+      "প্রতিষ্ঠানের Academic Policy অনুসরণ",
+    ],
+    whyUs: [
+      "Professional & Friendly Working Environment",
+      "Experienced Academic Team-এর সঙ্গে কাজের সুযোগ",
+      "Japanese Language & SSW Training Sector-এ Career Growth",
+      "Long-term Career Opportunity",
+    ],
+    emailSubject: "Application — Japanese Language & Skill Test Instructor",
+  },
 ];
 
-const RESPONSIBILITIES = [
-  "Japanese Language Class পরিচালনা",
-  "Aviation / Construction Skill Test Training",
-  "শিক্ষার্থীদের Progress Evaluation",
-  "পরীক্ষার প্রস্তুতি ও প্রয়োজনীয় Guidance",
-  "প্রতিষ্ঠানের Academic Policy অনুসরণ",
-];
+function JobDetail({ job, onBack }: { job: CareerJob; onBack: () => void }) {
+  const mailto = `mailto:${CAREER_EMAIL}?subject=${encodeURIComponent(job.emailSubject)}`;
+  const isClosed = job.status === "closed";
 
-const WHY_US = [
-  "Professional & Friendly Working Environment",
-  "Experienced Academic Team-এর সঙ্গে কাজের সুযোগ",
-  "Japanese Language & SSW Training Sector-এ Career Growth",
-  "Long-term Career Opportunity",
-];
-
-export default function CareerContent() {
   return (
-    <main className="flex-1 min-h-screen bg-white">
-      <Navbar />
+    <motion.article
+      key={`detail-${job.id}`}
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, y: 12 }}
+      transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+      className="space-y-0"
+    >
+      <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
+        <button
+          type="button"
+          onClick={onBack}
+          className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1a1a2e] transition hover:text-primary"
+        >
+          <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
+          </svg>
+          Back to positions
+        </button>
+        <a
+          href={FACEBOOK_POST}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm font-semibold text-gray-500 underline-offset-4 transition hover:text-primary hover:underline"
+        >
+          View on Facebook
+        </a>
+      </div>
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#1a1a2e] pt-32 pb-20 lg:pt-40 lg:pb-28">
-        <div className="absolute inset-0 z-0">
+      {isClosed && (
+        <div className="mb-6 border border-amber-200 bg-amber-50 px-5 py-4 text-sm text-amber-950">
+          <span className="font-bold">This position is closed.</span> We are not accepting
+          applications for this role right now. Please check back for future openings.
+        </div>
+      )}
+
+      {/* Detail hero band */}
+      <div className="relative mb-10 overflow-hidden bg-[#1a1a2e]">
+        <div className="absolute inset-0">
           <Image
-            src="/hiring/japanese-teacher-hiring.jpeg"
+            src={job.image}
             alt=""
             fill
-            className="object-cover object-top opacity-25"
+            className="object-cover object-top opacity-30"
+            sizes="100vw"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1a1a2e]/80 via-[#1a1a2e]/90 to-[#1a1a2e]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a2e] via-[#1a1a2e]/92 to-[#1a1a2e]/70" />
         </div>
+        <div className="relative grid items-end gap-8 px-6 py-10 sm:px-8 lg:grid-cols-[1.2fr_0.8fr] lg:px-10 lg:py-12">
+          <div>
+            <span
+              className={`mb-4 inline-block px-4 py-1.5 text-[11px] font-black uppercase tracking-[0.18em] text-white ${
+                isClosed ? "bg-gray-500" : "bg-primary"
+              }`}
+            >
+              {job.badge}
+            </span>
+            <h2 className="font-['Oswald',sans-serif] text-3xl font-bold uppercase leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+              {job.title}
+            </h2>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/75">
+              {job.summary}
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3 text-sm text-white/85">
+              <span className="border border-white/20 bg-white/5 px-3 py-1.5">
+                {job.location}
+              </span>
+              <span className="border border-white/20 bg-white/5 px-3 py-1.5">
+                {job.type}
+              </span>
+            </div>
+          </div>
+          <div className="border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/55">
+              Salary
+            </p>
+            <p className="mt-2 font-['Oswald',sans-serif] text-2xl font-bold uppercase text-white">
+              {job.salary}
+            </p>
+            <div className="mt-6 flex flex-col gap-3">
+              {isClosed ? (
+                <p className="border border-white/20 bg-white/10 px-5 py-4 text-center text-sm font-bold uppercase tracking-wider text-white/80">
+                  Applications closed
+                </p>
+              ) : (
+                <>
+                  <a
+                    href={mailto}
+                    className="bg-primary px-5 py-3 text-center text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
+                  >
+                    Apply Now — Email CV
+                  </a>
+                  <a
+                    href={WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border border-white/30 bg-white/10 px-5 py-3 text-center text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white/20"
+                  >
+                    WhatsApp CV
+                  </a>
+                </>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial="hidden"
-            animate="show"
-            variants={stagger}
-            className="mx-auto max-w-4xl text-center"
-          >
-            <motion.span
-              variants={fadeUp}
-              className="mb-6 inline-block bg-primary px-5 py-2 text-sm font-black uppercase tracking-[0.2em] text-white"
-            >
-              We Are Hiring!
-            </motion.span>
-            <motion.h1
-              variants={fadeUp}
-              className="mb-6 font-['Oswald',sans-serif] text-4xl font-black uppercase leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl"
-            >
-              Japanese Language &amp; Skill Test Instructor
-            </motion.h1>
-            <motion.p
-              variants={fadeUp}
-              className="mb-4 text-xl font-semibold text-white/95 sm:text-2xl"
-            >
-              Achieve Japan-এ যোগ দিন আমাদের Academic Team-এ!
-            </motion.p>
-            <motion.p
-              variants={fadeUp}
-              className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg"
-            >
-              আপনি কি Japanese Language শেখাতে আগ্রহী? আপনার কি Aviation অথবা Construction
-              Skill Test-এর অভিজ্ঞতা আছে? তাহলে এই সুযোগটি আপনার জন্য!
-            </motion.p>
-            <motion.div
-              variants={fadeUp}
-              className="flex flex-wrap items-center justify-center gap-3"
-            >
-              <a
-                href={`mailto:${CAREER_EMAIL}?subject=Application%20—%20Japanese%20Language%20%26%20Skill%20Test%20Instructor`}
-                className="bg-primary px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
-              >
-                Apply Now — Email CV
+      <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+        <a
+          href={FACEBOOK_POST}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group relative block overflow-hidden border border-gray-100 bg-[#f8f8fa]"
+        >
+          <Image
+            src={job.image}
+            alt={job.imageAlt}
+            width={1200}
+            height={1500}
+            className="h-auto w-full object-contain transition duration-500 group-hover:scale-[1.01]"
+            priority
+          />
+        </a>
+
+        <div>
+          <p className="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-primary">
+            Position
+          </p>
+          <h3 className="mb-5 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary">
+            {job.title}
+          </h3>
+          <p className="mb-6 leading-relaxed text-gray-600">{job.summary}</p>
+          <div className="space-y-3 border-l-4 border-primary bg-[#f8f8fa] py-4 pl-5 pr-4 text-sm text-gray-700">
+            <p>
+              <span className="font-semibold text-secondary">Location:</span> {OFFICE_ADDRESS}
+            </p>
+            <p>
+              <span className="font-semibold text-secondary">Email:</span>{" "}
+              <a href={`mailto:${CAREER_EMAIL}`} className="text-primary hover:underline">
+                {CAREER_EMAIL}
               </a>
+            </p>
+            <p>
+              <span className="font-semibold text-secondary">Phone:</span>{" "}
+              <a href={`tel:${PHONE_TEL}`} className="hover:text-primary">
+                {PHONE_DISPLAY}
+              </a>
+            </p>
+            <p>
+              <span className="font-semibold text-secondary">WhatsApp:</span>{" "}
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-white/30 bg-white/10 px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white/20"
+                className="hover:text-primary"
               >
-                WhatsApp CV
+                {WHATSAPP_DISPLAY}
               </a>
-              <a
-                href={FACEBOOK_POST}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-4 py-3.5 text-sm font-semibold text-white/70 underline-offset-4 transition hover:text-white hover:underline"
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <section className="mt-14 bg-[#f8f8fa] px-5 py-12 sm:px-8 lg:px-10">
+        <h3 className="mb-2 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary">
+          আমরা কাকে খুঁজছি?
+        </h3>
+        <p className="mb-8 text-gray-600">Who we are looking for</p>
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {job.qualifications.map((item) => (
+            <li
+              key={item}
+              className="flex gap-3 border-b border-gray-200/80 bg-white px-5 py-4 text-gray-800"
+            >
+              <span className="mt-0.5 shrink-0 font-bold text-primary">✔</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-14 grid gap-12 lg:grid-cols-2">
+        <div>
+          <h3 className="mb-8 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary">
+            আপনার দায়িত্ব
+          </h3>
+          <ul className="space-y-4">
+            {job.responsibilities.map((item, i) => (
+              <li key={item} className="flex gap-4 text-gray-800">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-primary text-sm font-bold text-white">
+                  {i + 1}
+                </span>
+                <span className="pt-1">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3 className="mb-8 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary">
+            কেন Achieve Japan?
+          </h3>
+          <ul className="space-y-4">
+            {job.whyUs.map((item) => (
+              <li
+                key={item}
+                className="border-l-4 border-primary bg-[#f8f8fa] px-5 py-4 text-gray-800"
               >
-                View on Facebook
-              </a>
-            </motion.div>
-          </motion.div>
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* Poster + Position */}
-      <section className="border-b border-gray-100 bg-white py-16 lg:py-20">
-        <div className="mx-auto grid max-w-7xl items-start gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <motion.a
-            href={FACEBOOK_POST}
-            target="_blank"
-            rel="noopener noreferrer"
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="group relative block overflow-hidden border border-gray-100 bg-gray-50"
-          >
-            <Image
-              src="/hiring/japanese-teacher-hiring.jpeg"
-              alt="Achieve Japan Japanese Language Teacher recruitment poster"
-              width={1200}
-              height={1500}
-              className="h-auto w-full object-contain transition duration-500 group-hover:scale-[1.01]"
-              priority
-            />
-          </motion.a>
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="flex flex-col justify-center lg:pt-4"
-          >
-            <p className="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-primary">
-              Position
-            </p>
-            <h2 className="mb-6 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary sm:text-4xl">
-              Japanese Language &amp; Skill Test Instructor
-            </h2>
-            <p className="mb-2 text-lg text-gray-700">
-              <span className="font-semibold text-secondary">Salary:</span> Negotiable /
-              Experience অনুযায়ী
-            </p>
-            <p className="mb-8 leading-relaxed text-gray-600">
-              Achieve Japan is expanding its academic team and seeking a skilled, responsible,
-              and experienced instructor for Japanese language and skill-test training.
-            </p>
-            <div className="space-y-3 border-l-4 border-primary bg-gray-50 py-4 pl-5 pr-4 text-sm text-gray-700">
-              <p>
-                <span className="font-semibold text-secondary">Location:</span> House 11 (2nd
-                Floor), Block-B, Main Road, Banasree, Rampura, Dhaka
-              </p>
-              <p>
-                <span className="font-semibold text-secondary">Email:</span>{" "}
-                <a
-                  href={`mailto:${CAREER_EMAIL}`}
-                  className="text-primary hover:underline"
-                >
-                  {CAREER_EMAIL}
-                </a>
-              </p>
-              <p>
-                <span className="font-semibold text-secondary">Phone:</span>{" "}
-                <a href={`tel:${PHONE_TEL}`} className="hover:text-primary">
-                  {PHONE_DISPLAY}
-                </a>
-              </p>
-              <p>
-                <span className="font-semibold text-secondary">WhatsApp:</span>{" "}
-                <a
-                  href={WHATSAPP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-primary"
-                >
-                  {WHATSAPP_DISPLAY}
-                </a>
-              </p>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Qualifications */}
-      <section className="bg-[#f8f8fa] py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, margin: "-60px" }}
-            variants={stagger}
-          >
-            <motion.h2
-              variants={fadeUp}
-              className="mb-3 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary sm:text-4xl"
-            >
-              আমরা কাকে খুঁজছি?
-            </motion.h2>
-            <motion.p variants={fadeUp} className="mb-10 max-w-2xl text-gray-600">
-              Who we are looking for
-            </motion.p>
-            <ul className="grid gap-4 sm:grid-cols-2">
-              {QUALIFICATIONS.map((item) => (
-                <motion.li
-                  key={item}
-                  variants={fadeUp}
-                  className="flex gap-3 border-b border-gray-200/80 bg-white px-5 py-4 text-gray-800"
-                >
-                  <span className="mt-0.5 shrink-0 font-bold text-primary" aria-hidden>
-                    ✔
-                  </span>
-                  <span>{item}</span>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Responsibilities + Why */}
-      <section className="py-16 lg:py-20">
-        <div className="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <motion.div
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, margin: "-60px" }}
-            variants={stagger}
-          >
-            <motion.h2
-              variants={fadeUp}
-              className="mb-8 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary"
-            >
-              আপনার দায়িত্ব
-            </motion.h2>
-            <ul className="space-y-4">
-              {RESPONSIBILITIES.map((item, i) => (
-                <motion.li
-                  key={item}
-                  variants={fadeUp}
-                  className="flex gap-4 text-gray-800"
-                >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-primary text-sm font-bold text-white">
-                    {i + 1}
-                  </span>
-                  <span className="pt-1">{item}</span>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, margin: "-60px" }}
-            variants={stagger}
-          >
-            <motion.h2
-              variants={fadeUp}
-              className="mb-8 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-secondary"
-            >
-              কেন Achieve Japan?
-            </motion.h2>
-            <ul className="space-y-4">
-              {WHY_US.map((item) => (
-                <motion.li
-                  key={item}
-                  variants={fadeUp}
-                  className="border-l-4 border-primary bg-gray-50 px-5 py-4 text-gray-800"
-                >
-                  {item}
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Apply CTA */}
-      <section className="bg-secondary py-16 lg:py-20">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="mb-4 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl">
-              Apply Now!
-            </h2>
+      <section className="mt-14 bg-secondary px-6 py-14 text-center sm:px-10">
+        {isClosed ? (
+          <>
+            <h3 className="mb-4 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl">
+              Position Closed
+            </h3>
             <p className="mb-2 text-lg text-white/85">
-              আপনার CV WhatsApp অথবা Email-এ পাঠান।
+              This role is no longer accepting applications.
+            </p>
+            <p className="mb-8 text-white/60">
+              Follow Achieve Japan for future career openings.
+            </p>
+          </>
+        ) : (
+          <>
+            <h3 className="mb-4 font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-white sm:text-4xl">
+              Apply Now!
+            </h3>
+            <p className="mb-2 text-lg text-white/85">
+              Send your CV via WhatsApp or Email.
             </p>
             <p className="mb-8 text-white/60">
               If you have the skills, we have the opportunity. Apply today!
             </p>
             <div className="mb-10 flex flex-wrap items-center justify-center gap-3">
               <a
-                href={`mailto:${CAREER_EMAIL}?subject=Application%20—%20Japanese%20Language%20%26%20Skill%20Test%20Instructor`}
+                href={mailto}
                 className="bg-primary px-8 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
               >
                 {CAREER_EMAIL}
@@ -342,24 +376,305 @@ export default function CareerContent() {
                 Call {PHONE_DISPLAY}
               </a>
             </div>
-            <p className="text-sm leading-relaxed text-white/55">
-              Achieve Japan · House 11 (2nd Floor), Block-B, Main Road, Banasree, Rampura,
-              Dhaka
+          </>
+        )}
+        <p className="text-sm text-white/55">Achieve Japan · {OFFICE_ADDRESS}</p>
+        <p className="mt-4 text-base font-medium text-white/80">
+          Learn Japanese. Build Your Future. Go Global.
+        </p>
+      </section>
+    </motion.article>
+  );
+}
+
+function JobCards({
+  jobs,
+  onSelect,
+}: {
+  jobs: CareerJob[];
+  onSelect: (id: string) => void;
+}) {
+  const openJobs = jobs.filter((job) => job.status === "open");
+  const closedJobs = jobs.filter((job) => job.status === "closed");
+
+  return (
+    <motion.div
+      key="cards"
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, y: -8 }}
+      transition={{ duration: 0.3 }}
+    >
+      <div className="mb-10 max-w-2xl">
+        <p className="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-primary">
+          Careers
+        </p>
+        <h2 className="font-['Oswald',sans-serif] text-3xl font-bold uppercase tracking-tight text-[#1a1a2e] sm:text-4xl">
+          {openJobs.length > 0 ? "Open Positions" : "Current Openings"}
+        </h2>
+        <p className="mt-3 text-base leading-relaxed text-gray-600">
+          {openJobs.length > 0
+            ? "Click a card to view qualifications, responsibilities, and how to apply."
+            : "There are no open positions right now. Closed roles are shown below for reference."}
+        </p>
+      </div>
+
+      {openJobs.length === 0 && closedJobs.length === 0 ? (
+        <div className="border border-gray-200 bg-[#f8f8fa] px-6 py-14 text-center">
+          <p className="font-['Oswald',sans-serif] text-2xl font-bold uppercase tracking-tight text-[#1a1a2e]">
+            No openings at the moment
+          </p>
+          <p className="mt-3 text-sm text-gray-600">
+            Please check back soon for new career opportunities.
+          </p>
+        </div>
+      ) : null}
+
+      {openJobs.length > 0 && (
+        <motion.div
+          initial="hidden"
+          animate="show"
+          variants={stagger}
+          className="flex flex-col gap-4"
+        >
+          {openJobs.map((job) => (
+            <JobCard key={job.id} job={job} onSelect={onSelect} />
+          ))}
+        </motion.div>
+      )}
+
+      {closedJobs.length > 0 && (
+        <div className={openJobs.length > 0 ? "mt-14" : ""}>
+          {openJobs.length > 0 && (
+            <h3 className="mb-6 font-['Oswald',sans-serif] text-xl font-bold uppercase tracking-tight text-gray-500">
+              Closed Positions
+            </h3>
+          )}
+          <motion.div
+            initial="hidden"
+            animate="show"
+            variants={stagger}
+            className="flex flex-col gap-4"
+          >
+            {closedJobs.map((job) => (
+              <JobCard key={job.id} job={job} onSelect={onSelect} />
+            ))}
+          </motion.div>
+        </div>
+      )}
+    </motion.div>
+  );
+}
+
+function JobCard({
+  job,
+  onSelect,
+}: {
+  job: CareerJob;
+  onSelect: (id: string) => void;
+}) {
+  const isClosed = job.status === "closed";
+  const cardClass = `group flex w-full flex-col overflow-hidden border bg-white text-left transition duration-300 sm:flex-row focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
+    isClosed
+      ? "border-gray-200 opacity-90 hover:border-gray-300"
+      : "border-gray-200 hover:border-primary/40 hover:shadow-[0_16px_40px_-28px_rgba(230,0,35,0.35)]"
+  }`;
+
+  const inner = (
+    <>
+      <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-[#f0f0f3] sm:aspect-auto sm:min-h-[160px] sm:w-56 md:w-72 lg:w-80">
+        <Image
+          src={job.image}
+          alt={job.imageAlt}
+          fill
+          className={`object-cover object-center transition duration-700 ${
+            isClosed ? "grayscale-[40%]" : "group-hover:scale-105"
+          }`}
+          sizes="(max-width: 640px) 100vw, 320px"
+          priority={job.status === "open"}
+        />
+        <span
+          className={`absolute left-3 top-3 px-3 py-1 text-[10px] font-black uppercase tracking-[0.16em] text-white ${
+            isClosed ? "bg-gray-500" : "bg-primary"
+          }`}
+        >
+          {job.badge}
+        </span>
+      </div>
+
+      <div className="flex min-w-0 flex-1 flex-col justify-center gap-3 p-5 sm:px-6 sm:py-5 md:flex-row md:items-center md:justify-between md:gap-6">
+        <div className="min-w-0 flex-1">
+          <p className="font-['Oswald',sans-serif] text-xl font-bold uppercase leading-tight tracking-tight text-[#1a1a2e] sm:text-2xl">
+            {job.shortTitle}
+          </p>
+          <p className="mt-1 text-sm text-gray-500">{job.type}</p>
+
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600">
+            <span className="bg-[#f8f8fa] px-3 py-1.5">{job.location}</span>
+            <span className="bg-[#f8f8fa] px-3 py-1.5">Academic Team</span>
+          </div>
+
+          <div className="mt-3">
+            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gray-500">
+              Salary
             </p>
-            <p className="mt-4 text-base font-medium text-white/80">
-              Learn Japanese. Build Your Future. Go Global.
-            </p>
-            <p className="mt-8">
-              <Link
-                href="/"
-                className="text-sm font-semibold uppercase tracking-wider text-white/50 transition hover:text-white"
+            <p className="mt-0.5 text-sm font-semibold text-[#1a1a2e]">{job.salary}</p>
+          </div>
+        </div>
+
+        <div className="flex shrink-0 items-center justify-between gap-4 border-t border-gray-100 pt-4 md:border-t-0 md:pt-0">
+          <span
+            className={`text-sm font-bold uppercase tracking-wider transition ${
+              isClosed
+                ? "text-gray-500"
+                : "text-[#1a1a2e] group-hover:text-primary"
+            }`}
+          >
+            View details
+          </span>
+          <span
+            className={`flex h-10 w-10 items-center justify-center text-white transition ${
+              isClosed ? "bg-gray-400" : "bg-primary group-hover:bg-primary-dark"
+            }`}
+          >
+            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2.5}
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </>
+  );
+
+  if (job.href) {
+    return (
+      <motion.div variants={fadeUp} className="w-full">
+        <Link href={job.href} className={cardClass}>
+          {inner}
+        </Link>
+      </motion.div>
+    );
+  }
+
+  return (
+    <motion.button
+      type="button"
+      variants={fadeUp}
+      onClick={() => onSelect(job.id)}
+      className={cardClass}
+    >
+      {inner}
+    </motion.button>
+  );
+}
+
+export default function CareerContent() {
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const selectedJob = CAREER_JOBS.find((job) => job.id === selectedId) ?? null;
+
+  const openJob = (id: string) => {
+    setSelectedId(id);
+    window.requestAnimationFrame(() => {
+      document.getElementById("career-openings")?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    });
+  };
+
+  return (
+    <main className="flex min-h-screen flex-1 flex-col bg-white">
+      <Navbar />
+
+      {/* Hero — listing only composition */}
+      <section className="relative overflow-hidden bg-[#1a1a2e] pt-32 pb-16 lg:pt-40 lg:pb-24">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/hiring/japanese-teacher-hiring.jpeg"
+            alt=""
+            fill
+            className="object-cover object-top opacity-25"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#1a1a2e]/75 via-[#1a1a2e]/88 to-[#1a1a2e]" />
+        </div>
+
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial="hidden"
+            animate="show"
+            variants={stagger}
+            className="mx-auto max-w-3xl text-center"
+          >
+            <motion.p
+              variants={fadeUp}
+              className="mb-5 font-['Oswald',sans-serif] text-sm font-bold uppercase tracking-[0.35em] text-primary"
+            >
+              Achieve Japan
+            </motion.p>
+            <motion.h1
+              variants={fadeUp}
+              className="mb-5 font-['Oswald',sans-serif] text-4xl font-black uppercase leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl"
+            >
+              We Are Hiring
+            </motion.h1>
+            <motion.p
+              variants={fadeUp}
+              className="mx-auto mb-9 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg"
+            >
+              Browse open positions. Click a card for full details and apply.
+            </motion.p>
+            <motion.div variants={fadeUp}>
+              <a
+                href="#career-openings"
+                className="inline-block bg-primary px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
               >
-                ← Back to Home
-              </Link>
-            </p>
+                View Positions
+              </a>
+            </motion.div>
           </motion.div>
         </div>
       </section>
+
+      <section
+        id="career-openings"
+        className="scroll-mt-28 flex-1 bg-white py-14 lg:py-20"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <AnimatePresence mode="wait">
+            {selectedJob ? (
+              <JobDetail job={selectedJob} onBack={() => setSelectedId(null)} />
+            ) : (
+              <JobCards jobs={CAREER_JOBS} onSelect={openJob} />
+            )}
+          </AnimatePresence>
+        </div>
+      </section>
+
+      {!selectedJob && (
+        <section className="border-t border-gray-100 bg-[#f8f8fa] py-10">
+          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+            <p className="text-sm text-gray-500">
+              জাপানে কাজের সুযোগ দেখতে চাইলে{" "}
+              <Link
+                href="/jobopportunity"
+                className="font-semibold text-primary hover:underline"
+              >
+                Job Opportunity
+              </Link>
+              {" · "}
+              <Link href="/" className="font-semibold text-primary hover:underline">
+                Back to Home
+              </Link>
+            </p>
+          </div>
+        </section>
+      )}
 
       <Footer />
       <WhatsAppButton />

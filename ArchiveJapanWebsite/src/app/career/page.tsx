@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import CareerContent from "./CareerContent";
 
 export const metadata: Metadata = {
-  title: "We Are Hiring — Japanese Language & Skill Test Instructor | Achieve Japan",
+  title: "We Are Hiring — Career Openings | Achieve Japan",
   description:
-    "Achieve Japan is hiring a Japanese Language & Skill Test Instructor in Dhaka. JLPT N3 (min N4 / JFT A2), teaching experience, and Aviation or Construction Skill Test preferred. Apply via WhatsApp or email.",
+    "Achieve Japan career openings. Apply for SSW Aviation Instructor and other academic roles. Click a card for details.",
   openGraph: {
-    title: "We Are Hiring — Japanese Language & Skill Test Instructor | Achieve Japan",
+    title: "We Are Hiring — Career Openings | Achieve Japan",
     description:
-      "Join Achieve Japan's Academic Team. Japanese Language & Skill Test Instructor — Banasree, Rampura, Dhaka.",
-    images: ["/hiring/japanese-teacher-hiring.jpeg"],
+      "Browse open positions at Achieve Japan. SSW Aviation Instructor — urgent hiring.",
+    images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png"],
   },
 };
 

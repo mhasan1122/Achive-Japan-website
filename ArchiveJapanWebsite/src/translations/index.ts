@@ -6,7 +6,8 @@ export const translations: any = {
       ssw: "SSW Visa",
       ssw_dropdown: {
         program: "SSW Program",
-        visa: "Visa Support"
+        visa: "Visa Support",
+        job: "SSW Job Opportunity",
       },
       programs_dropdown: {
         jlpt_prep: "JLPT Preparation",
@@ -660,7 +661,8 @@ export const translations: any = {
       ssw: "এসএসডব্লিউ ভিসা",
       ssw_dropdown: {
         program: "এসএসডব্লিউ প্রোগ্রাম",
-        visa: "ভিসা সাপোর্ট"
+        visa: "ভিসা সাপোর্ট",
+        job: "এসএসডব্লিউ জব অপরচুনিটি",
       },
       programs_dropdown: {
         jlpt_prep: "JLPT প্রস্তুতি",
@@ -1315,7 +1317,8 @@ export const translations: any = {
       ssw: "SSWビザ",
       ssw_dropdown: {
         program: "SSWプログラム",
-        visa: "ビザサポート"
+        visa: "ビザサポート",
+        job: "SSW就職機会",
       },
       programs_dropdown: {
         jlpt_prep: "JLPT対策",

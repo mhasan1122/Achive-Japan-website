@@ -26,8 +26,10 @@ export default function Navbar() {
   const sectionHref = (href: string) =>
     href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
   const isCareerPage = pathname === "/career" || pathname.startsWith("/career/");
+  const isCarrierPage =
+    pathname === "/jobopportunity" || pathname.startsWith("/jobopportunity/");
   const [scrolled, setScrolled] = useState(false);
-  const navSolid = scrolled || isCareerPage;
+  const navSolid = scrolled || isCareerPage || isCarrierPage;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -50,6 +52,7 @@ export default function Navbar() {
       submenu: [
         { name: t("navbar.ssw_dropdown.program"), href: "/ssw-program" },
         { name: t("navbar.ssw_dropdown.visa"), href: "/visa-support" },
+        { name: t("navbar.ssw_dropdown.job"), href: "/jobopportunity" },
       ]
     },
     { name: t("navbar.career_counseling"), href: "/career-counseling" },
@@ -87,6 +90,8 @@ export default function Navbar() {
     if (href === "/career-counseling") return pathname === "/career-counseling";
     if (href === "/visa-support") return pathname === "/visa-support";
     if (href === "/ssw-program") return pathname === "/ssw-program";
+    if (href === "/jobopportunity")
+      return pathname === "/jobopportunity" || pathname.startsWith("/jobopportunity/");
     if (href === "/jlpt-preparation") return pathname === "/jlpt-preparation";
     if (href === "/jlpt-n5") return pathname === "/jlpt-n5";
     if (href === "/partners") return pathname === "/partners";
