@@ -4,11 +4,11 @@ import CareerContent from "./CareerContent";
 export const metadata: Metadata = {
   title: "We Are Hiring — Career Openings | Achieve Japan",
   description:
-    "Achieve Japan career openings. Apply for SSW Aviation Instructor and other academic roles. Click a card for details.",
+    "Register for NIHO Web App Launching & SSW Job Placement in Japan (19 September 2026, Dhaka). Browse Achieve Japan career openings.",
   openGraph: {
     title: "We Are Hiring — Career Openings | Achieve Japan",
     description:
-      "Browse open positions at Achieve Japan. SSW Aviation Instructor — urgent hiring.",
+      "NIHO event registration + open positions at Achieve Japan. SSW job placement and academic roles.",
     images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png"],
   },
 };

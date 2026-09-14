@@ -17,6 +17,11 @@ const PHONE_TEL = "+8801901850570";
 const WHATSAPP_DISPLAY = "01581-401878";
 const OFFICE_ADDRESS =
   "House 11 (2nd Floor), Block-B, Main Road, Banasree, Rampura, Dhaka";
+const NIHO_EVENT_TIME = "10:00 AM – 12:00 PM";
+const NIHO_EVENT_VENUE_NAME = "Achieve Japan Office";
+const NIHO_EVENT_VENUE_ADDRESS = "House # 11 Banasree Main Rd, Dhaka 1219";
+const NIHO_EVENT_HREF = "/career/niho-event";
+const NIHO_POSTER = "/event/niho_poster_full_exact_qr.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -413,6 +418,74 @@ function JobDetail({ job, onBack }: { job: CareerJob; onBack: () => void }) {
   );
 }
 
+function NihoEventCard() {
+  return (
+    <motion.div variants={fadeUp} className="w-full">
+      <Link
+        href={NIHO_EVENT_HREF}
+        className="group flex w-full flex-col overflow-hidden border border-primary/30 bg-white text-left transition duration-300 hover:border-primary/60 hover:shadow-[0_16px_40px_-28px_rgba(230,0,35,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 sm:flex-row"
+      >
+      <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-[#f0f0f3] sm:aspect-auto sm:min-h-[160px] sm:w-56 md:w-72 lg:w-80">
+        <Image
+          src={NIHO_POSTER}
+          alt="Niho Web App Launching & SSW Job Placement event poster"
+          fill
+          className="object-cover object-top transition duration-700 group-hover:scale-105"
+          sizes="(max-width: 640px) 100vw, 320px"
+          priority
+        />
+        <span className="absolute left-3 top-3 bg-primary px-3 py-1 text-[10px] font-black uppercase tracking-[0.16em] text-white">
+          Event · 19 Sep
+        </span>
+      </div>
+
+      <div className="flex min-w-0 flex-1 flex-col justify-center gap-3 p-5 sm:px-6 sm:py-5 md:flex-row md:items-center md:justify-between md:gap-6">
+        <div className="min-w-0 flex-1">
+          <p className="font-['Oswald',sans-serif] text-xl font-bold uppercase leading-tight tracking-tight text-[#1a1a2e] sm:text-2xl">
+            Niho Web App &amp; SSW Placement
+          </p>
+          <p className="mt-1 text-sm text-gray-500">
+            Event · Registration Open · Limited Seats
+          </p>
+
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600">
+            <span className="bg-[#f8f8fa] px-3 py-1.5">19 September 2026</span>
+            <span className="bg-[#f8f8fa] px-3 py-1.5">{NIHO_EVENT_TIME}</span>
+            <span className="bg-[#f8f8fa] px-3 py-1.5">Dhaka</span>
+          </div>
+
+          <div className="mt-3">
+            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gray-500">
+              Venue
+            </p>
+            <p className="mt-0.5 text-sm font-semibold text-[#1a1a2e]">
+              {NIHO_EVENT_VENUE_NAME}
+            </p>
+            <p className="mt-0.5 text-sm text-gray-600">{NIHO_EVENT_VENUE_ADDRESS}</p>
+          </div>
+        </div>
+
+        <div className="flex shrink-0 items-center justify-between gap-4 border-t border-gray-100 pt-4 md:border-t-0 md:pt-0">
+          <span className="text-sm font-bold uppercase tracking-wider text-[#1a1a2e] transition group-hover:text-primary">
+            View event
+          </span>
+          <span className="flex h-10 w-10 items-center justify-center bg-primary text-white transition group-hover:bg-primary-dark">
+            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2.5}
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </span>
+        </div>
+      </div>
+      </Link>
+    </motion.div>
+  );
+}
+
 function JobCards({
   jobs,
   onSelect,
@@ -439,11 +512,18 @@ function JobCards({
           {openJobs.length > 0 ? "Open Positions" : "Current Openings"}
         </h2>
         <p className="mt-3 text-base leading-relaxed text-gray-600">
-          {openJobs.length > 0
-            ? "Click a card to view qualifications, responsibilities, and how to apply."
-            : "There are no open positions right now. Closed roles are shown below for reference."}
+          Click a card for event registration or job details.
         </p>
       </div>
+
+      <motion.div
+        initial="hidden"
+        animate="show"
+        variants={stagger}
+        className="mb-4 flex flex-col gap-4"
+      >
+        <NihoEventCard />
+      </motion.div>
 
       {openJobs.length === 0 && closedJobs.length === 0 ? (
         <div className="border border-gray-200 bg-[#f8f8fa] px-6 py-14 text-center">
@@ -470,7 +550,7 @@ function JobCards({
       )}
 
       {closedJobs.length > 0 && (
-        <div className={openJobs.length > 0 ? "mt-14" : ""}>
+        <div className={openJobs.length > 0 ? "mt-14" : "mt-4"}>
           {openJobs.length > 0 && (
             <h3 className="mb-6 font-['Oswald',sans-serif] text-xl font-bold uppercase tracking-tight text-gray-500">
               Closed Positions
@@ -655,12 +735,22 @@ export default function CareerContent() {
               variants={fadeUp}
               className="mx-auto mb-9 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg"
             >
-              Browse open positions. Click a card for full details and apply.
+              Browse open positions — and register for the NIHO launch &amp; SSW
+              placement event on 19 September.
             </motion.p>
-            <motion.div variants={fadeUp}>
+            <motion.div
+              variants={fadeUp}
+              className="flex flex-wrap items-center justify-center gap-3"
+            >
+              <Link
+                href={NIHO_EVENT_HREF}
+                className="inline-block bg-primary px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
+              >
+                Register for Event
+              </Link>
               <a
                 href="#career-openings"
-                className="inline-block bg-primary px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
+                className="inline-block border border-white/30 bg-white/10 px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white/20"
               >
                 View Positions
               </a>
