@@ -24,6 +24,7 @@ export const translations: any = {
       candidates: "For Candidates",
       candidates_dropdown: {
         study: "Why Study in Japan?",
+        student_visa: "Student Visa",
         work: "Why Job in Japan?"
       },
       recruiters: "For Recruiters",
@@ -679,6 +680,7 @@ export const translations: any = {
       candidates: "প্রার্থী",
       candidates_dropdown: {
         study: "কেন জাপানে পড়াশোনা?",
+        student_visa: "স্টুডেন্ট ভিসা",
         work: "কেন জাপানে চাকরি?"
       },
       recruiters: "নিয়োগকারী",
@@ -1335,6 +1337,7 @@ export const translations: any = {
       candidates: "候補者向け",
       candidates_dropdown: {
         study: "なぜ日本で学ぶのか？",
+        student_visa: "学生ビザ",
         work: "なぜ日本で働くのか？"
       },
       recruiters: "企業向け",

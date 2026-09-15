@@ -61,6 +61,7 @@ export default function Navbar() {
       href: "/why-japan",
       submenu: [
         { name: t("navbar.candidates_dropdown.study"), href: "/study-in-japan" },
+        { name: t("navbar.candidates_dropdown.student_visa"), href: "/student-visa" },
         { name: t("navbar.candidates_dropdown.work"), href: "/work-in-japan" },
       ],
     },
@@ -97,6 +98,7 @@ export default function Navbar() {
     if (href === "/partners") return pathname === "/partners";
     if (href === "/why-japan") return pathname === "/why-japan";
     if (href === "/study-in-japan") return pathname === "/study-in-japan";
+    if (href === "/student-visa") return pathname === "/student-visa";
     if (href === "/work-in-japan") return pathname === "/work-in-japan";
     if (href === "/career") return pathname === "/career" || pathname.startsWith("/career/");
     return false;

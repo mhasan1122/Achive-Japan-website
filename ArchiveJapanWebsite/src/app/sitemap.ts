@@ -9,6 +9,7 @@ const routes: { path: string; changeFrequency: MetadataRoute.Sitemap[number]["ch
   { path: "/why-choose-achieve-japan/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/why-japan/", changeFrequency: "monthly", priority: 0.8 },
   { path: "/study-in-japan/", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/student-visa/", changeFrequency: "monthly", priority: 0.9 },
   { path: "/work-in-japan/", changeFrequency: "monthly", priority: 0.9 },
   { path: "/ssw-program/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/visa-support/", changeFrequency: "monthly", priority: 0.8 },
