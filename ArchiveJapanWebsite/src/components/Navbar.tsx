@@ -28,8 +28,9 @@ export default function Navbar() {
   const isCareerPage = pathname === "/career" || pathname.startsWith("/career/");
   const isCarrierPage =
     pathname === "/jobopportunity" || pathname.startsWith("/jobopportunity/");
+  const isGalleryPage = pathname === "/gallery" || pathname.startsWith("/gallery/");
   const [scrolled, setScrolled] = useState(false);
-  const navSolid = scrolled || isCareerPage || isCarrierPage;
+  const navSolid = scrolled || isCareerPage || isCarrierPage || isGalleryPage;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
@@ -67,6 +68,7 @@ export default function Navbar() {
     },
     { name: t("navbar.recruiters"), href: "/partners" },
     { name: t("navbar.about"), href: "/about" },
+    { name: t("navbar.gallery"), href: "/gallery" },
   ];
 
   const [hash, setHash] = useState("");
@@ -88,6 +90,7 @@ export default function Navbar() {
       return hash === href;
     }
     if (href === "/about") return pathname === "/about";
+    if (href === "/gallery") return pathname === "/gallery" || pathname.startsWith("/gallery/");
     if (href === "/career-counseling") return pathname === "/career-counseling";
     if (href === "/visa-support") return pathname === "/visa-support";
     if (href === "/ssw-program") return pathname === "/ssw-program";

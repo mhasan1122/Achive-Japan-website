@@ -5,6 +5,7 @@ import Programs from "@/components/Programs";
 import HowItWorks from "@/components/HowItWorks";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Teachers from "@/components/Teachers";
+import GalleryPreview from "@/components/GalleryPreview";
 import Testimonials from "@/components/Testimonials";
 import SeoContent from "@/components/SeoContent";
 import JsonLd from "@/components/JsonLd";
@@ -26,6 +27,7 @@ export default function Home() {
       <HowItWorks />
       <WhyChooseUs />
       <Teachers />
+      <GalleryPreview />
       <Testimonials />
       <SeoContent />
       <CTABanner />

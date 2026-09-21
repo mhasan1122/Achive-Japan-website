@@ -880,18 +880,19 @@ export default function StudentVisaPage() {
       {/* Why Choose Achieve Japan */}
       <section className="relative overflow-hidden bg-[#0f0f14]">
         <div className="grid lg:grid-cols-12 min-h-[min(90vh,720px)]">
-          {/* Content panel */}
           <motion.div
             initial={{ opacity: 0, x: -28 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 lg:col-span-5 flex flex-col justify-center px-6 sm:px-10 lg:px-12 xl:px-16 py-16 lg:py-20"
+            className="relative z-20 lg:col-span-5 flex flex-col justify-center px-6 sm:px-10 lg:px-12 xl:px-16 py-16 lg:py-20 bg-[#0f0f14]"
           >
-            <div className="absolute inset-0 bg-gradient-to-br from-[#16161f] via-[#121218] to-[#0f0f14]" />
+            <div className="absolute inset-y-0 right-0 w-1/2 pointer-events-none bg-gradient-to-l from-[#c4783a]/18 to-transparent hidden lg:block" />
             <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-[#E60023] via-[#E60023]/60 to-transparent" />
+            {/* Soft bridge into photo */}
+            <div className="hidden lg:block absolute inset-y-0 -right-20 w-20 bg-gradient-to-r from-[#0f0f14]/80 via-[#d4a05a]/40 to-transparent pointer-events-none z-10" />
 
-            <div className="relative max-w-md">
+            <div className="relative z-10 max-w-md">
               <p className="text-[11px] sm:text-xs font-semibold tracking-[0.35em] uppercase text-[#E60023] mb-6">
                 Why Choose Us
               </p>
@@ -936,13 +937,12 @@ export default function StudentVisaPage() {
             </div>
           </motion.div>
 
-          {/* Photo — full, unmuddied */}
           <motion.div
             initial={{ opacity: 0, scale: 1.04 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            className="relative lg:col-span-7 min-h-[320px] sm:min-h-[420px] lg:min-h-full"
+            className="relative z-10 lg:col-span-7 min-h-[320px] sm:min-h-[420px] lg:min-h-full"
           >
             <Image
               src="/achieveapan.png"
@@ -952,9 +952,9 @@ export default function StudentVisaPage() {
               className="object-cover object-[center_40%]"
               priority={false}
             />
-            {/* Soft edge blend into text panel on desktop */}
-            <div className="hidden lg:block absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#0f0f14] to-transparent pointer-events-none" />
-            <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-black/35 to-transparent pointer-events-none lg:hidden" />
+            {/* Soft golden edge — matches reception light */}
+            <div className="hidden lg:block absolute inset-y-0 left-0 w-28 pointer-events-none bg-gradient-to-r from-[#0f0f14]/70 via-[#c4783a]/35 to-transparent" />
+            <div className="hidden lg:block absolute inset-y-[20%] left-0 w-20 h-[60%] pointer-events-none blur-2xl bg-[#e8a85a]/30" />
           </motion.div>
         </div>
       </section>
