@@ -110,8 +110,8 @@ export default function StudentVisaPage() {
       <section className="relative min-h-[70vh] flex items-end overflow-hidden bg-[#1a1a2e]">
         <div className="absolute inset-0">
           <Image
-            src="/visa/2150455559.jpg"
-            alt="Japan student visa documents and travel preparation"
+            src="/visaa.png"
+            alt="Consultant handing Japanese passport and Japan Visa document to a client"
             fill
             priority
             sizes="100vw"
@@ -238,8 +238,8 @@ export default function StudentVisaPage() {
               </div>
               <div className="mt-6 relative aspect-[16/9] overflow-hidden">
                 <Image
-                  src="/visa/791.jpg"
-                  alt="Japan student visa application support"
+                  src="/ChatGPT Image Sep 19, 2026 at 02_56_36 PM.png"
+                  alt="Students studying in Japan with Mount Fuji and cherry blossoms"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -343,7 +343,7 @@ export default function StudentVisaPage() {
               className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/careers/front-view-man-woman-discussing-table.jpg"
+                src="/ChatGPT Image Sep 21, 2026 at 11_33_52 AM.png"
                 alt="Personalized student counseling at Achieve Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -668,8 +668,8 @@ export default function StudentVisaPage() {
               className="relative order-2 lg:order-1 aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/visa/791.jpg"
-                alt="Japan student visa processing support"
+                src="/sssss.png"
+                alt="Student with Japan passport ready for university in Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
