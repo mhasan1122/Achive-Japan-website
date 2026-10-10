@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import AviationInstructorContent from "./AviationInstructorContent";
 
 export const metadata: Metadata = {
-  title: "SSW Aviation Instructor — Urgent Hiring | Achieve Japan",
+  title: "SSW Aviation Instructor — Position Closed | Achieve Japan",
   description:
-    "Achieve Japan is hiring an SSW Aviation Instructor. SSW Aviation Skills Test required. JLPT N4/N3/N2 or JFT-Basic preferred. Apply via registration form.",
+    "The SSW Aviation Instructor position at Achieve Japan is currently closed. Browse other career openings.",
   openGraph: {
-    title: "SSW Aviation Instructor — Urgent Hiring | Achieve Japan",
+    title: "SSW Aviation Instructor — Position Closed | Achieve Japan",
     description:
-      "Join Achieve Japan as SSW Aviation Instructor. Attractive salary, professional teaching environment.",
+      "This role is no longer accepting applications. See other openings at Achieve Japan.",
     images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png"],
   },
 };

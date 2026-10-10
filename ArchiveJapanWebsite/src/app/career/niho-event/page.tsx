@@ -4,11 +4,11 @@ import NihoEventContent from "./NihoEventContent";
 export const metadata: Metadata = {
   title: "NIHO Web App Launch & SSW Job Placement | Achieve Japan",
   description:
-    "Register for NIHO Web App Launching & SSW Job Placement in Japan — 19 September 2026, Dhaka. Limited seats.",
+    "NIHO Web App — digital platform for Japanese language, SSW visa guidance, and job placement. Register at ni-ho.com.",
   openGraph: {
     title: "NIHO Web App Launch & SSW Job Placement | Achieve Japan",
     description:
-      "Your Japan Dream Starts Here. Event on 19 September 2026 at House # 11 Banasree Main Rd, Dhaka 1219.",
+      "Your Japan Dream Starts Here. Register through the NIHO Web App at ni-ho.com.",
     images: ["/event/niho_poster_full_exact_qr.png"],
   },
 };

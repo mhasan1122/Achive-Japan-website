@@ -45,6 +45,14 @@ export default function Navbar() {
       submenu: [
         { name: t("navbar.programs_dropdown.jlpt_prep"), href: "/jlpt-preparation" },
         { name: t("navbar.programs_dropdown.jlpt_n5"), href: "/jlpt-n5" },
+        {
+          name: t("navbar.programs_dropdown.niho"),
+          href: "/career/niho-event#niho-web-app",
+        },
+        {
+          name: t("navbar.programs_dropdown.kawaii"),
+          href: "/career/pre-departure",
+        },
       ],
     },
     { 
@@ -98,6 +106,10 @@ export default function Navbar() {
       return pathname === "/jobopportunity" || pathname.startsWith("/jobopportunity/");
     if (href === "/jlpt-preparation") return pathname === "/jlpt-preparation";
     if (href === "/jlpt-n5") return pathname === "/jlpt-n5";
+    if (href.startsWith("/career/niho-event"))
+      return pathname === "/career/niho-event" || pathname.startsWith("/career/niho-event/");
+    if (href.startsWith("/career/pre-departure"))
+      return pathname === "/career/pre-departure" || pathname.startsWith("/career/pre-departure/");
     if (href === "/partners") return pathname === "/partners";
     if (href === "/why-japan") return pathname === "/why-japan";
     if (href === "/study-in-japan") return pathname === "/study-in-japan";

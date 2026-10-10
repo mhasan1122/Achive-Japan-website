@@ -62,6 +62,27 @@ type CareerJob = {
 
 const CAREER_JOBS: CareerJob[] = [
   {
+    id: "ssw-caregiver-female",
+    title: "SSW Caregiver — Female Candidates",
+    shortTitle: "SSW Caregiver (Female)",
+    badge: "50% Scholarship",
+    status: "open",
+    salary: "50% Scholarship · Limited Time",
+    metaLabel: "Offer",
+    location: "Japan · Caregiver",
+    type: "SSW · Female Candidates",
+    tag: "Caregiver Course",
+    summary:
+      "Female প্রার্থীদের জন্য SSW Caregiver Japanese Language Course-এ ৫০% Scholarship — জাপানে Caregiver ক্যারিয়ার গড়ার বিশেষ সুযোগ।",
+    image: "/job/ssw-caregiver-female-scholarship.png",
+    imageAlt: "Achieve Japan SSW Caregiver 50% scholarship for female candidates",
+    href: "/career/ssw-caregiver-female#registration",
+    qualifications: [],
+    responsibilities: [],
+    whyUs: [],
+    emailSubject: "Interest — SSW Caregiver Female Scholarship",
+  },
+  {
     id: "april-2027-language-program",
     title: "April 2027 Japan Language Program",
     shortTitle: "April 2027 Language Program",
@@ -86,8 +107,8 @@ const CAREER_JOBS: CareerJob[] = [
     id: "ssw-aviation-instructor",
     title: "SSW Aviation Instructor",
     shortTitle: "SSW Aviation Instructor",
-    badge: "Urgent Hiring",
-    status: "open",
+    badge: "Closed",
+    status: "closed",
     salary: "Attractive / Negotiable",
     location: "Banasree, Dhaka",
     type: "Full-time · Academic",
@@ -445,7 +466,7 @@ function NihoEventCard() {
             Niho Web App &amp; SSW Placement
           </p>
           <p className="mt-1 text-sm text-gray-500">
-            Event · Registration Open · Limited Seats
+            Event · Limited Seats
           </p>
 
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600">
@@ -495,6 +516,8 @@ function JobCards({
 }) {
   const openJobs = jobs.filter((job) => job.status === "open");
   const closedJobs = jobs.filter((job) => job.status === "closed");
+  const featuredJob = openJobs.find((job) => job.id === "ssw-caregiver-female");
+  const restOpenJobs = openJobs.filter((job) => job.id !== "ssw-caregiver-female");
 
   return (
     <motion.div
@@ -512,18 +535,9 @@ function JobCards({
           {openJobs.length > 0 ? "Open Positions" : "Current Openings"}
         </h2>
         <p className="mt-3 text-base leading-relaxed text-gray-600">
-          Click a card for event registration or job details.
+          Click a card for NIHO Web App or job details.
         </p>
       </div>
-
-      <motion.div
-        initial="hidden"
-        animate="show"
-        variants={stagger}
-        className="mb-4 flex flex-col gap-4"
-      >
-        <NihoEventCard />
-      </motion.div>
 
       {openJobs.length === 0 && closedJobs.length === 0 ? (
         <div className="border border-gray-200 bg-[#f8f8fa] px-6 py-14 text-center">
@@ -536,18 +550,20 @@ function JobCards({
         </div>
       ) : null}
 
-      {openJobs.length > 0 && (
-        <motion.div
-          initial="hidden"
-          animate="show"
-          variants={stagger}
-          className="flex flex-col gap-4"
-        >
-          {openJobs.map((job) => (
-            <JobCard key={job.id} job={job} onSelect={onSelect} />
-          ))}
-        </motion.div>
-      )}
+      <motion.div
+        initial="hidden"
+        animate="show"
+        variants={stagger}
+        className="flex flex-col gap-4"
+      >
+        {featuredJob ? (
+          <JobCard job={featuredJob} onSelect={onSelect} />
+        ) : null}
+        <NihoEventCard />
+        {restOpenJobs.map((job) => (
+          <JobCard key={job.id} job={job} onSelect={onSelect} />
+        ))}
+      </motion.div>
 
       {closedJobs.length > 0 && (
         <div className={openJobs.length > 0 ? "mt-14" : "mt-4"}>
@@ -735,8 +751,8 @@ export default function CareerContent() {
               variants={fadeUp}
               className="mx-auto mb-9 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg"
             >
-              Browse open positions — and register for the NIHO launch &amp; SSW
-              placement event on 19 September.
+              Browse open positions — and explore the NIHO Web App for Japan
+              study and SSW placement.
             </motion.p>
             <motion.div
               variants={fadeUp}
@@ -746,7 +762,7 @@ export default function CareerContent() {
                 href={NIHO_EVENT_HREF}
                 className="inline-block bg-primary px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-primary-dark"
               >
-                Register for Event
+                NIHO Web App
               </Link>
               <a
                 href="#career-openings"

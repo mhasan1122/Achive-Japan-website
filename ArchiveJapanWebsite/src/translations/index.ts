@@ -11,7 +11,9 @@ export const translations: any = {
       },
       programs_dropdown: {
         jlpt_prep: "JLPT Preparation",
-        jlpt_n5: "JLPT N5 Course"
+        jlpt_n5: "JLPT N5 Course",
+        niho: "NIHO Web App",
+        kawaii: "Pre-Departure Package",
       },
       career_counseling: "Career Counseling",
       stories: "Success Stories",
@@ -668,7 +670,9 @@ export const translations: any = {
       },
       programs_dropdown: {
         jlpt_prep: "JLPT প্রস্তুতি",
-        jlpt_n5: "JLPT N5 কোর্স"
+        jlpt_n5: "JLPT N5 কোর্স",
+        niho: "NIHO Web App",
+        kawaii: "প্রি-ডিপার্চার প্যাকেজ",
       },
       career_counseling: "ক্যারিয়ার গাইড",
       stories: "সাফল্যের গল্প",
@@ -1326,7 +1330,9 @@ export const translations: any = {
       },
       programs_dropdown: {
         jlpt_prep: "JLPT対策",
-        jlpt_n5: "JLPT N5コース"
+        jlpt_n5: "JLPT N5コース",
+        niho: "NIHO Web App",
+        kawaii: "渡航前パッケージ",
       },
       career_counseling: "キャリア相談",
       stories: "成功事例",
