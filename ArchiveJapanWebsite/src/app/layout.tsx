@@ -5,6 +5,7 @@ import PromoModal from "@/components/PromoModal";
 import JsonLd from "@/components/JsonLd";
 import { getSiteSchemas } from "@/lib/schema/siteSchemas";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import MetaPixel from "@/components/MetaPixel";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -72,6 +73,7 @@ export default function RootLayout({
           <PromoModal />
         </LanguageProvider>
         <GoogleAnalytics />
+        <MetaPixel />
       </body>
     </html>
   );

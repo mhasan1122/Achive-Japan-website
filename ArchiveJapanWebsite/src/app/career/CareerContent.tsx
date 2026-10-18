@@ -62,6 +62,27 @@ type CareerJob = {
 
 const CAREER_JOBS: CareerJob[] = [
   {
+    id: "free-japanese-course",
+    title: "Free Japanese Course — Women Scholarship",
+    shortTitle: "Free Japanese Course",
+    badge: "Women Scholarship",
+    status: "open",
+    salary: "Scholarship · SSW Caregiver Pathway",
+    metaLabel: "Offer",
+    location: "Japan · Caregiver Prep",
+    type: "Female Candidates",
+    tag: "Japanese Language",
+    summary:
+      "মেয়েদের জন্য বিশেষ Japanese Language Scholarship — SSW Caregiver Visa Pathway প্রস্তুতি আজই শুরু করুন।",
+    image: "/job/free-japanese-course-scholarship.png",
+    imageAlt: "Japanese Language Scholarship for women — SSW Caregiver Visa Pathway",
+    href: "/career/free-japanese-course",
+    qualifications: [],
+    responsibilities: [],
+    whyUs: [],
+    emailSubject: "Interest — Free Japanese Course Scholarship",
+  },
+  {
     id: "ssw-caregiver-female",
     title: "SSW Caregiver — Female Candidates",
     shortTitle: "SSW Caregiver (Female)",
@@ -516,8 +537,8 @@ function JobCards({
 }) {
   const openJobs = jobs.filter((job) => job.status === "open");
   const closedJobs = jobs.filter((job) => job.status === "closed");
-  const featuredJob = openJobs.find((job) => job.id === "ssw-caregiver-female");
-  const restOpenJobs = openJobs.filter((job) => job.id !== "ssw-caregiver-female");
+  const featuredJob = openJobs.find((job) => job.id === "free-japanese-course");
+  const restOpenJobs = openJobs.filter((job) => job.id !== "free-japanese-course");
 
   return (
     <motion.div
