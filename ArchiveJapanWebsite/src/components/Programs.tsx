@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Programs() {
@@ -13,6 +14,7 @@ export default function Programs() {
       icon: "🗾",
       color: "from-rose-500 to-primary",
       popular: false,
+      href: "/jlpt-preparation",
     },
     {
       ...(t("programs.p2") as any),
@@ -20,6 +22,7 @@ export default function Programs() {
       icon: "🎌",
       color: "from-primary to-primary-dark",
       popular: true,
+      href: "/jlpt-preparation",
     },
     {
       ...(t("programs.p3") as any),
@@ -27,6 +30,7 @@ export default function Programs() {
       icon: "⛩️",
       color: "from-primary-dark to-red-900",
       popular: false,
+      href: "/ssw-program",
     },
     {
       title: t("programs.p4.title"),
@@ -38,6 +42,7 @@ export default function Programs() {
       color: "from-gray-700 to-gray-900",
       key: "p4",
       popular: false,
+      href: "/jft-course-in-bangladesh",
     },
   ];
 
@@ -159,18 +164,18 @@ export default function Programs() {
                 </ul>
 
                 {/* CTA */}
-                <motion.a
-                  href="#contact"
-                  className={`mt-6 w-full inline-flex items-center justify-center py-3 font-semibold text-sm transition-all duration-300 ${
-                    program.popular
-                      ? "bg-gradient-to-r from-primary to-primary-dark text-white shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30"
-                      : "bg-gray-100 text-gray-900 hover:bg-primary hover:text-white"
-                  }`}
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  {t("programs.enroll")}
-                </motion.a>
+                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
+                  <Link
+                    href={program.href ?? "#contact"}
+                    className={`mt-6 w-full inline-flex items-center justify-center py-3 font-semibold text-sm transition-all duration-300 ${
+                      program.popular
+                        ? "bg-gradient-to-r from-primary to-primary-dark text-white shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30"
+                        : "bg-gray-100 text-gray-900 hover:bg-primary hover:text-white"
+                    }`}
+                  >
+                    {t("programs.enroll")}
+                  </Link>
+                </motion.div>
               </div>
             </motion.div>
           ))}

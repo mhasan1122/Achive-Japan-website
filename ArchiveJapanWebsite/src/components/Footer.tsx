@@ -15,7 +15,7 @@ export default function Footer() {
         { id: "jlpt_n5_n4", label: t("footer.links.programs.jlpt_n5_n4"), href: "#programs" },
         { id: "jlpt_n3_n2", label: t("footer.links.programs.jlpt_n3_n2"), href: "#programs" },
         { id: "ssw_training", label: t("footer.links.programs.ssw_training"), href: "#programs" },
-        { id: "jft_a2", label: t("footer.links.programs.jft_a2"), href: "#programs" },
+        { id: "jft_a2", label: t("footer.links.programs.jft_a2"), href: "/jft-course-in-bangladesh" },
       ],
     },
     {

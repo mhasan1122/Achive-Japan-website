@@ -46,6 +46,10 @@ export default function Navbar() {
         { name: t("navbar.programs_dropdown.jlpt_prep"), href: "/jlpt-preparation" },
         { name: t("navbar.programs_dropdown.jlpt_n5"), href: "/jlpt-n5" },
         {
+          name: t("navbar.programs_dropdown.jft_course"),
+          href: "/jft-course-in-bangladesh",
+        },
+        {
           name: t("navbar.programs_dropdown.niho"),
           href: "/career/niho-event#niho-web-app",
         },
@@ -106,6 +110,11 @@ export default function Navbar() {
       return pathname === "/jobopportunity" || pathname.startsWith("/jobopportunity/");
     if (href === "/jlpt-preparation") return pathname === "/jlpt-preparation";
     if (href === "/jlpt-n5") return pathname === "/jlpt-n5";
+    if (href === "/jft-course-in-bangladesh")
+      return (
+        pathname === "/jft-course-in-bangladesh" ||
+        pathname.startsWith("/jft-course-in-bangladesh/")
+      );
     if (href.startsWith("/career/niho-event"))
       return pathname === "/career/niho-event" || pathname.startsWith("/career/niho-event/");
     if (href.startsWith("/career/pre-departure"))

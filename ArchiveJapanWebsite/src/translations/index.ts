@@ -12,6 +12,7 @@ export const translations: any = {
       programs_dropdown: {
         jlpt_prep: "JLPT Preparation",
         jlpt_n5: "JLPT N5 Course",
+        jft_course: "JFT Course in Bangladesh",
         niho: "NIHO Web App",
         kawaii: "Pre-Departure Package",
       },
@@ -671,6 +672,7 @@ export const translations: any = {
       programs_dropdown: {
         jlpt_prep: "JLPT প্রস্তুতি",
         jlpt_n5: "JLPT N5 কোর্স",
+        jft_course: "JFT কোর্স বাংলাদেশ",
         niho: "NIHO Web App",
         kawaii: "প্রি-ডিপার্চার প্যাকেজ",
       },
@@ -1331,6 +1333,7 @@ export const translations: any = {
       programs_dropdown: {
         jlpt_prep: "JLPT対策",
         jlpt_n5: "JLPT N5コース",
+        jft_course: "バングラデシュのJFTコース",
         niho: "NIHO Web App",
         kawaii: "渡航前パッケージ",
       },
