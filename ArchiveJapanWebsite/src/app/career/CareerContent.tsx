@@ -62,6 +62,27 @@ type CareerJob = {
 
 const CAREER_JOBS: CareerJob[] = [
   {
+    id: "ssw-agriculture",
+    title: "SSW Agriculture — কৃষি ও Dairy Farm",
+    shortTitle: "SSW Agriculture",
+    badge: "Now Hiring",
+    status: "open",
+    salary: "¥213,840 / month (approx.)",
+    metaLabel: "Salary",
+    location: "Japan · Various Regions",
+    type: "SSW · Male Candidates",
+    tag: "Agriculture",
+    summary:
+      "HAKEN Company-এর অধীনে কৃষি ও দুগ্ধ খামারে কর্মী নিয়োগ — অনলাইন ইন্টারভিউ ডিসেম্বর ২০২৬, সম্ভাব্য জাপান যাত্রা এপ্রিল–জুলাই ২০২৭।",
+    image: "/careers/ssw-agriculture-japan-poster.png",
+    imageAlt: "Achieve Japan SSW Agriculture and Dairy Farm job opportunity in Japan",
+    href: "/career/ssw-agriculture#registration",
+    qualifications: [],
+    responsibilities: [],
+    whyUs: [],
+    emailSubject: "Application — SSW Agriculture",
+  },
+  {
     id: "free-japanese-course",
     title: "Free Japanese Course — Women Scholarship",
     shortTitle: "Free Japanese Course",
@@ -537,8 +558,8 @@ function JobCards({
 }) {
   const openJobs = jobs.filter((job) => job.status === "open");
   const closedJobs = jobs.filter((job) => job.status === "closed");
-  const featuredJob = openJobs.find((job) => job.id === "free-japanese-course");
-  const restOpenJobs = openJobs.filter((job) => job.id !== "free-japanese-course");
+  const featuredJob = openJobs.find((job) => job.id === "ssw-agriculture");
+  const restOpenJobs = openJobs.filter((job) => job.id !== "ssw-agriculture");
 
   return (
     <motion.div
