@@ -10,39 +10,39 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { WHATSAPP_URL, DHAKA_PHONE_DISPLAY } from "@/lib/contact";
 
 const HERO_IMAGES = [
-  "/gallary/gallery-5.jpeg",
-  "/kawaii/IMG_0124.JPG",
-  "/kawaii/IMG_0075.JPG",
+  "/gallary/gallery-5.webp",
+  "/kawaii/IMG_0124.webp",
+  "/kawaii/IMG_0075.webp",
 ];
 
 const CLASS_PHOTOS = [
   {
-    src: "/gallary/gallery-5.jpeg",
+    src: "/gallary/gallery-5.webp",
     alt: "Achieve Japan teacher with students in Dhaka classroom",
     caption: "ক্লাসরুমে শিক্ষক ও শিক্ষার্থী",
   },
   {
-    src: "/gallary/gallery-1.jpeg",
+    src: "/gallary/gallery-1.webp",
     alt: "Achieve Japan student batch celebration",
     caption: "ব্যাচ সেলিব্রেশন",
   },
   {
-    src: "/gallary/gallery-3.jpeg",
+    src: "/gallary/gallery-3.webp",
     alt: "Achieve Japan orientation session for Japan pathway",
     caption: "ওরিয়েন্টেশন সেশন",
   },
   {
-    src: "/kawaii/IMG_0161.JPG",
+    src: "/kawaii/IMG_0161.webp",
     alt: "Japanese language classroom practice at Achieve Japan",
     caption: "ভাষা অনুশীলন",
   },
   {
-    src: "/kawaii/PXL_20240731_074231223.MP~2.jpg",
+    src: "/kawaii/PXL_20240731_074231223.MP~2.webp",
     alt: "Achieve Japan campus learning environment",
     caption: "ক্যাম্পাস পরিবেশ",
   },
   {
-    src: "/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg",
+    src: "/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.webp",
     alt: "Students practicing Japanese writing",
     caption: "জাপানি লেখার অনুশীলন",
   },
@@ -54,21 +54,21 @@ const TEACHERS = [
     role: "Senior Native Japanese Instructor",
     specialty: "JFT · SSW · Practical Communication",
     note: "প্রতিদিন JFT ও SSW ক্লাস পরিচালনা করেন। IRODORI সম্পন্ন করে অধিকাংশ শিক্ষার্থী প্রথম চেষ্টায় JFT পাস করতে সহায়তা পেয়েছেন।",
-    image: "/teachers/Kurata Sensei.png",
+    image: "/teachers/Kurata Sensei.webp",
   },
   {
     name: "Saikat Sarkar",
     role: "Japanese Language Instructor",
     specialty: "JFT Score 246",
     note: "JFT-এ উচ্চ স্কোরধারী শিক্ষক। বাংলা–ইংরেজি–জাপানি সেতুবন্ধন করে শিক্ষার্থীদের যোগাযোগ দক্ষতা গড়ে তোলেন।",
-    image: "/teachers/saikot sarkar.jpeg",
+    image: "/teachers/saikot sarkar.webp",
   },
   {
     name: "Mizanur Rahman Rubel",
     role: "Japanese Language Instructor · Career Mentor",
     specialty: "JFT Score 218 · JLPT N5 · SSW Agriculture",
     note: "JF Standard অনুযায়ী JFT A2 ও JLPT প্রস্তুতি, ভিসা গাইডেন্স এবং ব্যক্তিগত কাউন্সেলিং প্রদান করেন।",
-    image: "/teachers/mizan.jpeg",
+    image: "/teachers/mizan.webp",
   },
 ];
 
@@ -364,7 +364,7 @@ export default function JftCourseContent() {
               className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/gallary/gallery-3.jpeg"
+                src="/gallary/gallery-3.webp"
                 alt="Achieve Japan orientation for JFT and SSW candidates"
                 fill
                 className="object-cover"
@@ -849,7 +849,7 @@ export default function JftCourseContent() {
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             <div className="relative aspect-[5/4] overflow-hidden">
               <Image
-                src="/gallary/gallery-1.jpeg"
+                src="/gallary/gallery-1.webp"
                 alt="Achieve Japan students at Banasree campus"
                 fill
                 className="object-cover"

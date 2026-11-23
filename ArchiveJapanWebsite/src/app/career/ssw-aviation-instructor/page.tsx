@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "SSW Aviation Instructor — Position Closed | Achieve Japan",
     description:
       "This role is no longer accepting applications. See other openings at Achieve Japan.",
-    images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png"],
+    images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan-og.jpg"],
   },
 };
 

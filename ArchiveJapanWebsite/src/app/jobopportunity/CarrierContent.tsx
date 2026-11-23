@@ -75,7 +75,7 @@ function SswConstructionDropdown({ defaultOpen = true }: { defaultOpen?: boolean
     <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-[0_20px_60px_-30px_rgba(26,26,46,0.45)]">
       <div className="relative aspect-[16/9] w-full overflow-hidden sm:aspect-[21/9]">
         <Image
-          src="/carrier/cons.png"
+          src="/carrier/cons.webp"
           alt="জাপানে SSW Construction চাকরি — হোক্কাইডোতে উচ্চ বেতনে কাজের সুযোগ"
           fill
           className="object-cover object-center"
@@ -542,7 +542,7 @@ export default function CarrierContent() {
       <section className="relative overflow-hidden bg-[#1a1a2e] pt-32 pb-16 lg:pt-40 lg:pb-20">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/carrier/cons.png"
+            src="/carrier/cons.webp"
             alt=""
             fill
             className="object-cover object-center opacity-30"

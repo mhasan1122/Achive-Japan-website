@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "We Are Hiring — Career Openings | Achieve Japan",
     description:
       "Open positions at Achieve Japan. Register for Japan pathways via the NIHO Web App.",
-    images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png"],
+    images: ["/job/ssw-aviation-instructor-japan-recruitment-achieve-japan-og.jpg"],
   },
 };
 

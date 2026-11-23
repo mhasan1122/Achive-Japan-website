@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Expert Guides for Japanese Learning & Visas | Achieve Japan",
     description: "Your journey to Japan begins here. Practical guides on JLPT, JFT, and SSW visas for Bangladeshi workers.",
-    images: [{ url: '/blog-assets/how-to-learn-japanese-featured.png' }]
+    images: [{ url: '/blog-assets/how-to-learn-japanese-featured-og.jpg' }]
   }
 };
 

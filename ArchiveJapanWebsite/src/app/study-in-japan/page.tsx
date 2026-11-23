@@ -196,7 +196,7 @@ export default function StudyInJapanPage() {
               className="relative aspect-[4/5] rounded-[3rem] overflow-hidden border border-gray-100"
             >
               <NextImage
-                src="/japan/day-city-view.jpg"
+                src="/japan/day-city-view.webp"
                 alt="City avenue and study abroad destination"
                 fill
                 className="object-cover"

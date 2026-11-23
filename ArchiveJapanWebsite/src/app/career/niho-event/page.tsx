@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "NIHO Web App Launch & SSW Job Placement | Achieve Japan",
     description:
       "Your Japan Dream Starts Here. Register through the NIHO Web App at ni-ho.com.",
-    images: ["/event/niho_poster_full_exact_qr.png"],
+    images: ["/event/niho_poster_full_exact_qr-og.jpg"],
   },
 };
 

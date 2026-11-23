@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Free Japanese Course — Women Scholarship | Achieve Japan",
     description:
       "Special Japanese Language Scholarship for women. SSW Caregiver Visa Pathway with Achieve Japan.",
-    images: ["/job/free-japanese-course-scholarship.png"],
+    images: ["/job/free-japanese-course-scholarship-og.jpg"],
   },
 };
 

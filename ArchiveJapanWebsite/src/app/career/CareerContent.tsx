@@ -21,7 +21,7 @@ const NIHO_EVENT_TIME = "10:00 AM – 12:00 PM";
 const NIHO_EVENT_VENUE_NAME = "Achieve Japan Office";
 const NIHO_EVENT_VENUE_ADDRESS = "House # 11 Banasree Main Rd, Dhaka 1219";
 const NIHO_EVENT_HREF = "/career/niho-event";
-const NIHO_POSTER = "/event/niho_poster_full_exact_qr.png";
+const NIHO_POSTER = "/event/niho_poster_full_exact_qr.webp";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -74,7 +74,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "Agriculture",
     summary:
       "HAKEN Company-এর অধীনে কৃষি ও দুগ্ধ খামারে কর্মী নিয়োগ — অনলাইন ইন্টারভিউ ডিসেম্বর ২০২৬, সম্ভাব্য জাপান যাত্রা এপ্রিল–জুলাই ২০২৭।",
-    image: "/careers/ssw-agriculture-japan-poster.png",
+    image: "/careers/ssw-agriculture-japan-poster.webp",
     imageAlt: "Achieve Japan SSW Agriculture and Dairy Farm job opportunity in Japan",
     href: "/career/ssw-agriculture#registration",
     qualifications: [],
@@ -95,7 +95,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "Japanese Language",
     summary:
       "মেয়েদের জন্য বিশেষ Japanese Language Scholarship — SSW Caregiver Visa Pathway প্রস্তুতি আজই শুরু করুন।",
-    image: "/job/free-japanese-course-scholarship.png",
+    image: "/job/free-japanese-course-scholarship.webp",
     imageAlt: "Japanese Language Scholarship for women — SSW Caregiver Visa Pathway",
     href: "/career/free-japanese-course",
     qualifications: [],
@@ -116,7 +116,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "Caregiver Course",
     summary:
       "Female প্রার্থীদের জন্য SSW Caregiver Japanese Language Course-এ ৫০% Scholarship — জাপানে Caregiver ক্যারিয়ার গড়ার বিশেষ সুযোগ।",
-    image: "/job/ssw-caregiver-female-scholarship.png",
+    image: "/job/ssw-caregiver-female-scholarship.webp",
     imageAlt: "Achieve Japan SSW Caregiver 50% scholarship for female candidates",
     href: "/career/ssw-caregiver-female#registration",
     qualifications: [],
@@ -137,7 +137,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "JLPT N5",
     summary:
       "JLPT N5 passed? Start your Japanese Language Program journey in Kobe City or Ibaraki Prefecture — April 2027 intake.",
-    image: "/job/april-2027-japan-language-program-kobe-ibaraki.jpeg",
+    image: "/job/april-2027-japan-language-program-kobe-ibaraki.webp",
     imageAlt: "April 2027 Japan Language Program — Kobe and Ibaraki",
     href: "/career/april-2027-language-program",
     qualifications: [],
@@ -157,7 +157,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "Academic Team",
     summary:
       "Japanese Language & Aviation Instructor for Achieve Japan’s SSW Aviation Course — online and offline.",
-    image: "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png",
+    image: "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.webp",
     imageAlt: "Achieve Japan SSW Aviation Instructor recruitment",
     href: "/career/ssw-aviation-instructor",
     qualifications: [],
@@ -177,7 +177,7 @@ const CAREER_JOBS: CareerJob[] = [
     tag: "Academic Team",
     summary:
       "Achieve Japan is expanding its academic team and seeking a skilled, responsible, and experienced instructor for Japanese language and skill-test training.",
-    image: "/hiring/japanese-teacher-hiring.jpeg",
+    image: "/hiring/japanese-teacher-hiring.webp",
     imageAlt: "Achieve Japan Japanese Language Teacher recruitment poster",
     qualifications: [
       "JLPT N3 উত্তীর্ণ — ন্যূনতম N4 / JFT A2 Pass",
@@ -761,7 +761,7 @@ export default function CareerContent() {
       <section className="relative overflow-hidden bg-[#1a1a2e] pt-32 pb-16 lg:pt-40 lg:pb-24">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/hiring/japanese-teacher-hiring.jpeg"
+            src="/hiring/japanese-teacher-hiring.webp"
             alt=""
             fill
             className="object-cover object-top opacity-25"

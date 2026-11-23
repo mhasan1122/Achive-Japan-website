@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const NIHO_APP_SITE = "https://ni-ho.com";
-const NIHO_POSTER = "/event/niho_poster_full_exact_qr.png";
+const NIHO_POSTER = "/event/niho_poster_full_exact_qr.webp";
 const NIHO_VIDEO = "/video_niho/niho-web-app-registration.mp4";
 
 const NIHO_APP_FEATURES = [

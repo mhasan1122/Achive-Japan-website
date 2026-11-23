@@ -9,8 +9,8 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useState, useEffect } from "react";
 
 const HERO_IMAGES = [
-  "/visa/2150455559.jpg",
-  "/visa/791.jpg",
+  "/visa/2150455559.webp",
+  "/visa/791.webp",
 ];
 
 // ─── Animation Variants ────────────────────────────────────────────────────────
@@ -188,7 +188,7 @@ function DocumentPrepSection() {
           >
             <div className="aspect-[4/5] relative overflow-hidden shadow-2xl">
               <Image 
-                src="/heroes/hero-university.png" 
+                src="/heroes/hero-university.webp" 
                 alt="Document Preparation" 
                 fill 
                 className="object-cover"

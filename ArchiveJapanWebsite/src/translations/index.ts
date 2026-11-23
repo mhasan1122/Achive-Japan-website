@@ -382,7 +382,7 @@ export const translations: any = {
           specialty: "JFT, SSW (Nursing, Architecture, Food Service) & Practical Communication",
           experience: "Teaching in Japan & overseas; JFT/SSW program leadership",
           bio: "A passionate native instructor who connects practical Japanese with real communication—helping students pass JFT and SSW exams and thrive in Japan.",
-          image: "/teachers/Kurata Sensei.png",
+          image: "/teachers/Kurata Sensei.webp",
           sections: [
             {
               title: "Job Summary",
@@ -413,7 +413,7 @@ export const translations: any = {
           specialty: "JFT Japanese, communication & student support",
           experience: "JFT Score 246; bilingual Bengali–English instructor",
           bio: "JFT-qualified instructor with strong communication and leadership skills. Supports learners with practical Japanese while bridging Bengali and English in the classroom.",
-          image: "/teachers/saikot sarkar.jpeg",
+          image: "/teachers/saikot sarkar.webp",
           sections: [
             {
               title: "Career Objective",
@@ -440,7 +440,7 @@ export const translations: any = {
           specialty: "JF Standard pedagogy, JFT/JLPT prep, visa guidance & student counseling",
           experience: "5+ years digital marketing; JFT score 218; JLPT N5 & SSW Agriculture certified",
           bio: "A dedicated Japanese Language Instructor and Career Mentor with 5 years of digital marketing expertise. Combines a learner-practitioner approach with modern e-learning strategies to guide students through language proficiency, skill tests, and visa processing.",
-          image: "/teachers/mizan.jpeg",
+          image: "/teachers/mizan.webp",
           sections: [
             {
               title: "Professional Summary",
@@ -995,7 +995,7 @@ export const translations: any = {
           specialty: "JFT, SSW (নার্সিং, স্থাপত্য, খাদ্যসেবা) ও ব্যবহারিক যোগাযোগ",
           experience: "জাপান ও বিদেশে শিক্ষাদান; JFT/SSW প্রোগ্রাম নেতৃত্ব",
           bio: "ব্যবহারযোগ্য জাপানি ও যোগাযোগকে গুরুত্ব দিয়ে শিক্ষার্থীদের JFT ও SSW পরীক্ষায় সাফল্য এবং জাপানে কাজের প্রস্তুতিতে সহায়তা করেন।",
-          image: "/teachers/Kurata Sensei.png",
+          image: "/teachers/Kurata Sensei.webp",
           sections: [
             {
               title: "কাজের সারাংশ",
@@ -1026,7 +1026,7 @@ export const translations: any = {
           specialty: "JFT জাপানি, যোগাযোগ ও শিক্ষার্থী সহায়তা",
           experience: "JFT স্কোর ২৪৬; দ্বিভাষিক বাংলা–ইংরেজি শিক্ষক",
           bio: "JFT-যোগ্য শিক্ষক, শক্তিশালী যোগাযোগ ও নেতৃত্ব দক্ষতাসম্পন্ন। ব্যবহারিক জাপানি শেখাতে সহায়তা করেন এবং ক্লাসরুমে বাংলা ও ইংরেজির সেতুবন্ধন করেন।",
-          image: "/teachers/saikot sarkar.jpeg",
+          image: "/teachers/saikot sarkar.webp",
           sections: [
             {
               title: "ক্যারিয়ার লক্ষ্য",
@@ -1053,7 +1053,7 @@ export const translations: any = {
           specialty: "JF Standard পদ্ধতি, JFT/JLPT প্রস্তুতি, ভিসা গাইডেন্স ও শিক্ষার্থী কাউন্সেলিং",
           experience: "৫+ বছর ডিজিটাল মার্কেটিং; JFT স্কোর ২১৮; JLPT N5 ও SSW কৃষি সার্টিফাইড",
           bio: "৫ বছরের ডিজিটাল মার্কেটিং অভিজ্ঞতাসহ নিবেদিত জাপানি ভাষা শিক্ষক ও ক্যারিয়ার মেন্টর। আধুনিক ই-লার্নিং কৌশলের সঙ্গে শিক্ষার্থী-অনুশীলনকারী পদ্ধতি মিলিয়ে ভাষা দক্ষতা, স্কিল টেস্ট ও ভিসা প্রক্রিয়ায় সহায়তা করেন।",
-          image: "/teachers/mizan.jpeg",
+          image: "/teachers/mizan.webp",
           sections: [
             {
               title: "পেশাগত সারাংশ",
@@ -1795,7 +1795,7 @@ export const translations: any = {
             specialty: "JFT・SSW（介護・建築・外食）と実践的コミュニケーション",
             experience: "国内外での指導・JFT/SSWプログラム運営",
             bio: "実践的な日本語とコミュニケーションを重視し、JFT・SSW合格と日本での活躍を支えるネイティブ講師です。",
-            image: "/teachers/Kurata Sensei.png",
+            image: "/teachers/Kurata Sensei.webp",
             sections: [
               {
                 title: "経歴概要",
@@ -1826,7 +1826,7 @@ export const translations: any = {
             specialty: "JFT日本語・コミュニケーション・学習支援",
             experience: "JFTスコア246・ベンガル語・英語バイリンガル講師",
             bio: "JFT資格を持つ講師で、コミュニケーション力とリーダーシップに優れています。実践的な日本語学習を支え、授業ではベンガル語と英語をつなぐ役割を果たします。",
-            image: "/teachers/saikot sarkar.jpeg",
+            image: "/teachers/saikot sarkar.webp",
             sections: [
               {
                 title: "キャリア目標",
@@ -1853,7 +1853,7 @@ export const translations: any = {
             specialty: "JFスタンダード指導、JFT/JLPT対策、ビザガイダンス・学習者カウンセリング",
             experience: "デジタルマーケティング5年以上・JFTスコア218・JLPT N5・SSW農業認定",
             bio: "デジタルマーケティング5年の経験を持つ献身的な日本語講師兼キャリアメンター。現代のeラーニング戦略と学習者実践型アプローチを組み合わせ、語学力・技能試験・ビザ手続きを支援します。",
-            image: "/teachers/mizan.jpeg",
+            image: "/teachers/mizan.webp",
             sections: [
               {
                 title: "プロフェッショナルサマリー",

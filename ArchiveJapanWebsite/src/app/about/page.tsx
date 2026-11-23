@@ -17,7 +17,7 @@ function AboutHero() {
     <section className="relative pt-32 pb-20 overflow-hidden bg-secondary">
       <div className="absolute inset-0 z-0">
         <Image
-          src="/kawaii/IMG_7619-HDR.jpg"
+          src="/kawaii/IMG_7619-HDR.webp"
           alt="Achieve Japan - 37 Years of Excellence"
           fill
           sizes="100vw"
@@ -59,8 +59,8 @@ function AboutHero() {
 function CompanyIntro() {
   const { t } = useLanguage();
   const introImages = [
-    "/kawaii/PXL_20240731_074231223.MP~2.jpg",
-    "/kawaii/IMG_0161.JPG"
+    "/kawaii/PXL_20240731_074231223.MP~2.webp",
+    "/kawaii/IMG_0161.webp"
   ];
   const [imgIndex, setImgIndex] = useState(0);
 
@@ -268,10 +268,10 @@ function SSWSpecialization() {
   
   const [currentIndex, setCurrentIndex] = useState(0);
   const images = [
-    "/ssw-gallery/ssw-hero.png",
-    "/ssw-gallery/ssw-caregiver.png",
-    "/ssw-gallery/ssw-construction.png",
-    "/ssw-gallery/ssw-agriculture.png",
+    "/ssw-gallery/ssw-hero.webp",
+    "/ssw-gallery/ssw-caregiver.webp",
+    "/ssw-gallery/ssw-construction.webp",
+    "/ssw-gallery/ssw-agriculture.webp",
   ];
 
   useEffect(() => {
@@ -391,7 +391,7 @@ function TrainingSection() {
             viewport={{ once: true }}
             className="relative aspect-[4/3] rounded-none overflow-hidden shadow-2xl"
           >
-            <Image src="/education/man-practicing-japanese-handwriting-with-brush.jpg" alt="Japanese language training" fill className="object-cover" />
+            <Image src="/education/man-practicing-japanese-handwriting-with-brush.webp" alt="Japanese language training" fill className="object-cover" />
           </motion.div>
         </div>
       </div>
@@ -447,7 +447,7 @@ function LocationSection() {
             viewport={{ once: true }}
             className="grid grid-cols-2 gap-4"
           >
-            {["/location/IMG_7625-HDR.jpg", "/location/01_Maruf.2e16d0ba.fill-400x400_m6aR9oC.jpg", "/location/5def7855f3981746599691.jpg", "/location/about BRACU1.jpg"].map((src, i) => (
+            {["/location/IMG_7625-HDR.webp", "/location/01_Maruf.2e16d0ba.fill-400x400_m6aR9oC.jpg", "/location/5def7855f3981746599691.webp", "/location/about BRACU1.webp"].map((src, i) => (
               <div key={src} className={`relative aspect-square overflow-hidden shadow-lg ${i === 1 ? "mt-8" : i === 2 ? "-mt-8" : ""}`}>
                 <Image src={src} alt="Achieve Japan campus location" fill className="object-cover" />
               </div>

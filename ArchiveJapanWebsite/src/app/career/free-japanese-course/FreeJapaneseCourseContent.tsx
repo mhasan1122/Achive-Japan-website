@@ -14,7 +14,7 @@ import {
   type FreeJapaneseCourseFormValues,
 } from "@/lib/free-japanese-course-lead-form";
 
-const JOB_IMAGE = "/job/free-japanese-course-scholarship.png";
+const JOB_IMAGE = "/job/free-japanese-course-scholarship.webp";
 const WHATSAPP_GROUP_QR = "/job/achieve-japan-whatsapp-group-qr.png";
 const WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/K6PK1xBdanvLHA2jJkBshh";
 const WHATSAPP_DISPLAY = "01581-401878";

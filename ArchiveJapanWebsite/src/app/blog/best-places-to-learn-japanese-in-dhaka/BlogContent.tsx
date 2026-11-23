@@ -181,7 +181,7 @@ export default function BlogContent() {
               >
                 <div className="mb-12 overflow-hidden shadow-2xl border border-gray-100">
                   <img 
-                    src="/blog-assets/best-places-to-learn-japanese-in-dhaka.png" 
+                    src="/blog-assets/best-places-to-learn-japanese-in-dhaka.webp" 
                     alt="Japanese Language Classroom in Dhaka" 
                     className="w-full h-auto object-cover m-0"
                   />
@@ -265,7 +265,7 @@ export default function BlogContent() {
                   
                   <div className="my-10 overflow-hidden shadow-xl border border-gray-100">
                     <img 
-                      src="/blog-assets/japanese-conversation-practice.png" 
+                      src="/blog-assets/japanese-conversation-practice.webp" 
                       alt="Students practicing Japanese conversation at Achieve Japan" 
                       className="w-full h-auto object-cover m-0 transition-transform duration-700 hover:scale-105"
                     />

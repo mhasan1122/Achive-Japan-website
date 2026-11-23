@@ -16,7 +16,7 @@ import {
   type CaregiverFormValues,
 } from "@/lib/caregiver-lead-form";
 
-const JOB_IMAGE = "/job/ssw-caregiver-female-scholarship.png";
+const JOB_IMAGE = "/job/ssw-caregiver-female-scholarship.webp";
 const WHATSAPP_DISPLAY = "01581-401878";
 const PHONE_DISPLAY = "01901-850570";
 const PHONE_TEL = "+8801901850570";

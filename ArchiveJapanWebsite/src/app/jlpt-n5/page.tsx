@@ -8,8 +8,8 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 const HERO_IMAGES = [
-  "/education/912.jpg",
-  "/education/10521.jpg",
+  "/education/912.webp",
+  "/education/10521.webp",
 ];
 
 // ─── Animation Variants ────────────────────────────────────────────────────────

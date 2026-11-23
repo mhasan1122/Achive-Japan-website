@@ -15,8 +15,8 @@ import {
   type SswAgricultureFormValues,
 } from "@/lib/ssw-agriculture-lead-form";
 
-const POSTER = "/careers/ssw-agriculture-japan-poster.png";
-const HERO = "/careers/ssw-agriculture-japan-hero.png";
+const POSTER = "/careers/ssw-agriculture-japan-poster.webp";
+const HERO = "/careers/ssw-agriculture-japan-hero.webp";
 const CAREER_EMAIL = "careeraj17@gmail.com";
 const WHATSAPP_DISPLAY = "01581-401878";
 const PHONE_DISPLAY = "01901-850570";
@@ -127,6 +127,10 @@ function RegistrationForm() {
     setError("");
     try {
       await submitSswAgricultureForm(formData);
+      // Meta Pixel Lead: fire once, only after a successful submission.
+      if (typeof window !== "undefined" && typeof window.fbq === "function") {
+        window.fbq("track", "Lead");
+      }
       setSubmitted(true);
       setFormData(emptySswAgricultureForm());
     } catch {

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "জাপানে SSW Agriculture Job — কৃষি ও Dairy Farm | Achieve Japan",
     description:
       "Agriculture & Dairy Farm jobs in Japan under SSW. Online interview December 2026, expected departure April–July 2027.",
-    images: ["/careers/ssw-agriculture-japan-poster.png"],
+    images: ["/careers/ssw-agriculture-japan-poster-og.jpg"],
   },
 };
 

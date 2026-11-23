@@ -11,22 +11,22 @@ let hasShownPromoThisSession = false;
 
 const banners = [
   {
-    src: "/banar/AJ-COVER-01.jpg",
+    src: "/banar/AJ-COVER-01.webp",
     link: "https://www.facebook.com/achievejapanssw/posts/pfbid0dbnRcAx7H8VxNrLfHANTdmUNLftEnFHSCbeu6jrciPCCjt14B3HAbfqVXVdyJGW7l",
     alt: "Achieve Japan — Japanese language & SSW skill training institute promotional banner",
   },
   {
-    src: "/banar/Flight.png",
+    src: "/banar/Flight.webp",
     link: "https://www.facebook.com/achievejapanssw",
     alt: "Dhaka–Narita direct flight resumes — Biman Bangladesh Airlines promotional poster",
   },
   {
-    src: "/banar/banar.jpeg",
+    src: "/banar/banar.webp",
     link: "https://www.facebook.com/achievejapanssw",
     alt: "Achieve Japan SSW Promotion Banner",
   },
   {
-    src: "/banar/poster.jpeg",
+    src: "/banar/poster.webp",
     link: "https://www.facebook.com/achievejapanssw",
     alt: "Achieve Japan SSW Special Poster",
   },

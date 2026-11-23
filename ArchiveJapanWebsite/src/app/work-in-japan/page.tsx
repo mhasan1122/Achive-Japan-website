@@ -57,7 +57,7 @@ export default function WorkInJapanPage() {
       <section className="relative min-h-[70vh] flex items-center pt-32 pb-24 overflow-hidden bg-secondary">
         <div className="absolute inset-0 z-0">
           <NextImage
-            src="/careers/asian-business-people-city-working-together.jpg"
+            src="/careers/asian-business-people-city-working-together.webp"
             alt="Work in Japan"
             fill
             className="object-cover opacity-60 scale-105"
@@ -142,7 +142,7 @@ export default function WorkInJapanPage() {
               className="relative aspect-square rounded-none overflow-hidden shadow-2xl"
             >
               <NextImage
-                src="/japan/urban-skyline-modern-buildings.jpg"
+                src="/japan/urban-skyline-modern-buildings.webp"
                 alt="Japan Life"
                 fill
                 className="object-cover"
@@ -284,7 +284,7 @@ export default function WorkInJapanPage() {
                 <div className="absolute -inset-4 bg-primary/5 rounded-none rotate-2" />
                 <div className="relative aspect-video rounded-none overflow-hidden shadow-2xl">
                   <NextImage
-                    src="/careers/portrait-business-people-worker-team-outside.jpg"
+                    src="/careers/portrait-business-people-worker-team-outside.webp"
                     alt="Success Team"
                     fill
                     className="object-cover"

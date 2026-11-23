@@ -3,11 +3,7 @@
 import { motion, useInView } from "framer-motion";
 import { useEffect, useRef } from "react";
 
-const DHAKA_OVERVIEW_VIDEO =
-  "/video/" +
-  encodeURIComponent(
-    "Dhaka in Motion 🇧🇩  Cinematic 4K Journey Through Bangladesh’s Capital_720p.mp4"
-  );
+const DHAKA_OVERVIEW_VIDEO = "/video/dhaka-overview.mp4";
 
 export default function DhakaOverviewVideo() {
   const sectionRef = useRef<HTMLElement>(null);

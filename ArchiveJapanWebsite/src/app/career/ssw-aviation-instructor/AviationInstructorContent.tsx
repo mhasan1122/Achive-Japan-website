@@ -9,7 +9,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { WHATSAPP_URL } from "@/lib/contact";
 
 const JOB_IMAGE =
-  "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.png";
+  "/job/ssw-aviation-instructor-japan-recruitment-achieve-japan.webp";
 const WHATSAPP_DISPLAY = "01581-401878";
 const PHONE_DISPLAY = "01901-850570";
 const PHONE_TEL = "+8801901850570";

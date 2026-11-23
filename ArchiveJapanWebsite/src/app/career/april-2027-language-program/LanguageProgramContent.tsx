@@ -16,7 +16,7 @@ import {
   type LanguageProgramFormValues,
 } from "@/lib/language-program-lead-form";
 
-const JOB_IMAGE = "/job/april-2027-japan-language-program-kobe-ibaraki.jpeg";
+const JOB_IMAGE = "/job/april-2027-japan-language-program-kobe-ibaraki.webp";
 const WHATSAPP_DISPLAY = "01581-401878";
 const PHONE_DISPLAY = "01901-850570";
 const PHONE_TEL = "+8801901850570";

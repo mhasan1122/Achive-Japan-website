@@ -12,7 +12,7 @@ export const GALLERY: GalleryItem[] = [
     title: "Student Batch Celebration",
     description:
       "Achieve Japan students and team celebrating together at our training institute — a moment of community, learning, and shared goals for Japan.",
-    image: "/gallary/gallery-1.jpeg",
+    image: "/gallary/gallery-1.webp",
     date: "September 2026",
   },
   {
@@ -20,7 +20,7 @@ export const GALLERY: GalleryItem[] = [
     title: "Partners & Leadership Visit",
     description:
       "Achieving Japan Dream with our partners — leadership and guests together at the Achieve Japan Training Institute of Kawaii Group.",
-    image: "/gallary/gallery-2.jpeg",
+    image: "/gallary/gallery-2.webp",
     date: "September 2026",
   },
   {
@@ -28,7 +28,7 @@ export const GALLERY: GalleryItem[] = [
     title: "Orientation Session",
     description:
       "Candidates attending an orientation on study and SSW career pathways — preparing for higher education and job opportunities in Japan.",
-    image: "/gallary/gallery-3.jpeg",
+    image: "/gallary/gallery-3.webp",
     date: "September 2026",
   },
   {
@@ -36,7 +36,7 @@ export const GALLERY: GalleryItem[] = [
     title: "Niho Web App Launch",
     description:
       "Niho Web App Launching & SSW Job Placement in Japan — special session with guests from JALSA, Bizport, and Kanrin Japanese School.",
-    image: "/gallary/gallery-4.jpeg",
+    image: "/gallary/gallery-4.webp",
     date: "19 September 2026",
   },
   {
@@ -44,7 +44,7 @@ export const GALLERY: GalleryItem[] = [
     title: "Teacher with Students",
     description:
       "Our teacher with students at Achieve Japan — classroom moments that build language skills and confidence for the Japan journey.",
-    image: "/gallary/gallery-5.jpeg",
+    image: "/gallary/gallery-5.webp",
     date: "September 2026",
   },
 ];

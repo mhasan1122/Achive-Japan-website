@@ -8,11 +8,11 @@ import EmojiFlag from "@/components/EmojiFlag";
 
 /** Public-folder paths; segments are encoded when used in URLs (spaces in filenames). */
 const HERO_IMAGES = [
-  "/heroes/fuji-mountain-cherry-blossoms-spring-japan.jpg",
-  "/heroes/Rectangle 34626572.png",
-  "/heroes/beautiful-landmark-fuji-mountain-chureito-pagoda-sunset-japan.jpg",
-  "/heroes/mountain-fuji-maple-autumn 1 (1) copy.png",
-  "/heroes/Rectangle 34626573.png",
+  "/heroes/fuji-mountain-cherry-blossoms-spring-japan.webp",
+  "/heroes/Rectangle 34626572.webp",
+  "/heroes/beautiful-landmark-fuji-mountain-chureito-pagoda-sunset-japan.webp",
+  "/heroes/mountain-fuji-maple-autumn 1 (1) copy.webp",
+  "/heroes/Rectangle 34626573.webp",
 ];
 
 function encodePublicImagePath(path: string): string {

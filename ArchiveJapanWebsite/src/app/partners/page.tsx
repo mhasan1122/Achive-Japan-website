@@ -54,7 +54,7 @@ const PROCESS_STEPS = [
 
 export default function RecruitersPage() {
   const [activeImage, setActiveImage] = useState(0);
-  const recruiterImages = ["/kawaii/APR01881.JPG", "/kawaii/IMG_0075.JPG", "/kawaii/IMG_0124.JPG"];
+  const recruiterImages = ["/kawaii/APR01881.webp", "/kawaii/IMG_0075.webp", "/kawaii/IMG_0124.webp"];
 
   return (
     <main className="flex-1 min-h-screen bg-white">
@@ -64,7 +64,7 @@ export default function RecruitersPage() {
       <section className="relative pt-32 pb-24 lg:pt-48 lg:pb-36 overflow-hidden bg-[#1a1a2e]">
         <div className="absolute inset-0 z-0">
           <NextImage
-            src="/kawaii/IMG_7619-HDR.jpg"
+            src="/kawaii/IMG_7619-HDR.webp"
             alt="Achieve Japan For Recruiters"
             fill
             className="object-cover opacity-40"
@@ -146,7 +146,7 @@ export default function RecruitersPage() {
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] group">
                 <NextImage
-                  src="/kawaii/IMG_0161.JPG"
+                  src="/kawaii/IMG_0161.webp"
                   alt="Professional Training for Recruiters"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"

@@ -180,7 +180,7 @@ export default function OrientationContent() {
       <section className="relative pt-24 bg-white">
         <div className="relative w-full max-w-[1983px] mx-auto">
           <Image
-            src="/orientation/google-header.png"
+            src="/orientation/google-header.webp"
             alt="Achieve Japan — Free Seminar: Admission to Japanese Language School, 28 August 2026"
             width={1983}
             height={793}

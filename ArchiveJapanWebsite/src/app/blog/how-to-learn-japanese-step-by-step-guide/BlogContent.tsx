@@ -181,7 +181,7 @@ export default function BlogContent() {
               >
                 <div className="mb-12 overflow-hidden shadow-2xl border border-gray-100">
                   <img 
-                    src="/blog-assets/how-to-learn-japanese-featured.png" 
+                    src="/blog-assets/how-to-learn-japanese-featured.webp" 
                     alt="How to Learn Japanese Step by Step" 
                     className="w-full h-auto object-cover m-0"
                   />
@@ -232,7 +232,7 @@ export default function BlogContent() {
                       
                       <div className="my-8 overflow-hidden shadow-lg border border-gray-100 max-w-2xl">
                         <img 
-                          src="/blog-assets/hiragana-practice.png" 
+                          src="/blog-assets/hiragana-practice.webp" 
                           alt="Hiragana writing practice" 
                           className="w-full h-auto m-0"
                         />

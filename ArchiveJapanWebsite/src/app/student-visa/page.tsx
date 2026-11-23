@@ -110,7 +110,7 @@ export default function StudentVisaPage() {
       <section className="relative min-h-[70vh] flex items-end overflow-hidden bg-[#1a1a2e]">
         <div className="absolute inset-0">
           <Image
-            src="/visaa.png"
+            src="/visaa.webp"
             alt="Consultant handing Japanese passport and Japan Visa document to a client"
             fill
             priority
@@ -196,7 +196,7 @@ export default function StudentVisaPage() {
             >
               <div className="relative aspect-[4/5] overflow-hidden">
                 <Image
-                  src="/education/happy-student-with-graduation-hat-diploma-grey.jpg"
+                  src="/education/happy-student-with-graduation-hat-diploma-grey.webp"
                   alt="Student ready for study in Japan"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -238,7 +238,7 @@ export default function StudentVisaPage() {
               </div>
               <div className="mt-6 relative aspect-[16/9] overflow-hidden">
                 <Image
-                  src="/ChatGPT Image Sep 19, 2026 at 02_56_36 PM.png"
+                  src="/ChatGPT Image Sep 19, 2026 at 02_56_36 PM.webp"
                   alt="Students studying in Japan with Mount Fuji and cherry blossoms"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -343,7 +343,7 @@ export default function StudentVisaPage() {
               className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/ChatGPT Image Sep 21, 2026 at 11_33_52 AM.png"
+                src="/ChatGPT Image Sep 21, 2026 at 11_33_52 AM.webp"
                 alt="Personalized student counseling at Achieve Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -367,7 +367,7 @@ export default function StudentVisaPage() {
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg"
+                  src="/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.webp"
                   alt="Learning Japanese language at Achieve Japan"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -491,7 +491,7 @@ export default function StudentVisaPage() {
             >
               <div className="relative aspect-[16/10]">
                 <Image
-                  src="/education/close-up-person-doing-japanese-calligraphy-called-shodo.jpg"
+                  src="/education/close-up-person-doing-japanese-calligraphy-called-shodo.webp"
                   alt="Japanese Language School pathway"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -530,7 +530,7 @@ export default function StudentVisaPage() {
             >
               <div className="relative aspect-[16/10]">
                 <Image
-                  src="/education/2024_Yasuda_Auditorium_-_Tokyo_University.jpg"
+                  src="/education/2024_Yasuda_Auditorium_-_Tokyo_University.webp"
                   alt="Direct Japanese University admission"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -645,7 +645,7 @@ export default function StudentVisaPage() {
               className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/education/unrecognizable-businesswoman-working-office-writing-business-plans-her-notebook.jpg"
+                src="/education/unrecognizable-businesswoman-working-office-writing-business-plans-her-notebook.webp"
                 alt="Eligibility check and document preparation for Japan student visa"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -668,7 +668,7 @@ export default function StudentVisaPage() {
               className="relative order-2 lg:order-1 aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/sssss.png"
+                src="/sssss.webp"
                 alt="Student with Japan passport ready for university in Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -786,7 +786,7 @@ export default function StudentVisaPage() {
               className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/japan/tourist-looking-fuji-mountain-cherry-blossom-spring-fujinomiya-japan.jpg"
+                src="/japan/tourist-looking-fuji-mountain-cherry-blossom-spring-fujinomiya-japan.webp"
                 alt="Pre-departure guidance for life in Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -809,7 +809,7 @@ export default function StudentVisaPage() {
               className="relative order-2 lg:order-1 aspect-[4/3] overflow-hidden"
             >
               <Image
-                src="/japan/yokohama-skyline-city.jpg"
+                src="/japan/yokohama-skyline-city.webp"
                 alt="Post-arrival support for students in Japan"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -945,7 +945,7 @@ export default function StudentVisaPage() {
             className="relative z-10 lg:col-span-7 min-h-[320px] sm:min-h-[420px] lg:min-h-full"
           >
             <Image
-              src="/achieveapan.png"
+              src="/achieveapan.webp"
               alt="Achieve Japan institute reception — Study, Work, Smile"
               fill
               sizes="(max-width: 1024px) 100vw, 58vw"
@@ -963,7 +963,7 @@ export default function StudentVisaPage() {
       <section className="relative py-20 overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/heroes/hero-university.png"
+            src="/heroes/hero-university.webp"
             alt="Study in Japan with Achieve Japan"
             fill
             sizes="100vw"

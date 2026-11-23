@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Kawaii Group × GTN Pre-Departure | Achieve Japan",
     description:
       "SIM without bank account, housing without guarantor, plug-in Wi-Fi, and free annual fee credit card — before you leave for Japan.",
-    images: ["/job/kawaii-group-gtn-pre-departure.png"],
+    images: ["/job/kawaii-group-gtn-pre-departure-og.jpg"],
   },
 };
 

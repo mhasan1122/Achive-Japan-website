@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "April 2027 Japan Language Program — Kobe & Ibaraki | Achieve Japan",
     description:
       "Admission open — Kobe • Ibaraki. Before COE letter, no service charge. Check your eligibility.",
-    images: ["/job/april-2027-japan-language-program-kobe-ibaraki.jpeg"],
+    images: ["/job/april-2027-japan-language-program-kobe-ibaraki-og.jpg"],
   },
 };
 

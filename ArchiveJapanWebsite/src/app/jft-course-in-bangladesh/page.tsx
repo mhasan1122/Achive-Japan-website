@@ -6,7 +6,7 @@ const TITLE =
   "JFT Course in Bangladesh | JFT-Basic Preparation – Achieve Japan";
 const DESCRIPTION =
   "Looking for a JFT course in Bangladesh? Prepare for the JFT-Basic exam with Achieve Japan. Explore Japanese language training, SSW guidance and course admission details.";
-const OG_IMAGE = "/gallary/gallery-5.jpeg";
+const OG_IMAGE = "/gallary/gallery-5.webp";
 const CANONICAL = `${SITE_URL}/jft-course-in-bangladesh/`;
 
 export const metadata: Metadata = {

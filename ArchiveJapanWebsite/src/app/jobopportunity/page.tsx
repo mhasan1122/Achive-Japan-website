@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "জাপানে SSW Construction চাকরি — হোক্কাইডো | Achieve Japan",
     description:
       "Scaffolding Worker · SSW No. 1 · মাসিক বেতন ¥216,860 · Hokkaido, Japan",
-    images: ["/carrier/cons.png"],
+    images: ["/carrier/cons-og.jpg"],
   },
 };
 

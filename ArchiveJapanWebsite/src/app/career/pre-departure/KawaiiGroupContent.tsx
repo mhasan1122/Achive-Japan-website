@@ -13,7 +13,7 @@ import {
 } from "@/lib/contact";
 import { SITE_URL } from "@/lib/site";
 
-const BANNER = "/job/kawaii-group-gtn-pre-departure.png";
+const BANNER = "/job/kawaii-group-gtn-pre-departure.webp";
 
 const PACKAGES = [
   {

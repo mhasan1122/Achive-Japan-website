@@ -112,10 +112,10 @@ const LOCATION_POINTS = [
 ];
 
 const LOCATION_IMAGES = [
-  { src: "/location/IMG_7625-HDR.jpg", alt: "Achieve Japan institute in Banasree, Rampura" },
+  { src: "/location/IMG_7625-HDR.webp", alt: "Achieve Japan institute in Banasree, Rampura" },
   { src: "/location/01_Maruf.2e16d0ba.fill-400x400_m6aR9oC.jpg", alt: "Campus and learning environment" },
-  { src: "/location/5def7855f3981746599691.jpg", alt: "Surroundings near Narai River" },
-  { src: "/location/about BRACU1.jpg", alt: "Convenient access near BRAC University" },
+  { src: "/location/5def7855f3981746599691.webp", alt: "Surroundings near Narai River" },
+  { src: "/location/about BRACU1.webp", alt: "Convenient access near BRAC University" },
 ] as const;
 
 function encodePublicImagePath(path: string): string {
@@ -126,8 +126,8 @@ function encodePublicImagePath(path: string): string {
 }
 
 const HERO_BGS = [
-  "/kawaii/IMG_0075.JPG",
-  "/kawaii/IMG_0124.JPG",
+  "/kawaii/IMG_0075.webp",
+  "/kawaii/IMG_0124.webp",
 ];
 
 export default function WhyChooseAchieveJapanPage() {
@@ -259,7 +259,7 @@ export default function WhyChooseAchieveJapanPage() {
             >
               <div className="relative aspect-[4/3] rounded-sm overflow-hidden shadow-2xl">
                 <NextImage
-                  src="/kawaii/APR01881.JPG"
+                  src="/kawaii/APR01881.webp"
                   alt="Students learning Japanese at Achieve Japan"
                   fill
                   className="object-cover"
@@ -474,12 +474,12 @@ export default function WhyChooseAchieveJapanPage() {
             viewport={{ once: true }}
           >
             {[
-              { src: "/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.jpg", alt: "Japanese calligraphy class", tall: true },
-              { src: "/education/learning-programming-language.jpg", alt: "Digital classroom learning", tall: false },
-              { src: "/careers/marketing-group-discussing-research-result.jpg", alt: "Group study session", tall: false },
-              { src: "/careers/asian-businessmen-businesswomen-meeting-brainstorming-ideas-about-creative-web-design-planning-application-developing-template-layout-mobile-phone-project-working-together-small-office.jpg", alt: "Professional training", tall: false },
-              { src: "/careers/smiling-business-people-holding-meeting-office.jpg", alt: "Career counseling", tall: false },
-              { src: "/careers/portrait-business-people-worker-team-outside.jpg", alt: "Our team and students", tall: true },
+              { src: "/education/close-up-pupils-doing-japanese-calligraphy-called-shodo.webp", alt: "Japanese calligraphy class", tall: true },
+              { src: "/education/learning-programming-language.webp", alt: "Digital classroom learning", tall: false },
+              { src: "/careers/marketing-group-discussing-research-result.webp", alt: "Group study session", tall: false },
+              { src: "/careers/asian-businessmen-businesswomen-meeting-brainstorming-ideas-about-creative-web-design-planning-application-developing-template-layout-mobile-phone-project-working-together-small-office.webp", alt: "Professional training", tall: false },
+              { src: "/careers/smiling-business-people-holding-meeting-office.webp", alt: "Career counseling", tall: false },
+              { src: "/careers/portrait-business-people-worker-team-outside.webp", alt: "Our team and students", tall: true },
             ].map((img, i) => (
               <motion.div
                 key={i}

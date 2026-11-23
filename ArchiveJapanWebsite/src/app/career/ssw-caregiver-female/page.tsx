@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "SSW Caregiver — 50% Scholarship for Female Candidates | Achieve Japan",
     description:
       "Special scholarship for female candidates. Safe, respected caregiver pathway to Japan — JLPT N4 / JFT-Basic guidance.",
-    images: ["/job/ssw-caregiver-female-scholarship.png"],
+    images: ["/job/ssw-caregiver-female-scholarship-og.jpg"],
   },
 };
 
